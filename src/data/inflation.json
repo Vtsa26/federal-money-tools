@@ -8,9 +8,9 @@
     "latest_month": "2026-10"
   },
   "latest": {
-    "month": "2026-10",
-    "monthly_cpi": 337.511,
-    "trailing_12m_pct": null,
+    "month": "2026-09",
+    "monthly_cpi": 336.94,
+    "trailing_12m_pct": 3.74,
     "latest_year_avg_cpi": 332.769,
     "latest_year_months": 10,
     "dollar_1913_today": 33.67,

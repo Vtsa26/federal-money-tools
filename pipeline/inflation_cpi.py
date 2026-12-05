@@ -36,13 +36,17 @@ def main() -> None:
     monthly = fetch_monthly_cpi(FRED_CPI_NSA_CSV)
     monthly_map = dict(monthly)
 
+    newest_obs_date = monthly[-1][0]
     latest_date, latest_monthly_cpi = monthly[-1]
-    prev_year_date = f"{int(latest_date[:4]) - 1}{latest_date[4:]}"
-    trailing_12m_pct = (
-        round(((latest_monthly_cpi / monthly_map[prev_year_date]) - 1) * 100, 2)
-        if prev_year_date in monthly_map
-        else None
-    )
+    trailing_12m_pct: float | None = None
+
+    # Walk backward until we find the most recent month with an exact prior-year match
+    for obs_date, val in reversed(monthly):
+        prior_date = f"{int(obs_date[:4]) - 1}{obs_date[4:]}"
+        if prior_date in monthly_map:
+            latest_date, latest_monthly_cpi = obs_date, val
+            trailing_12m_pct = round(((val / monthly_map[prior_date]) - 1) * 100, 2)
+            break
 
     by_year: dict[str, list[float]] = {}
     for obs_date, val in monthly:
@@ -79,7 +83,7 @@ def main() -> None:
             "pulled": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
             "start_year": first_entry["year"],
             "latest_year": latest_year_entry["year"],
-            "latest_month": latest_date[:7],
+            "latest_month": newest_obs_date[:7],
         },
         "latest": {
             "month": latest_date[:7],
@@ -97,7 +101,7 @@ def main() -> None:
     OUT_PATH.write_text(json.dumps(output, indent=2), encoding="utf-8")
     print(
         f"Wrote {len(series)} annual CPI-U records ({first_entry['year']}-{latest_year_entry['year']}) "
-        f"to {OUT_PATH} (latest month: {latest_date[:7]} at {latest_monthly_cpi:.3f}, "
+        f"to {OUT_PATH} (12m reference month: {latest_date[:7]} at {latest_monthly_cpi:.3f}, "
         f"12m change: {trailing_12m_pct}%)"
     )
 

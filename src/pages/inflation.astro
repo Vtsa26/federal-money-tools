@@ -9,8 +9,18 @@ type CpiRow = {
   months_count: number;
 };
 
+type LatestCpi = {
+  month: string;
+  monthly_cpi: number;
+  trailing_12m_pct: number | null;
+  latest_year_avg_cpi: number;
+  latest_year_months: number;
+  dollar_1913_today: number;
+  cumulative_since_1913_pct: number;
+};
+
 const meta = inflationData.meta;
-const latest = inflationData.latest;
+const latest = inflationData.latest as LatestCpi;
 const series = inflationData.series as CpiRow[];
 
 const yearsDesc = [...series].reverse();
