@@ -1,0 +1,76 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <script is:inline>
+      (function () {
+        const saved = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="border-b" style="border-color: var(--rule);">
+      <div class="max-w-4xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+        <a href="/" class="font-semibold text-lg tracking-tight">Federal Ledger</a>
+        <nav class="flex flex-wrap items-center gap-5 text-sm" style="color: var(--muted);">
+          <a href="/" class="hover:underline">Debt / Household</a>
+          <a href="/defense" class="hover:underline">Defense Share</a>
+          <a href="/minimum-wage" class="hover:underline">Min. Wage</a>
+          <a href="/methodology" class="hover:underline">Methodology</a>
+          <a href="/about" class="hover:underline">About</a>
+          <a href="/contact" class="hover:underline">Contact</a>
+          <button
+            id="theme-toggle"
+            type="button"
+            class="px-2.5 py-1 rounded text-xs border cursor-pointer"
+            style="border-color: var(--rule); color: var(--ink);"
+          >
+            Toggle theme
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-5 py-10">
+      <slot />
+    </main>
+
+    <footer class="border-t text-xs" style="border-color: var(--rule); color: var(--muted);">
+      <div class="max-w-4xl mx-auto px-5 py-6 space-y-2">
+        <div class="flex flex-wrap gap-4">
+          <a href="/about" class="underline">About</a>
+          <a href="/methodology" class="underline">Methodology</a>
+          <a href="/privacy" class="underline">Privacy</a>
+          <a href="/terms" class="underline">Terms</a>
+          <a href="/contact" class="underline">Contact</a>
+        </div>
+        <p>This is arithmetic, not financial, legal, or policy advice. All figures carry explicit source and vintage labels.</p>
+      </div>
+    </footer>
+
+    <script is:inline>
+      document.getElementById("theme-toggle")?.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      });
+    </script>
+  </body>
+</html>

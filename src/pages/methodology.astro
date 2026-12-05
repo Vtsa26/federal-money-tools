@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Methodology — Federal Ledger"
+  description="Data sources, formulas, vintage tracking, and definition notes."
+>
+  <article class="space-y-4 max-w-2xl">
+    <h1 class="text-3xl font-semibold">Methodology</h1>
+    <p>
+      Scripts in <code>pipeline/</code> fetch official datasets and write versioned JSON files into <code>src/data/</code> at build time so static pages render with zero runtime API calls.
+    </p>
+    <p>
+      <strong>Gross Debt vs. Debt Held by the Public:</strong> Gross federal debt includes both debt held by the public and intragovernmental holdings. Both figures are shown with their record date and pull date so definitions remain transparent.
+    </p>
+  </article>
+</BaseLayout>

@@ -1,16 +1,90 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import debtData from "../data/debt.json";
+
+const latest = debtData.latest;
+const meta = debtData.meta;
+const defaultHouseholds = 137100000;
+const initialPerHousehold = Math.round(latest.gross / defaultHouseholds);
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="National Debt per Household — Federal Ledger"
+  description="Gross federal debt divided by U.S. households, using Treasury Fiscal Data with full vintage provenance."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #02 &middot; Data as of {latest.date} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        National Debt per Household
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Dividing total gross federal debt by U.S. households puts federal borrowing into a per-household scale—always read alongside <a href="/methodology" class="underline" style="color: var(--accent);">methodology and definitions</a>.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-6">
+      <div class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="font-semibold text-base">Inputs &amp; Benchmark</h2>
+        <div>
+          <label for="households-input" class="block text-xs uppercase tracking-wider mb-1" style="color: var(--muted);">
+            U.S. Households Count
+          </label>
+          <input
+            id="households-input"
+            type="number"
+            min="1"
+            step="100000"
+            value={defaultHouseholds}
+            class="w-full px-3 py-2 rounded border text-sm font-mono bg-transparent"
+            style="border-color: var(--rule);"
+          />
+          <p class="text-xs mt-1" style="color: var(--muted);">
+            Default: 137,100,000 (Census / FRED TTLHH, Nov 2026 release). Editable for sensitivity checks.
+          </p>
+        </div>
+
+        <div class="text-xs space-y-1 pt-2 border-t" style="border-color: var(--rule); color: var(--muted);">
+          <p><strong>Gross Federal Debt ({latest.date}):</strong> ${(latest.gross / 1e12).toFixed(2)} trillion</p>
+          {latest.public && (
+            <p><strong>Debt Held by Public ({latest.date}):</strong> ${(latest.public / 1e12).toFixed(2)} trillion</p>
+          )}
+          <p><strong>Source:</strong> {meta.source} ({meta.vintage})</p>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-lg border flex flex-col justify-between space-y-4" style="background: var(--accent-soft); border-color: var(--rule);">
+        <div>
+          <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+            Gross Debt per Household
+          </p>
+          <p id="per-household-output" class="text-4xl font-bold font-mono mt-2">
+            ${initialPerHousehold.toLocaleString("en-US")}
+          </p>
+        </div>
+        <p class="text-xs" style="color: var(--muted);">
+          Formula: <code>Gross Federal Debt &divide; Households</code>. Gross debt includes intragovernmental holdings; see <a href="/about" class="underline">author &amp; methodology</a> notes.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline define:vars={{ grossDebt: latest.gross }}>
+    const input = document.getElementById("households-input");
+    const out = document.getElementById("per-household-output");
+
+    function update() {
+      const hh = Number(input?.value);
+      if (!hh || hh <= 0) {
+        out.textContent = "—";
+        return;
+      }
+      const val = Math.round(grossDebt / hh);
+      out.textContent = "$" + val.toLocaleString("en-US");
+    }
+
+    input?.addEventListener("input", update);
+  </script>
+</BaseLayout>

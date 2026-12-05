@@ -1,0 +1,126 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import minwageData from "../data/minwage.json";
+
+const latest = minwageData.latest;
+const peak = minwageData.peak;
+const meta = minwageData.meta;
+const states = minwageData.state_benchmarks;
+const seriesByYear = Object.fromEntries(
+  minwageData.series.map((row: { year: string; nominal: number; real_in_latest_dollars: number }) => [
+    row.year,
+    row,
+  ])
+);
+const y1968 = seriesByYear["1968"];
+const recentYears = minwageData.series.slice(-10).reverse();
+---
+
+<BaseLayout
+  title="Inflation-Adjusted Minimum Wage — Federal Ledger"
+  description="Federal and state minimum wages adjusted for CPI-U inflation, compared against historical peaks."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #08 &middot; {meta.vintage} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Inflation-Adjusted Minimum Wage
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Nominal federal minimum wages converted into constant dollars via BLS CPI-U so purchasing power can be compared across decades—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for CPI-U and wage series notes.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Current Federal Nominal ({latest.year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${latest.nominal.toFixed(2)}/hr</p>
+        <p class="text-xs" style="color: var(--muted);">
+          Real value in {latest.year} dollars: <strong>${latest.real_in_latest_dollars.toFixed(2)}/hr</strong> ({meta.source_wage}).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Real Peak ({peak.year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${peak.real_in_latest_dollars.toFixed(2)}/hr</p>
+        <p class="text-xs" style="color: var(--muted);">
+          Nominal rate then was ${peak.nominal.toFixed(2)}/hr; 1968 benchmark was ${y1968 ? y1968.real_in_latest_dollars.toFixed(2) : "—"} in {latest.year} dollars.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Purchasing Power Gap vs. {peak.year}
+        </p>
+        <p class="text-3xl font-bold font-mono">
+          -${Math.max(0, peak.real_in_latest_dollars - latest.real_in_latest_dollars).toFixed(2)}/hr
+        </p>
+        <p class="text-xs" style="color: var(--muted);">
+          Deflated using annual average {meta.source_cpi}.
+        </p>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="font-semibold text-base">Selected State Minimum Wage Benchmarks (2026)</h2>
+        <span class="text-xs font-mono" style="color: var(--muted);">Source: {meta.source_states}</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Jurisdiction</th>
+              <th class="py-2 pr-4">Statutory Rate</th>
+              <th class="py-2">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            {states.map((s: { state: string; nominal: number; notes: string }) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-medium">{s.state}</td>
+                <td class="py-2 pr-4 font-mono">${s.nominal.toFixed(2)}/hr</td>
+                <td class="py-2 text-xs" style="color: var(--muted);">{s.notes}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="font-semibold text-base">Recent 10 Years (Federal Nominal vs. Constant {latest.year} Dollars)</h2>
+        <span class="text-xs font-mono" style="color: var(--muted);">Series: FEDMINNFRWG &amp; CPIAUCSL</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Year</th>
+              <th class="py-2 pr-4">Nominal</th>
+              <th class="py-2 pr-4">Real ({latest.year} $)</th>
+              <th class="py-2">CPI-U Avg</th>
+            </tr>
+          </thead>
+          <tbody>
+            {recentYears.map((row: { year: string; nominal: number; real_in_latest_dollars: number; cpi_u: number }) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">{row.year}</td>
+                <td class="py-2 pr-4 font-mono">${row.nominal.toFixed(2)}</td>
+                <td class="py-2 pr-4 font-mono">${row.real_in_latest_dollars.toFixed(2)}</td>
+                <td class="py-2 font-mono">{row.cpi_u.toFixed(1)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
