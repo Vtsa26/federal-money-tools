@@ -30,6 +30,7 @@ jobs:
           python pipeline/spending_receipt.py
           python pipeline/inflation_cpi.py
           python pipeline/debt_to_gdp.py
+          python pipeline/deficit_history.py
 
       - name: Commit and push updated JSON
         run: |

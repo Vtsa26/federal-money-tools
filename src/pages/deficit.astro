@@ -1,0 +1,305 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import deficitData from "../data/deficit.json";
+
+type DeficitRow = {
+  year: string;
+  receipts_billions: number;
+  outlays_billions: number;
+  balance_billions: number;
+  real_balance_billions: number | null;
+  pct_of_gdp: number | null;
+};
+
+type LatestDeficit = DeficitRow & {
+  latest_gdp_year: string | null;
+  latest_pct_of_gdp: number | null;
+};
+
+type DeficitStats = {
+  total_years: number;
+  surplus_years: number;
+  deficit_years: number;
+  last_surplus_year: string | null;
+  last_surplus_billions: number | null;
+  worst_nominal_year: string;
+  worst_nominal_billions: number;
+  worst_real_year: string;
+  worst_real_billions: number;
+  worst_gdp_year: string;
+  worst_gdp_pct: number;
+};
+
+const meta = deficitData.meta;
+const latest = deficitData.latest as LatestDeficit;
+const stats = deficitData.stats as DeficitStats;
+const series = deficitData.series as DeficitRow[];
+
+const yearsDesc = [...series].reverse();
+const recentYears = yearsDesc.slice(0, 20);
+const rowMap = Object.fromEntries(series.map((row) => [row.year, row]));
+
+function fmtBillions(val: number | null, signed = false): string {
+  if (val === null) return "—";
+  const sign = signed ? (val > 0 ? "+" : val < 0 ? "-" : "") : val < 0 ? "-" : "";
+  const abs = Math.abs(val);
+  if (abs >= 1000) {
+    return `${sign}$${(abs / 1000).toFixed(2)}T`;
+  }
+  return `${sign}$${abs.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B`;
+}
+
+const defaultYearA = rowMap["2020"] ? "2020" : series[0].year;
+const defaultYearB = latest.year;
+const rowA = rowMap[defaultYearA] ?? series[0];
+const rowB = rowMap[defaultYearB] ?? latest;
+---
+
+<BaseLayout
+  title="U.S. Federal Deficit & Surplus History — Federal Ledger"
+  description="Explore U.S. federal budget deficits and surpluses from 1901 to present in nominal dollars, inflation-adjusted dollars, and percent of GDP."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #07 &middot; FY {meta.start_year}&ndash;FY {meta.latest_year} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        U.S. Federal Deficit &amp; Surplus History
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        {stats.total_years} fiscal years of federal receipts, outlays, and budget balances from OMB and Treasury records, adjusted to {meta.real_base_year} dollars using BLS CPI-U—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for fiscal-year definitions.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Latest Balance (FY {latest.year})
+        </p>
+        <p class="text-3xl font-bold font-mono">{fmtBillions(latest.balance_billions, true)}</p>
+        <p class="text-xs" style="color: var(--muted);">
+          {fmtBillions(latest.receipts_billions)} receipts vs. {fmtBillions(latest.outlays_billions)} outlays.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Share of GDP ({latest.latest_gdp_year ? `FY ${latest.latest_gdp_year}` : "Latest"})
+        </p>
+        <p class="text-3xl font-bold font-mono">
+          {latest.latest_pct_of_gdp !== null ? `${latest.latest_pct_of_gdp.toFixed(1)}%` : "N/A"}
+        </p>
+        <p class="text-xs" style="color: var(--muted);">
+          Historical peak deficit: {stats.worst_gdp_pct.toFixed(1)}% of GDP in FY {stats.worst_gdp_year}.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Last Federal Surplus
+        </p>
+        <p class="text-3xl font-bold font-mono">
+          {stats.last_surplus_year ? `FY ${stats.last_surplus_year}` : "None"}
+        </p>
+        <p class="text-xs" style="color: var(--muted);">
+          {fmtBillions(stats.last_surplus_billions, true)} nominal &middot; {stats.surplus_years} surplus yrs vs. {stats.deficit_years} deficit yrs since {meta.start_year}.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="deficit-compare"
+      data-series={JSON.stringify(rowMap)}
+      data-base-year={meta.real_base_year}
+      class="p-6 rounded-lg border space-y-5"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">Compare Any Two Fiscal Years</h2>
+          <p class="text-xs" style="color: var(--muted);">
+            Contrast nominal deficits, {meta.real_base_year} inflation-adjusted balances, and GDP shares side by side.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+          <button type="button" class="def-preset px-2 py-1 rounded border cursor-pointer" data-a="1943" data-b={defaultYearB} style="border-color: var(--rule);">1943 (WWII)</button>
+          <button type="button" class="def-preset px-2 py-1 rounded border cursor-pointer" data-a="2000" data-b={defaultYearB} style="border-color: var(--rule);">2000 (Surplus)</button>
+          <button type="button" class="def-preset px-2 py-1 rounded border cursor-pointer" data-a="2009" data-b={defaultYearB} style="border-color: var(--rule);">2009 (GFC)</button>
+          <button type="button" class="def-preset px-2 py-1 rounded border cursor-pointer" data-a="2020" data-b={defaultYearB} style="border-color: var(--rule);">2020 (COVID)</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="p-4 rounded border space-y-3" style="background: var(--bg); border-color: var(--rule);">
+          <label class="block space-y-1">
+            <span class="text-xs font-mono uppercase" style="color: var(--muted);">Fiscal Year A</span>
+            <select
+              id="def-year-a"
+              class="w-full px-3 py-2 rounded border font-mono text-base"
+              style="background: var(--card); border-color: var(--rule); color: var(--fg);"
+            >
+              {yearsDesc.map((row) => (
+                <option value={row.year} selected={row.year === defaultYearA}>
+                  FY {row.year}
+                </option>
+              ))}
+            </select>
+          </label>
+          <div class="grid grid-cols-2 gap-3 text-sm">
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">Nominal Balance</p>
+              <p id="a-nom" class="text-lg font-bold font-mono">{fmtBillions(rowA.balance_billions, true)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">{meta.real_base_year} Dollars</p>
+              <p id="a-real" class="text-lg font-bold font-mono" style="color: var(--accent);">{fmtBillions(rowA.real_balance_billions, true)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">% of GDP</p>
+              <p id="a-gdp" class="font-mono font-semibold">{rowA.pct_of_gdp !== null ? `${rowA.pct_of_gdp.toFixed(2)}%` : "—"}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">Receipts / Outlays</p>
+              <p id="a-io" class="font-mono text-xs">{fmtBillions(rowA.receipts_billions)} / {fmtBillions(rowA.outlays_billions)}</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 rounded border space-y-3" style="background: var(--bg); border-color: var(--rule);">
+          <label class="block space-y-1">
+            <span class="text-xs font-mono uppercase" style="color: var(--muted);">Fiscal Year B</span>
+            <select
+              id="def-year-b"
+              class="w-full px-3 py-2 rounded border font-mono text-base"
+              style="background: var(--card); border-color: var(--rule); color: var(--fg);"
+            >
+              {yearsDesc.map((row) => (
+                <option value={row.year} selected={row.year === defaultYearB}>
+                  FY {row.year}
+                </option>
+              ))}
+            </select>
+          </label>
+          <div class="grid grid-cols-2 gap-3 text-sm">
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">Nominal Balance</p>
+              <p id="b-nom" class="text-lg font-bold font-mono">{fmtBillions(rowB.balance_billions, true)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">{meta.real_base_year} Dollars</p>
+              <p id="b-real" class="text-lg font-bold font-mono" style="color: var(--accent);">{fmtBillions(rowB.real_balance_billions, true)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">% of GDP</p>
+              <p id="b-gdp" class="font-mono font-semibold">{rowB.pct_of_gdp !== null ? `${rowB.pct_of_gdp.toFixed(2)}%` : "—"}</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono uppercase" style="color: var(--muted);">Receipts / Outlays</p>
+              <p id="b-io" class="font-mono text-xs">{fmtBillions(rowB.receipts_billions)} / {fmtBillions(rowB.outlays_billions)}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-3 pt-1 text-xs font-mono" style="color: var(--muted);">
+        <div class="p-3 rounded border" style="background: var(--bg); border-color: var(--rule);">
+          Largest Nominal Deficit: <strong style="color: var(--fg);">FY {stats.worst_nominal_year} ({fmtBillions(stats.worst_nominal_billions, true)})</strong>
+        </div>
+        <div class="p-3 rounded border" style="background: var(--bg); border-color: var(--rule);">
+          Largest Real Deficit ({meta.real_base_year}$): <strong style="color: var(--fg);">FY {stats.worst_real_year} ({fmtBillions(stats.worst_real_billions, true)})</strong>
+        </div>
+        <div class="p-3 rounded border" style="background: var(--bg); border-color: var(--rule);">
+          Largest % of GDP: <strong style="color: var(--fg);">FY {stats.worst_gdp_year} ({stats.worst_gdp_pct.toFixed(1)}%)</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="font-semibold text-base">Recent 20 Fiscal Years</h2>
+        <span class="text-xs font-mono" style="color: var(--muted);">
+          Sources: {meta.source_fiscal} &middot; {meta.source_gdp_share}
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Fiscal Year</th>
+              <th class="py-2 pr-4">Receipts</th>
+              <th class="py-2 pr-4">Outlays</th>
+              <th class="py-2 pr-4">Nominal Balance</th>
+              <th class="py-2 pr-4">{meta.real_base_year} Dollars</th>
+              <th class="py-2 text-right">% of GDP</th>
+            </tr>
+          </thead>
+          <tbody>
+            {recentYears.map((row) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">FY {row.year}</td>
+                <td class="py-2 pr-4 font-mono">{fmtBillions(row.receipts_billions)}</td>
+                <td class="py-2 pr-4 font-mono">{fmtBillions(row.outlays_billions)}</td>
+                <td class="py-2 pr-4 font-mono font-semibold">{fmtBillions(row.balance_billions, true)}</td>
+                <td class="py-2 pr-4 font-mono">{fmtBillions(row.real_balance_billions, true)}</td>
+                <td class="py-2 font-mono text-right">
+                  {row.pct_of_gdp !== null ? `${row.pct_of_gdp.toFixed(2)}%` : "—"}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const root = document.getElementById("deficit-compare");
+    const selA = document.getElementById("def-year-a");
+    const selB = document.getElementById("def-year-b");
+    const presets = document.querySelectorAll(".def-preset");
+
+    if (root && selA && selB) {
+      const dataMap = JSON.parse(root.dataset.series || "{}");
+
+      function fmtB(val, signed) {
+        if (val === null || val === undefined) return "—";
+        const sign = signed ? (val > 0 ? "+" : val < 0 ? "-" : "") : val < 0 ? "-" : "";
+        const abs = Math.abs(val);
+        if (abs >= 1000) return `${sign}$${(abs / 1000).toFixed(2)}T`;
+        return `${sign}$${abs.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B`;
+      }
+
+      function renderSide(prefix, year) {
+        const row = dataMap[year];
+        if (!row) return;
+        const nom = document.getElementById(`${prefix}-nom`);
+        const real = document.getElementById(`${prefix}-real`);
+        const gdp = document.getElementById(`${prefix}-gdp`);
+        const io = document.getElementById(`${prefix}-io`);
+        if (nom) nom.textContent = fmtB(row.balance_billions, true);
+        if (real) real.textContent = fmtB(row.real_balance_billions, true);
+        if (gdp) gdp.textContent = row.pct_of_gdp !== null ? `${row.pct_of_gdp.toFixed(2)}%` : "—";
+        if (io) io.textContent = `${fmtB(row.receipts_billions, false)} / ${fmtB(row.outlays_billions, false)}`;
+      }
+
+      selA.addEventListener("change", () => renderSide("a", selA.value));
+      selB.addEventListener("change", () => renderSide("b", selB.value));
+
+      presets.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.dataset.a && dataMap[btn.dataset.a]) {
+            selA.value = btn.dataset.a;
+            renderSide("a", selA.value);
+          }
+          if (btn.dataset.b && dataMap[btn.dataset.b]) {
+            selB.value = btn.dataset.b;
+            renderSide("b", selB.value);
+          }
+        });
+      });
+    }
+  </script>
+</BaseLayout>
