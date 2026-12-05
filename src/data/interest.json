@@ -1,0 +1,2253 @@
+{
+  "meta": {
+    "source_interest": "U.S. BEA via FRED (A091RC1Q027SBEA)",
+    "source_receipts": "U.S. BEA via FRED (W006RC1Q027SBEA)",
+    "pulled": "2026-12-05",
+    "vintage": "quarterly SAAR (Billions of Dollars)",
+    "latest_quarter": "2026 Q3"
+  },
+  "latest": {
+    "date": "2026-07-01",
+    "quarter": "2026 Q3",
+    "interest_billions": 1328.83,
+    "tax_receipts_billions": 3839.72,
+    "pct_of_tax_receipts": 34.61,
+    "per_day_millions": 3640.6,
+    "per_second_dollars": 42137
+  },
+  "series": [
+    {
+      "date": "1947-01-01",
+      "quarter": "1947 Q1",
+      "interest_billions": 5.35,
+      "tax_receipts_billions": 36.86,
+      "pct_of_tax_receipts": 14.51
+    },
+    {
+      "date": "1947-04-01",
+      "quarter": "1947 Q2",
+      "interest_billions": 5.36,
+      "tax_receipts_billions": 36.32,
+      "pct_of_tax_receipts": 14.76
+    },
+    {
+      "date": "1947-07-01",
+      "quarter": "1947 Q3",
+      "interest_billions": 5.36,
+      "tax_receipts_billions": 36.26,
+      "pct_of_tax_receipts": 14.78
+    },
+    {
+      "date": "1947-10-01",
+      "quarter": "1947 Q4",
+      "interest_billions": 5.44,
+      "tax_receipts_billions": 38.74,
+      "pct_of_tax_receipts": 14.04
+    },
+    {
+      "date": "1948-01-01",
+      "quarter": "1948 Q1",
+      "interest_billions": 5.48,
+      "tax_receipts_billions": 38.95,
+      "pct_of_tax_receipts": 14.07
+    },
+    {
+      "date": "1948-04-01",
+      "quarter": "1948 Q2",
+      "interest_billions": 5.51,
+      "tax_receipts_billions": 37.68,
+      "pct_of_tax_receipts": 14.62
+    },
+    {
+      "date": "1948-07-01",
+      "quarter": "1948 Q3",
+      "interest_billions": 5.55,
+      "tax_receipts_billions": 36.74,
+      "pct_of_tax_receipts": 15.11
+    },
+    {
+      "date": "1948-10-01",
+      "quarter": "1948 Q4",
+      "interest_billions": 5.68,
+      "tax_receipts_billions": 36.53,
+      "pct_of_tax_receipts": 15.55
+    },
+    {
+      "date": "1949-01-01",
+      "quarter": "1949 Q1",
+      "interest_billions": 5.78,
+      "tax_receipts_billions": 34.42,
+      "pct_of_tax_receipts": 16.79
+    },
+    {
+      "date": "1949-04-01",
+      "quarter": "1949 Q2",
+      "interest_billions": 5.85,
+      "tax_receipts_billions": 32.52,
+      "pct_of_tax_receipts": 17.99
+    },
+    {
+      "date": "1949-07-01",
+      "quarter": "1949 Q3",
+      "interest_billions": 5.9,
+      "tax_receipts_billions": 32.32,
+      "pct_of_tax_receipts": 18.25
+    },
+    {
+      "date": "1949-10-01",
+      "quarter": "1949 Q4",
+      "interest_billions": 5.98,
+      "tax_receipts_billions": 31.34,
+      "pct_of_tax_receipts": 19.08
+    },
+    {
+      "date": "1950-01-01",
+      "quarter": "1950 Q1",
+      "interest_billions": 6.05,
+      "tax_receipts_billions": 35.86,
+      "pct_of_tax_receipts": 16.87
+    },
+    {
+      "date": "1950-04-01",
+      "quarter": "1950 Q2",
+      "interest_billions": 6.13,
+      "tax_receipts_billions": 40.02,
+      "pct_of_tax_receipts": 15.32
+    },
+    {
+      "date": "1950-07-01",
+      "quarter": "1950 Q3",
+      "interest_billions": 6.24,
+      "tax_receipts_billions": 46.12,
+      "pct_of_tax_receipts": 13.53
+    },
+    {
+      "date": "1950-10-01",
+      "quarter": "1950 Q4",
+      "interest_billions": 6.33,
+      "tax_receipts_billions": 50.49,
+      "pct_of_tax_receipts": 12.54
+    },
+    {
+      "date": "1951-01-01",
+      "quarter": "1951 Q1",
+      "interest_billions": 6.43,
+      "tax_receipts_billions": 57.63,
+      "pct_of_tax_receipts": 11.16
+    },
+    {
+      "date": "1951-04-01",
+      "quarter": "1951 Q2",
+      "interest_billions": 6.47,
+      "tax_receipts_billions": 54.64,
+      "pct_of_tax_receipts": 11.84
+    },
+    {
+      "date": "1951-07-01",
+      "quarter": "1951 Q3",
+      "interest_billions": 6.55,
+      "tax_receipts_billions": 54.03,
+      "pct_of_tax_receipts": 12.12
+    },
+    {
+      "date": "1951-10-01",
+      "quarter": "1951 Q4",
+      "interest_billions": 6.68,
+      "tax_receipts_billions": 57.64,
+      "pct_of_tax_receipts": 11.59
+    },
+    {
+      "date": "1952-01-01",
+      "quarter": "1952 Q1",
+      "interest_billions": 6.73,
+      "tax_receipts_billions": 57.48,
+      "pct_of_tax_receipts": 11.71
+    },
+    {
+      "date": "1952-04-01",
+      "quarter": "1952 Q2",
+      "interest_billions": 6.76,
+      "tax_receipts_billions": 57.68,
+      "pct_of_tax_receipts": 11.72
+    },
+    {
+      "date": "1952-07-01",
+      "quarter": "1952 Q3",
+      "interest_billions": 6.85,
+      "tax_receipts_billions": 58.08,
+      "pct_of_tax_receipts": 11.79
+    },
+    {
+      "date": "1952-10-01",
+      "quarter": "1952 Q4",
+      "interest_billions": 6.97,
+      "tax_receipts_billions": 61.04,
+      "pct_of_tax_receipts": 11.42
+    },
+    {
+      "date": "1953-01-01",
+      "quarter": "1953 Q1",
+      "interest_billions": 7.09,
+      "tax_receipts_billions": 62.7,
+      "pct_of_tax_receipts": 11.31
+    },
+    {
+      "date": "1953-04-01",
+      "quarter": "1953 Q2",
+      "interest_billions": 7.16,
+      "tax_receipts_billions": 62.96,
+      "pct_of_tax_receipts": 11.37
+    },
+    {
+      "date": "1953-07-01",
+      "quarter": "1953 Q3",
+      "interest_billions": 7.28,
+      "tax_receipts_billions": 62.0,
+      "pct_of_tax_receipts": 11.74
+    },
+    {
+      "date": "1953-10-01",
+      "quarter": "1953 Q4",
+      "interest_billions": 7.38,
+      "tax_receipts_billions": 56.93,
+      "pct_of_tax_receipts": 12.96
+    },
+    {
+      "date": "1954-01-01",
+      "quarter": "1954 Q1",
+      "interest_billions": 7.51,
+      "tax_receipts_billions": 53.24,
+      "pct_of_tax_receipts": 14.11
+    },
+    {
+      "date": "1954-04-01",
+      "quarter": "1954 Q2",
+      "interest_billions": 7.61,
+      "tax_receipts_billions": 53.36,
+      "pct_of_tax_receipts": 14.26
+    },
+    {
+      "date": "1954-07-01",
+      "quarter": "1954 Q3",
+      "interest_billions": 7.7,
+      "tax_receipts_billions": 54.01,
+      "pct_of_tax_receipts": 14.26
+    },
+    {
+      "date": "1954-10-01",
+      "quarter": "1954 Q4",
+      "interest_billions": 7.76,
+      "tax_receipts_billions": 55.99,
+      "pct_of_tax_receipts": 13.86
+    },
+    {
+      "date": "1955-01-01",
+      "quarter": "1955 Q1",
+      "interest_billions": 7.75,
+      "tax_receipts_billions": 59.23,
+      "pct_of_tax_receipts": 13.08
+    },
+    {
+      "date": "1955-04-01",
+      "quarter": "1955 Q2",
+      "interest_billions": 7.73,
+      "tax_receipts_billions": 61.02,
+      "pct_of_tax_receipts": 12.67
+    },
+    {
+      "date": "1955-07-01",
+      "quarter": "1955 Q3",
+      "interest_billions": 7.97,
+      "tax_receipts_billions": 62.49,
+      "pct_of_tax_receipts": 12.75
+    },
+    {
+      "date": "1955-10-01",
+      "quarter": "1955 Q4",
+      "interest_billions": 8.23,
+      "tax_receipts_billions": 64.13,
+      "pct_of_tax_receipts": 12.83
+    },
+    {
+      "date": "1956-01-01",
+      "quarter": "1956 Q1",
+      "interest_billions": 8.3,
+      "tax_receipts_billions": 63.94,
+      "pct_of_tax_receipts": 12.98
+    },
+    {
+      "date": "1956-04-01",
+      "quarter": "1956 Q2",
+      "interest_billions": 8.65,
+      "tax_receipts_billions": 65.18,
+      "pct_of_tax_receipts": 13.27
+    },
+    {
+      "date": "1956-07-01",
+      "quarter": "1956 Q3",
+      "interest_billions": 8.92,
+      "tax_receipts_billions": 64.96,
+      "pct_of_tax_receipts": 13.73
+    },
+    {
+      "date": "1956-10-01",
+      "quarter": "1956 Q4",
+      "interest_billions": 9.51,
+      "tax_receipts_billions": 67.64,
+      "pct_of_tax_receipts": 14.06
+    },
+    {
+      "date": "1957-01-01",
+      "quarter": "1957 Q1",
+      "interest_billions": 9.46,
+      "tax_receipts_billions": 68.53,
+      "pct_of_tax_receipts": 13.8
+    },
+    {
+      "date": "1957-04-01",
+      "quarter": "1957 Q2",
+      "interest_billions": 9.78,
+      "tax_receipts_billions": 67.94,
+      "pct_of_tax_receipts": 14.4
+    },
+    {
+      "date": "1957-07-01",
+      "quarter": "1957 Q3",
+      "interest_billions": 9.98,
+      "tax_receipts_billions": 67.79,
+      "pct_of_tax_receipts": 14.72
+    },
+    {
+      "date": "1957-10-01",
+      "quarter": "1957 Q4",
+      "interest_billions": 10.37,
+      "tax_receipts_billions": 65.16,
+      "pct_of_tax_receipts": 15.91
+    },
+    {
+      "date": "1958-01-01",
+      "quarter": "1958 Q1",
+      "interest_billions": 9.9,
+      "tax_receipts_billions": 61.63,
+      "pct_of_tax_receipts": 16.06
+    },
+    {
+      "date": "1958-04-01",
+      "quarter": "1958 Q2",
+      "interest_billions": 9.84,
+      "tax_receipts_billions": 61.63,
+      "pct_of_tax_receipts": 15.97
+    },
+    {
+      "date": "1958-07-01",
+      "quarter": "1958 Q3",
+      "interest_billions": 10.04,
+      "tax_receipts_billions": 64.8,
+      "pct_of_tax_receipts": 15.49
+    },
+    {
+      "date": "1958-10-01",
+      "quarter": "1958 Q4",
+      "interest_billions": 10.4,
+      "tax_receipts_billions": 68.41,
+      "pct_of_tax_receipts": 15.2
+    },
+    {
+      "date": "1959-01-01",
+      "quarter": "1959 Q1",
+      "interest_billions": 11.33,
+      "tax_receipts_billions": 70.63,
+      "pct_of_tax_receipts": 16.04
+    },
+    {
+      "date": "1959-04-01",
+      "quarter": "1959 Q2",
+      "interest_billions": 10.96,
+      "tax_receipts_billions": 74.06,
+      "pct_of_tax_receipts": 14.8
+    },
+    {
+      "date": "1959-07-01",
+      "quarter": "1959 Q3",
+      "interest_billions": 11.5,
+      "tax_receipts_billions": 72.15,
+      "pct_of_tax_receipts": 15.94
+    },
+    {
+      "date": "1959-10-01",
+      "quarter": "1959 Q4",
+      "interest_billions": 11.97,
+      "tax_receipts_billions": 72.5,
+      "pct_of_tax_receipts": 16.51
+    },
+    {
+      "date": "1960-01-01",
+      "quarter": "1960 Q1",
+      "interest_billions": 13.97,
+      "tax_receipts_billions": 77.18,
+      "pct_of_tax_receipts": 18.1
+    },
+    {
+      "date": "1960-04-01",
+      "quarter": "1960 Q2",
+      "interest_billions": 13.97,
+      "tax_receipts_billions": 75.82,
+      "pct_of_tax_receipts": 18.43
+    },
+    {
+      "date": "1960-07-01",
+      "quarter": "1960 Q3",
+      "interest_billions": 13.83,
+      "tax_receipts_billions": 75.24,
+      "pct_of_tax_receipts": 18.38
+    },
+    {
+      "date": "1960-10-01",
+      "quarter": "1960 Q4",
+      "interest_billions": 13.75,
+      "tax_receipts_billions": 73.98,
+      "pct_of_tax_receipts": 18.59
+    },
+    {
+      "date": "1961-01-01",
+      "quarter": "1961 Q1",
+      "interest_billions": 13.69,
+      "tax_receipts_billions": 73.82,
+      "pct_of_tax_receipts": 18.55
+    },
+    {
+      "date": "1961-04-01",
+      "quarter": "1961 Q2",
+      "interest_billions": 13.75,
+      "tax_receipts_billions": 75.66,
+      "pct_of_tax_receipts": 18.17
+    },
+    {
+      "date": "1961-07-01",
+      "quarter": "1961 Q3",
+      "interest_billions": 13.98,
+      "tax_receipts_billions": 77.32,
+      "pct_of_tax_receipts": 18.08
+    },
+    {
+      "date": "1961-10-01",
+      "quarter": "1961 Q4",
+      "interest_billions": 14.19,
+      "tax_receipts_billions": 80.29,
+      "pct_of_tax_receipts": 17.67
+    },
+    {
+      "date": "1962-01-01",
+      "quarter": "1962 Q1",
+      "interest_billions": 14.52,
+      "tax_receipts_billions": 80.14,
+      "pct_of_tax_receipts": 18.12
+    },
+    {
+      "date": "1962-04-01",
+      "quarter": "1962 Q2",
+      "interest_billions": 14.97,
+      "tax_receipts_billions": 81.32,
+      "pct_of_tax_receipts": 18.41
+    },
+    {
+      "date": "1962-07-01",
+      "quarter": "1962 Q3",
+      "interest_billions": 15.32,
+      "tax_receipts_billions": 83.65,
+      "pct_of_tax_receipts": 18.31
+    },
+    {
+      "date": "1962-10-01",
+      "quarter": "1962 Q4",
+      "interest_billions": 15.62,
+      "tax_receipts_billions": 84.8,
+      "pct_of_tax_receipts": 18.42
+    },
+    {
+      "date": "1963-01-01",
+      "quarter": "1963 Q1",
+      "interest_billions": 15.8,
+      "tax_receipts_billions": 85.45,
+      "pct_of_tax_receipts": 18.49
+    },
+    {
+      "date": "1963-04-01",
+      "quarter": "1963 Q2",
+      "interest_billions": 16.06,
+      "tax_receipts_billions": 87.5,
+      "pct_of_tax_receipts": 18.35
+    },
+    {
+      "date": "1963-07-01",
+      "quarter": "1963 Q3",
+      "interest_billions": 16.4,
+      "tax_receipts_billions": 88.36,
+      "pct_of_tax_receipts": 18.56
+    },
+    {
+      "date": "1963-10-01",
+      "quarter": "1963 Q4",
+      "interest_billions": 16.75,
+      "tax_receipts_billions": 89.54,
+      "pct_of_tax_receipts": 18.71
+    },
+    {
+      "date": "1964-01-01",
+      "quarter": "1964 Q1",
+      "interest_billions": 17.09,
+      "tax_receipts_billions": 87.56,
+      "pct_of_tax_receipts": 19.52
+    },
+    {
+      "date": "1964-04-01",
+      "quarter": "1964 Q2",
+      "interest_billions": 17.33,
+      "tax_receipts_billions": 83.65,
+      "pct_of_tax_receipts": 20.72
+    },
+    {
+      "date": "1964-07-01",
+      "quarter": "1964 Q3",
+      "interest_billions": 17.67,
+      "tax_receipts_billions": 85.96,
+      "pct_of_tax_receipts": 20.56
+    },
+    {
+      "date": "1964-10-01",
+      "quarter": "1964 Q4",
+      "interest_billions": 17.87,
+      "tax_receipts_billions": 87.43,
+      "pct_of_tax_receipts": 20.44
+    },
+    {
+      "date": "1965-01-01",
+      "quarter": "1965 Q1",
+      "interest_billions": 18.16,
+      "tax_receipts_billions": 93.35,
+      "pct_of_tax_receipts": 19.45
+    },
+    {
+      "date": "1965-04-01",
+      "quarter": "1965 Q2",
+      "interest_billions": 18.48,
+      "tax_receipts_billions": 94.83,
+      "pct_of_tax_receipts": 19.49
+    },
+    {
+      "date": "1965-07-01",
+      "quarter": "1965 Q3",
+      "interest_billions": 18.67,
+      "tax_receipts_billions": 92.92,
+      "pct_of_tax_receipts": 20.09
+    },
+    {
+      "date": "1965-10-01",
+      "quarter": "1965 Q4",
+      "interest_billions": 19.06,
+      "tax_receipts_billions": 96.12,
+      "pct_of_tax_receipts": 19.83
+    },
+    {
+      "date": "1966-01-01",
+      "quarter": "1966 Q1",
+      "interest_billions": 19.44,
+      "tax_receipts_billions": 98.69,
+      "pct_of_tax_receipts": 19.7
+    },
+    {
+      "date": "1966-04-01",
+      "quarter": "1966 Q2",
+      "interest_billions": 20.01,
+      "tax_receipts_billions": 102.97,
+      "pct_of_tax_receipts": 19.43
+    },
+    {
+      "date": "1966-07-01",
+      "quarter": "1966 Q3",
+      "interest_billions": 20.49,
+      "tax_receipts_billions": 104.3,
+      "pct_of_tax_receipts": 19.65
+    },
+    {
+      "date": "1966-10-01",
+      "quarter": "1966 Q4",
+      "interest_billions": 21.12,
+      "tax_receipts_billions": 106.27,
+      "pct_of_tax_receipts": 19.87
+    },
+    {
+      "date": "1967-01-01",
+      "quarter": "1967 Q1",
+      "interest_billions": 21.55,
+      "tax_receipts_billions": 105.79,
+      "pct_of_tax_receipts": 20.37
+    },
+    {
+      "date": "1967-04-01",
+      "quarter": "1967 Q2",
+      "interest_billions": 21.62,
+      "tax_receipts_billions": 105.57,
+      "pct_of_tax_receipts": 20.48
+    },
+    {
+      "date": "1967-07-01",
+      "quarter": "1967 Q3",
+      "interest_billions": 21.91,
+      "tax_receipts_billions": 108.37,
+      "pct_of_tax_receipts": 20.22
+    },
+    {
+      "date": "1967-10-01",
+      "quarter": "1967 Q4",
+      "interest_billions": 22.64,
+      "tax_receipts_billions": 111.94,
+      "pct_of_tax_receipts": 20.23
+    },
+    {
+      "date": "1968-01-01",
+      "quarter": "1968 Q1",
+      "interest_billions": 23.5,
+      "tax_receipts_billions": 118.23,
+      "pct_of_tax_receipts": 19.88
+    },
+    {
+      "date": "1968-04-01",
+      "quarter": "1968 Q2",
+      "interest_billions": 24.37,
+      "tax_receipts_billions": 121.9,
+      "pct_of_tax_receipts": 19.99
+    },
+    {
+      "date": "1968-07-01",
+      "quarter": "1968 Q3",
+      "interest_billions": 24.97,
+      "tax_receipts_billions": 132.15,
+      "pct_of_tax_receipts": 18.9
+    },
+    {
+      "date": "1968-10-01",
+      "quarter": "1968 Q4",
+      "interest_billions": 25.36,
+      "tax_receipts_billions": 136.58,
+      "pct_of_tax_receipts": 18.57
+    },
+    {
+      "date": "1969-01-01",
+      "quarter": "1969 Q1",
+      "interest_billions": 25.66,
+      "tax_receipts_billions": 143.02,
+      "pct_of_tax_receipts": 17.94
+    },
+    {
+      "date": "1969-04-01",
+      "quarter": "1969 Q2",
+      "interest_billions": 26.66,
+      "tax_receipts_billions": 145.06,
+      "pct_of_tax_receipts": 18.38
+    },
+    {
+      "date": "1969-07-01",
+      "quarter": "1969 Q3",
+      "interest_billions": 27.82,
+      "tax_receipts_billions": 141.65,
+      "pct_of_tax_receipts": 19.64
+    },
+    {
+      "date": "1969-10-01",
+      "quarter": "1969 Q4",
+      "interest_billions": 29.71,
+      "tax_receipts_billions": 142.07,
+      "pct_of_tax_receipts": 20.91
+    },
+    {
+      "date": "1970-01-01",
+      "quarter": "1970 Q1",
+      "interest_billions": 31.52,
+      "tax_receipts_billions": 135.75,
+      "pct_of_tax_receipts": 23.22
+    },
+    {
+      "date": "1970-04-01",
+      "quarter": "1970 Q2",
+      "interest_billions": 32.88,
+      "tax_receipts_billions": 136.87,
+      "pct_of_tax_receipts": 24.02
+    },
+    {
+      "date": "1970-07-01",
+      "quarter": "1970 Q3",
+      "interest_billions": 34.27,
+      "tax_receipts_billions": 132.8,
+      "pct_of_tax_receipts": 25.81
+    },
+    {
+      "date": "1970-10-01",
+      "quarter": "1970 Q4",
+      "interest_billions": 34.64,
+      "tax_receipts_billions": 132.3,
+      "pct_of_tax_receipts": 26.18
+    },
+    {
+      "date": "1971-01-01",
+      "quarter": "1971 Q1",
+      "interest_billions": 34.74,
+      "tax_receipts_billions": 133.25,
+      "pct_of_tax_receipts": 26.07
+    },
+    {
+      "date": "1971-04-01",
+      "quarter": "1971 Q2",
+      "interest_billions": 34.76,
+      "tax_receipts_billions": 134.87,
+      "pct_of_tax_receipts": 25.77
+    },
+    {
+      "date": "1971-07-01",
+      "quarter": "1971 Q3",
+      "interest_billions": 35.41,
+      "tax_receipts_billions": 135.28,
+      "pct_of_tax_receipts": 26.18
+    },
+    {
+      "date": "1971-10-01",
+      "quarter": "1971 Q4",
+      "interest_billions": 36.03,
+      "tax_receipts_billions": 137.65,
+      "pct_of_tax_receipts": 26.18
+    },
+    {
+      "date": "1972-01-01",
+      "quarter": "1972 Q1",
+      "interest_billions": 36.53,
+      "tax_receipts_billions": 150.63,
+      "pct_of_tax_receipts": 24.25
+    },
+    {
+      "date": "1972-04-01",
+      "quarter": "1972 Q2",
+      "interest_billions": 37.18,
+      "tax_receipts_billions": 153.08,
+      "pct_of_tax_receipts": 24.29
+    },
+    {
+      "date": "1972-07-01",
+      "quarter": "1972 Q3",
+      "interest_billions": 37.89,
+      "tax_receipts_billions": 155.1,
+      "pct_of_tax_receipts": 24.43
+    },
+    {
+      "date": "1972-10-01",
+      "quarter": "1972 Q4",
+      "interest_billions": 38.92,
+      "tax_receipts_billions": 161.26,
+      "pct_of_tax_receipts": 24.13
+    },
+    {
+      "date": "1973-01-01",
+      "quarter": "1973 Q1",
+      "interest_billions": 40.94,
+      "tax_receipts_billions": 163.72,
+      "pct_of_tax_receipts": 25.01
+    },
+    {
+      "date": "1973-04-01",
+      "quarter": "1973 Q2",
+      "interest_billions": 42.64,
+      "tax_receipts_billions": 166.46,
+      "pct_of_tax_receipts": 25.62
+    },
+    {
+      "date": "1973-07-01",
+      "quarter": "1973 Q3",
+      "interest_billions": 44.2,
+      "tax_receipts_billions": 168.66,
+      "pct_of_tax_receipts": 26.21
+    },
+    {
+      "date": "1973-10-01",
+      "quarter": "1973 Q4",
+      "interest_billions": 45.38,
+      "tax_receipts_billions": 175.88,
+      "pct_of_tax_receipts": 25.8
+    },
+    {
+      "date": "1974-01-01",
+      "quarter": "1974 Q1",
+      "interest_billions": 46.18,
+      "tax_receipts_billions": 177.04,
+      "pct_of_tax_receipts": 26.08
+    },
+    {
+      "date": "1974-04-01",
+      "quarter": "1974 Q2",
+      "interest_billions": 47.38,
+      "tax_receipts_billions": 184.56,
+      "pct_of_tax_receipts": 25.67
+    },
+    {
+      "date": "1974-07-01",
+      "quarter": "1974 Q3",
+      "interest_billions": 48.86,
+      "tax_receipts_billions": 193.83,
+      "pct_of_tax_receipts": 25.21
+    },
+    {
+      "date": "1974-10-01",
+      "quarter": "1974 Q4",
+      "interest_billions": 49.52,
+      "tax_receipts_billions": 190.65,
+      "pct_of_tax_receipts": 25.97
+    },
+    {
+      "date": "1975-01-01",
+      "quarter": "1975 Q1",
+      "interest_billions": 50.29,
+      "tax_receipts_billions": 183.94,
+      "pct_of_tax_receipts": 27.34
+    },
+    {
+      "date": "1975-04-01",
+      "quarter": "1975 Q2",
+      "interest_billions": 51.47,
+      "tax_receipts_billions": 150.56,
+      "pct_of_tax_receipts": 34.19
+    },
+    {
+      "date": "1975-07-01",
+      "quarter": "1975 Q3",
+      "interest_billions": 53.04,
+      "tax_receipts_billions": 192.62,
+      "pct_of_tax_receipts": 27.54
+    },
+    {
+      "date": "1975-10-01",
+      "quarter": "1975 Q4",
+      "interest_billions": 55.07,
+      "tax_receipts_billions": 198.7,
+      "pct_of_tax_receipts": 27.72
+    },
+    {
+      "date": "1976-01-01",
+      "quarter": "1976 Q1",
+      "interest_billions": 56.87,
+      "tax_receipts_billions": 204.38,
+      "pct_of_tax_receipts": 27.83
+    },
+    {
+      "date": "1976-04-01",
+      "quarter": "1976 Q2",
+      "interest_billions": 58.09,
+      "tax_receipts_billions": 209.75,
+      "pct_of_tax_receipts": 27.69
+    },
+    {
+      "date": "1976-07-01",
+      "quarter": "1976 Q3",
+      "interest_billions": 59.44,
+      "tax_receipts_billions": 215.43,
+      "pct_of_tax_receipts": 27.59
+    },
+    {
+      "date": "1976-10-01",
+      "quarter": "1976 Q4",
+      "interest_billions": 61.18,
+      "tax_receipts_billions": 220.0,
+      "pct_of_tax_receipts": 27.81
+    },
+    {
+      "date": "1977-01-01",
+      "quarter": "1977 Q1",
+      "interest_billions": 62.04,
+      "tax_receipts_billions": 228.93,
+      "pct_of_tax_receipts": 27.1
+    },
+    {
+      "date": "1977-04-01",
+      "quarter": "1977 Q2",
+      "interest_billions": 63.78,
+      "tax_receipts_billions": 239.91,
+      "pct_of_tax_receipts": 26.58
+    },
+    {
+      "date": "1977-07-01",
+      "quarter": "1977 Q3",
+      "interest_billions": 65.78,
+      "tax_receipts_billions": 244.42,
+      "pct_of_tax_receipts": 26.91
+    },
+    {
+      "date": "1977-10-01",
+      "quarter": "1977 Q4",
+      "interest_billions": 69.44,
+      "tax_receipts_billions": 253.3,
+      "pct_of_tax_receipts": 27.41
+    },
+    {
+      "date": "1978-01-01",
+      "quarter": "1978 Q1",
+      "interest_billions": 73.96,
+      "tax_receipts_billions": 252.62,
+      "pct_of_tax_receipts": 29.28
+    },
+    {
+      "date": "1978-04-01",
+      "quarter": "1978 Q2",
+      "interest_billions": 77.34,
+      "tax_receipts_billions": 275.45,
+      "pct_of_tax_receipts": 28.08
+    },
+    {
+      "date": "1978-07-01",
+      "quarter": "1978 Q3",
+      "interest_billions": 80.94,
+      "tax_receipts_billions": 288.51,
+      "pct_of_tax_receipts": 28.05
+    },
+    {
+      "date": "1978-10-01",
+      "quarter": "1978 Q4",
+      "interest_billions": 84.2,
+      "tax_receipts_billions": 302.72,
+      "pct_of_tax_receipts": 27.81
+    },
+    {
+      "date": "1979-01-01",
+      "quarter": "1979 Q1",
+      "interest_billions": 87.56,
+      "tax_receipts_billions": 305.11,
+      "pct_of_tax_receipts": 28.7
+    },
+    {
+      "date": "1979-04-01",
+      "quarter": "1979 Q2",
+      "interest_billions": 89.91,
+      "tax_receipts_billions": 313.48,
+      "pct_of_tax_receipts": 28.68
+    },
+    {
+      "date": "1979-07-01",
+      "quarter": "1979 Q3",
+      "interest_billions": 92.28,
+      "tax_receipts_billions": 321.24,
+      "pct_of_tax_receipts": 28.73
+    },
+    {
+      "date": "1979-10-01",
+      "quarter": "1979 Q4",
+      "interest_billions": 96.07,
+      "tax_receipts_billions": 327.62,
+      "pct_of_tax_receipts": 29.32
+    },
+    {
+      "date": "1980-01-01",
+      "quarter": "1980 Q1",
+      "interest_billions": 102.25,
+      "tax_receipts_billions": 334.37,
+      "pct_of_tax_receipts": 30.58
+    },
+    {
+      "date": "1980-04-01",
+      "quarter": "1980 Q2",
+      "interest_billions": 107.26,
+      "tax_receipts_billions": 329.16,
+      "pct_of_tax_receipts": 32.59
+    },
+    {
+      "date": "1980-07-01",
+      "quarter": "1980 Q3",
+      "interest_billions": 108.07,
+      "tax_receipts_billions": 346.54,
+      "pct_of_tax_receipts": 31.19
+    },
+    {
+      "date": "1980-10-01",
+      "quarter": "1980 Q4",
+      "interest_billions": 112.53,
+      "tax_receipts_billions": 367.91,
+      "pct_of_tax_receipts": 30.59
+    },
+    {
+      "date": "1981-01-01",
+      "quarter": "1981 Q1",
+      "interest_billions": 126.03,
+      "tax_receipts_billions": 389.14,
+      "pct_of_tax_receipts": 32.39
+    },
+    {
+      "date": "1981-04-01",
+      "quarter": "1981 Q2",
+      "interest_billions": 129.54,
+      "tax_receipts_billions": 393.07,
+      "pct_of_tax_receipts": 32.96
+    },
+    {
+      "date": "1981-07-01",
+      "quarter": "1981 Q3",
+      "interest_billions": 135.74,
+      "tax_receipts_billions": 404.74,
+      "pct_of_tax_receipts": 33.54
+    },
+    {
+      "date": "1981-10-01",
+      "quarter": "1981 Q4",
+      "interest_billions": 142.4,
+      "tax_receipts_billions": 390.2,
+      "pct_of_tax_receipts": 36.49
+    },
+    {
+      "date": "1982-01-01",
+      "quarter": "1982 Q1",
+      "interest_billions": 146.8,
+      "tax_receipts_billions": 373.5,
+      "pct_of_tax_receipts": 39.3
+    },
+    {
+      "date": "1982-04-01",
+      "quarter": "1982 Q2",
+      "interest_billions": 150.91,
+      "tax_receipts_billions": 377.7,
+      "pct_of_tax_receipts": 39.95
+    },
+    {
+      "date": "1982-07-01",
+      "quarter": "1982 Q3",
+      "interest_billions": 155.93,
+      "tax_receipts_billions": 366.54,
+      "pct_of_tax_receipts": 42.54
+    },
+    {
+      "date": "1982-10-01",
+      "quarter": "1982 Q4",
+      "interest_billions": 157.08,
+      "tax_receipts_billions": 369.32,
+      "pct_of_tax_receipts": 42.53
+    },
+    {
+      "date": "1983-01-01",
+      "quarter": "1983 Q1",
+      "interest_billions": 158.89,
+      "tax_receipts_billions": 366.03,
+      "pct_of_tax_receipts": 43.41
+    },
+    {
+      "date": "1983-04-01",
+      "quarter": "1983 Q2",
+      "interest_billions": 163.14,
+      "tax_receipts_billions": 388.04,
+      "pct_of_tax_receipts": 42.04
+    },
+    {
+      "date": "1983-07-01",
+      "quarter": "1983 Q3",
+      "interest_billions": 170.05,
+      "tax_receipts_billions": 377.33,
+      "pct_of_tax_receipts": 45.07
+    },
+    {
+      "date": "1983-10-01",
+      "quarter": "1983 Q4",
+      "interest_billions": 175.81,
+      "tax_receipts_billions": 386.55,
+      "pct_of_tax_receipts": 45.48
+    },
+    {
+      "date": "1984-01-01",
+      "quarter": "1984 Q1",
+      "interest_billions": 182.8,
+      "tax_receipts_billions": 401.0,
+      "pct_of_tax_receipts": 45.59
+    },
+    {
+      "date": "1984-04-01",
+      "quarter": "1984 Q2",
+      "interest_billions": 188.41,
+      "tax_receipts_billions": 407.19,
+      "pct_of_tax_receipts": 46.27
+    },
+    {
+      "date": "1984-07-01",
+      "quarter": "1984 Q3",
+      "interest_billions": 198.79,
+      "tax_receipts_billions": 409.79,
+      "pct_of_tax_receipts": 48.51
+    },
+    {
+      "date": "1984-10-01",
+      "quarter": "1984 Q4",
+      "interest_billions": 205.31,
+      "tax_receipts_billions": 420.74,
+      "pct_of_tax_receipts": 48.8
+    },
+    {
+      "date": "1985-01-01",
+      "quarter": "1985 Q1",
+      "interest_billions": 208.26,
+      "tax_receipts_billions": 458.53,
+      "pct_of_tax_receipts": 45.42
+    },
+    {
+      "date": "1985-04-01",
+      "quarter": "1985 Q2",
+      "interest_billions": 213.14,
+      "tax_receipts_billions": 411.41,
+      "pct_of_tax_receipts": 51.81
+    },
+    {
+      "date": "1985-07-01",
+      "quarter": "1985 Q3",
+      "interest_billions": 214.52,
+      "tax_receipts_billions": 449.82,
+      "pct_of_tax_receipts": 47.69
+    },
+    {
+      "date": "1985-10-01",
+      "quarter": "1985 Q4",
+      "interest_billions": 219.04,
+      "tax_receipts_billions": 451.88,
+      "pct_of_tax_receipts": 48.47
+    },
+    {
+      "date": "1986-01-01",
+      "quarter": "1986 Q1",
+      "interest_billions": 222.57,
+      "tax_receipts_billions": 450.79,
+      "pct_of_tax_receipts": 49.37
+    },
+    {
+      "date": "1986-04-01",
+      "quarter": "1986 Q2",
+      "interest_billions": 224.28,
+      "tax_receipts_billions": 452.34,
+      "pct_of_tax_receipts": 49.58
+    },
+    {
+      "date": "1986-07-01",
+      "quarter": "1986 Q3",
+      "interest_billions": 224.71,
+      "tax_receipts_billions": 462.1,
+      "pct_of_tax_receipts": 48.63
+    },
+    {
+      "date": "1986-10-01",
+      "quarter": "1986 Q4",
+      "interest_billions": 225.26,
+      "tax_receipts_billions": 482.91,
+      "pct_of_tax_receipts": 46.65
+    },
+    {
+      "date": "1987-01-01",
+      "quarter": "1987 Q1",
+      "interest_billions": 226.99,
+      "tax_receipts_billions": 480.36,
+      "pct_of_tax_receipts": 47.25
+    },
+    {
+      "date": "1987-04-01",
+      "quarter": "1987 Q2",
+      "interest_billions": 229.14,
+      "tax_receipts_billions": 545.32,
+      "pct_of_tax_receipts": 42.02
+    },
+    {
+      "date": "1987-07-01",
+      "quarter": "1987 Q3",
+      "interest_billions": 233.15,
+      "tax_receipts_billions": 534.54,
+      "pct_of_tax_receipts": 43.62
+    },
+    {
+      "date": "1987-10-01",
+      "quarter": "1987 Q4",
+      "interest_billions": 239.98,
+      "tax_receipts_billions": 545.45,
+      "pct_of_tax_receipts": 44.0
+    },
+    {
+      "date": "1988-01-01",
+      "quarter": "1988 Q1",
+      "interest_billions": 244.12,
+      "tax_receipts_billions": 538.87,
+      "pct_of_tax_receipts": 45.3
+    },
+    {
+      "date": "1988-04-01",
+      "quarter": "1988 Q2",
+      "interest_billions": 244.61,
+      "tax_receipts_billions": 542.7,
+      "pct_of_tax_receipts": 45.07
+    },
+    {
+      "date": "1988-07-01",
+      "quarter": "1988 Q3",
+      "interest_billions": 248.86,
+      "tax_receipts_billions": 552.92,
+      "pct_of_tax_receipts": 45.01
+    },
+    {
+      "date": "1988-10-01",
+      "quarter": "1988 Q4",
+      "interest_billions": 254.07,
+      "tax_receipts_billions": 564.74,
+      "pct_of_tax_receipts": 44.99
+    },
+    {
+      "date": "1989-01-01",
+      "quarter": "1989 Q1",
+      "interest_billions": 263.24,
+      "tax_receipts_billions": 598.21,
+      "pct_of_tax_receipts": 44.0
+    },
+    {
+      "date": "1989-04-01",
+      "quarter": "1989 Q2",
+      "interest_billions": 269.26,
+      "tax_receipts_billions": 594.57,
+      "pct_of_tax_receipts": 45.29
+    },
+    {
+      "date": "1989-07-01",
+      "quarter": "1989 Q3",
+      "interest_billions": 271.39,
+      "tax_receipts_billions": 601.42,
+      "pct_of_tax_receipts": 45.12
+    },
+    {
+      "date": "1989-10-01",
+      "quarter": "1989 Q4",
+      "interest_billions": 274.76,
+      "tax_receipts_billions": 610.38,
+      "pct_of_tax_receipts": 45.01
+    },
+    {
+      "date": "1990-01-01",
+      "quarter": "1990 Q1",
+      "interest_billions": 280.32,
+      "tax_receipts_billions": 607.19,
+      "pct_of_tax_receipts": 46.17
+    },
+    {
+      "date": "1990-04-01",
+      "quarter": "1990 Q2",
+      "interest_billions": 285.02,
+      "tax_receipts_billions": 620.34,
+      "pct_of_tax_receipts": 45.95
+    },
+    {
+      "date": "1990-07-01",
+      "quarter": "1990 Q3",
+      "interest_billions": 293.21,
+      "tax_receipts_billions": 628.13,
+      "pct_of_tax_receipts": 46.68
+    },
+    {
+      "date": "1990-10-01",
+      "quarter": "1990 Q4",
+      "interest_billions": 297.64,
+      "tax_receipts_billions": 626.59,
+      "pct_of_tax_receipts": 47.5
+    },
+    {
+      "date": "1991-01-01",
+      "quarter": "1991 Q1",
+      "interest_billions": 300.88,
+      "tax_receipts_billions": 613.43,
+      "pct_of_tax_receipts": 49.05
+    },
+    {
+      "date": "1991-04-01",
+      "quarter": "1991 Q2",
+      "interest_billions": 304.12,
+      "tax_receipts_billions": 612.93,
+      "pct_of_tax_receipts": 49.62
+    },
+    {
+      "date": "1991-07-01",
+      "quarter": "1991 Q3",
+      "interest_billions": 304.38,
+      "tax_receipts_billions": 616.69,
+      "pct_of_tax_receipts": 49.36
+    },
+    {
+      "date": "1991-10-01",
+      "quarter": "1991 Q4",
+      "interest_billions": 308.04,
+      "tax_receipts_billions": 625.41,
+      "pct_of_tax_receipts": 49.25
+    },
+    {
+      "date": "1992-01-01",
+      "quarter": "1992 Q1",
+      "interest_billions": 306.44,
+      "tax_receipts_billions": 627.45,
+      "pct_of_tax_receipts": 48.84
+    },
+    {
+      "date": "1992-04-01",
+      "quarter": "1992 Q2",
+      "interest_billions": 307.91,
+      "tax_receipts_billions": 637.93,
+      "pct_of_tax_receipts": 48.27
+    },
+    {
+      "date": "1992-07-01",
+      "quarter": "1992 Q3",
+      "interest_billions": 307.68,
+      "tax_receipts_billions": 642.8,
+      "pct_of_tax_receipts": 47.87
+    },
+    {
+      "date": "1992-10-01",
+      "quarter": "1992 Q4",
+      "interest_billions": 305.52,
+      "tax_receipts_billions": 673.51,
+      "pct_of_tax_receipts": 45.36
+    },
+    {
+      "date": "1993-01-01",
+      "quarter": "1993 Q1",
+      "interest_billions": 310.76,
+      "tax_receipts_billions": 656.94,
+      "pct_of_tax_receipts": 47.3
+    },
+    {
+      "date": "1993-04-01",
+      "quarter": "1993 Q2",
+      "interest_billions": 311.85,
+      "tax_receipts_billions": 694.57,
+      "pct_of_tax_receipts": 44.9
+    },
+    {
+      "date": "1993-07-01",
+      "quarter": "1993 Q3",
+      "interest_billions": 312.5,
+      "tax_receipts_billions": 699.15,
+      "pct_of_tax_receipts": 44.7
+    },
+    {
+      "date": "1993-10-01",
+      "quarter": "1993 Q4",
+      "interest_billions": 310.64,
+      "tax_receipts_billions": 746.42,
+      "pct_of_tax_receipts": 41.62
+    },
+    {
+      "date": "1994-01-01",
+      "quarter": "1994 Q1",
+      "interest_billions": 309.24,
+      "tax_receipts_billions": 727.52,
+      "pct_of_tax_receipts": 42.51
+    },
+    {
+      "date": "1994-04-01",
+      "quarter": "1994 Q2",
+      "interest_billions": 316.62,
+      "tax_receipts_billions": 767.04,
+      "pct_of_tax_receipts": 41.28
+    },
+    {
+      "date": "1994-07-01",
+      "quarter": "1994 Q3",
+      "interest_billions": 323.99,
+      "tax_receipts_billions": 770.3,
+      "pct_of_tax_receipts": 42.06
+    },
+    {
+      "date": "1994-10-01",
+      "quarter": "1994 Q4",
+      "interest_billions": 333.51,
+      "tax_receipts_billions": 788.99,
+      "pct_of_tax_receipts": 42.27
+    },
+    {
+      "date": "1995-01-01",
+      "quarter": "1995 Q1",
+      "interest_billions": 344.36,
+      "tax_receipts_billions": 803.1,
+      "pct_of_tax_receipts": 42.88
+    },
+    {
+      "date": "1995-04-01",
+      "quarter": "1995 Q2",
+      "interest_billions": 352.04,
+      "tax_receipts_billions": 826.95,
+      "pct_of_tax_receipts": 42.57
+    },
+    {
+      "date": "1995-07-01",
+      "quarter": "1995 Q3",
+      "interest_billions": 355.63,
+      "tax_receipts_billions": 830.27,
+      "pct_of_tax_receipts": 42.83
+    },
+    {
+      "date": "1995-10-01",
+      "quarter": "1995 Q4",
+      "interest_billions": 357.28,
+      "tax_receipts_billions": 842.47,
+      "pct_of_tax_receipts": 42.41
+    },
+    {
+      "date": "1996-01-01",
+      "quarter": "1996 Q1",
+      "interest_billions": 359.12,
+      "tax_receipts_billions": 876.0,
+      "pct_of_tax_receipts": 41.0
+    },
+    {
+      "date": "1996-04-01",
+      "quarter": "1996 Q2",
+      "interest_billions": 357.22,
+      "tax_receipts_billions": 921.58,
+      "pct_of_tax_receipts": 38.76
+    },
+    {
+      "date": "1996-07-01",
+      "quarter": "1996 Q3",
+      "interest_billions": 361.17,
+      "tax_receipts_billions": 923.88,
+      "pct_of_tax_receipts": 39.09
+    },
+    {
+      "date": "1996-10-01",
+      "quarter": "1996 Q4",
+      "interest_billions": 362.44,
+      "tax_receipts_billions": 946.37,
+      "pct_of_tax_receipts": 38.3
+    },
+    {
+      "date": "1997-01-01",
+      "quarter": "1997 Q1",
+      "interest_billions": 362.18,
+      "tax_receipts_billions": 978.03,
+      "pct_of_tax_receipts": 37.03
+    },
+    {
+      "date": "1997-04-01",
+      "quarter": "1997 Q2",
+      "interest_billions": 364.77,
+      "tax_receipts_billions": 1004.39,
+      "pct_of_tax_receipts": 36.32
+    },
+    {
+      "date": "1997-07-01",
+      "quarter": "1997 Q3",
+      "interest_billions": 367.08,
+      "tax_receipts_billions": 1032.49,
+      "pct_of_tax_receipts": 35.55
+    },
+    {
+      "date": "1997-10-01",
+      "quarter": "1997 Q4",
+      "interest_billions": 368.37,
+      "tax_receipts_billions": 1045.44,
+      "pct_of_tax_receipts": 35.24
+    },
+    {
+      "date": "1998-01-01",
+      "quarter": "1998 Q1",
+      "interest_billions": 368.34,
+      "tax_receipts_billions": 1063.59,
+      "pct_of_tax_receipts": 34.63
+    },
+    {
+      "date": "1998-04-01",
+      "quarter": "1998 Q2",
+      "interest_billions": 367.65,
+      "tax_receipts_billions": 1081.51,
+      "pct_of_tax_receipts": 33.99
+    },
+    {
+      "date": "1998-07-01",
+      "quarter": "1998 Q3",
+      "interest_billions": 366.2,
+      "tax_receipts_billions": 1108.77,
+      "pct_of_tax_receipts": 33.03
+    },
+    {
+      "date": "1998-10-01",
+      "quarter": "1998 Q4",
+      "interest_billions": 360.09,
+      "tax_receipts_billions": 1127.16,
+      "pct_of_tax_receipts": 31.95
+    },
+    {
+      "date": "1999-01-01",
+      "quarter": "1999 Q1",
+      "interest_billions": 352.6,
+      "tax_receipts_billions": 1142.66,
+      "pct_of_tax_receipts": 30.86
+    },
+    {
+      "date": "1999-04-01",
+      "quarter": "1999 Q2",
+      "interest_billions": 352.14,
+      "tax_receipts_billions": 1158.01,
+      "pct_of_tax_receipts": 30.41
+    },
+    {
+      "date": "1999-07-01",
+      "quarter": "1999 Q3",
+      "interest_billions": 351.07,
+      "tax_receipts_billions": 1182.15,
+      "pct_of_tax_receipts": 29.7
+    },
+    {
+      "date": "1999-10-01",
+      "quarter": "1999 Q4",
+      "interest_billions": 352.93,
+      "tax_receipts_billions": 1215.34,
+      "pct_of_tax_receipts": 29.04
+    },
+    {
+      "date": "2000-01-01",
+      "quarter": "2000 Q1",
+      "interest_billions": 354.82,
+      "tax_receipts_billions": 1272.07,
+      "pct_of_tax_receipts": 27.89
+    },
+    {
+      "date": "2000-04-01",
+      "quarter": "2000 Q2",
+      "interest_billions": 354.11,
+      "tax_receipts_billions": 1284.19,
+      "pct_of_tax_receipts": 27.57
+    },
+    {
+      "date": "2000-07-01",
+      "quarter": "2000 Q3",
+      "interest_billions": 352.88,
+      "tax_receipts_billions": 1291.65,
+      "pct_of_tax_receipts": 27.32
+    },
+    {
+      "date": "2000-10-01",
+      "quarter": "2000 Q4",
+      "interest_billions": 353.11,
+      "tax_receipts_billions": 1306.21,
+      "pct_of_tax_receipts": 27.03
+    },
+    {
+      "date": "2001-01-01",
+      "quarter": "2001 Q1",
+      "interest_billions": 345.48,
+      "tax_receipts_billions": 1301.0,
+      "pct_of_tax_receipts": 26.55
+    },
+    {
+      "date": "2001-04-01",
+      "quarter": "2001 Q2",
+      "interest_billions": 334.78,
+      "tax_receipts_billions": 1291.2,
+      "pct_of_tax_receipts": 25.93
+    },
+    {
+      "date": "2001-07-01",
+      "quarter": "2001 Q3",
+      "interest_billions": 326.83,
+      "tax_receipts_billions": 1104.28,
+      "pct_of_tax_receipts": 29.6
+    },
+    {
+      "date": "2001-10-01",
+      "quarter": "2001 Q4",
+      "interest_billions": 317.82,
+      "tax_receipts_billions": 1210.81,
+      "pct_of_tax_receipts": 26.25
+    },
+    {
+      "date": "2002-01-01",
+      "quarter": "2002 Q1",
+      "interest_billions": 304.93,
+      "tax_receipts_billions": 1055.57,
+      "pct_of_tax_receipts": 28.89
+    },
+    {
+      "date": "2002-04-01",
+      "quarter": "2002 Q2",
+      "interest_billions": 301.96,
+      "tax_receipts_billions": 1051.81,
+      "pct_of_tax_receipts": 28.71
+    },
+    {
+      "date": "2002-07-01",
+      "quarter": "2002 Q3",
+      "interest_billions": 300.19,
+      "tax_receipts_billions": 1047.88,
+      "pct_of_tax_receipts": 28.65
+    },
+    {
+      "date": "2002-10-01",
+      "quarter": "2002 Q4",
+      "interest_billions": 298.01,
+      "tax_receipts_billions": 1057.48,
+      "pct_of_tax_receipts": 28.18
+    },
+    {
+      "date": "2003-01-01",
+      "quarter": "2003 Q1",
+      "interest_billions": 290.79,
+      "tax_receipts_billions": 1062.92,
+      "pct_of_tax_receipts": 27.36
+    },
+    {
+      "date": "2003-04-01",
+      "quarter": "2003 Q2",
+      "interest_billions": 290.32,
+      "tax_receipts_billions": 1074.61,
+      "pct_of_tax_receipts": 27.02
+    },
+    {
+      "date": "2003-07-01",
+      "quarter": "2003 Q3",
+      "interest_billions": 291.66,
+      "tax_receipts_billions": 994.71,
+      "pct_of_tax_receipts": 29.32
+    },
+    {
+      "date": "2003-10-01",
+      "quarter": "2003 Q4",
+      "interest_billions": 294.11,
+      "tax_receipts_billions": 1083.21,
+      "pct_of_tax_receipts": 27.15
+    },
+    {
+      "date": "2004-01-01",
+      "quarter": "2004 Q1",
+      "interest_billions": 297.88,
+      "tax_receipts_billions": 1086.16,
+      "pct_of_tax_receipts": 27.43
+    },
+    {
+      "date": "2004-04-01",
+      "quarter": "2004 Q2",
+      "interest_billions": 299.66,
+      "tax_receipts_billions": 1122.2,
+      "pct_of_tax_receipts": 26.7
+    },
+    {
+      "date": "2004-07-01",
+      "quarter": "2004 Q3",
+      "interest_billions": 308.16,
+      "tax_receipts_billions": 1165.55,
+      "pct_of_tax_receipts": 26.44
+    },
+    {
+      "date": "2004-10-01",
+      "quarter": "2004 Q4",
+      "interest_billions": 318.39,
+      "tax_receipts_billions": 1188.48,
+      "pct_of_tax_receipts": 26.79
+    },
+    {
+      "date": "2005-01-01",
+      "quarter": "2005 Q1",
+      "interest_billions": 329.41,
+      "tax_receipts_billions": 1326.26,
+      "pct_of_tax_receipts": 24.84
+    },
+    {
+      "date": "2005-04-01",
+      "quarter": "2005 Q2",
+      "interest_billions": 343.58,
+      "tax_receipts_billions": 1343.3,
+      "pct_of_tax_receipts": 25.58
+    },
+    {
+      "date": "2005-07-01",
+      "quarter": "2005 Q3",
+      "interest_billions": 349.23,
+      "tax_receipts_billions": 1374.91,
+      "pct_of_tax_receipts": 25.4
+    },
+    {
+      "date": "2005-10-01",
+      "quarter": "2005 Q4",
+      "interest_billions": 355.28,
+      "tax_receipts_billions": 1426.82,
+      "pct_of_tax_receipts": 24.9
+    },
+    {
+      "date": "2006-01-01",
+      "quarter": "2006 Q1",
+      "interest_billions": 358.21,
+      "tax_receipts_billions": 1492.52,
+      "pct_of_tax_receipts": 24.0
+    },
+    {
+      "date": "2006-04-01",
+      "quarter": "2006 Q2",
+      "interest_billions": 367.42,
+      "tax_receipts_billions": 1518.93,
+      "pct_of_tax_receipts": 24.19
+    },
+    {
+      "date": "2006-07-01",
+      "quarter": "2006 Q3",
+      "interest_billions": 376.3,
+      "tax_receipts_billions": 1557.72,
+      "pct_of_tax_receipts": 24.16
+    },
+    {
+      "date": "2006-10-01",
+      "quarter": "2006 Q4",
+      "interest_billions": 386.93,
+      "tax_receipts_billions": 1569.93,
+      "pct_of_tax_receipts": 24.65
+    },
+    {
+      "date": "2007-01-01",
+      "quarter": "2007 Q1",
+      "interest_billions": 396.01,
+      "tax_receipts_billions": 1606.51,
+      "pct_of_tax_receipts": 24.65
+    },
+    {
+      "date": "2007-04-01",
+      "quarter": "2007 Q2",
+      "interest_billions": 407.91,
+      "tax_receipts_billions": 1619.09,
+      "pct_of_tax_receipts": 25.19
+    },
+    {
+      "date": "2007-07-01",
+      "quarter": "2007 Q3",
+      "interest_billions": 414.16,
+      "tax_receipts_billions": 1602.25,
+      "pct_of_tax_receipts": 25.85
+    },
+    {
+      "date": "2007-10-01",
+      "quarter": "2007 Q4",
+      "interest_billions": 413.82,
+      "tax_receipts_billions": 1602.78,
+      "pct_of_tax_receipts": 25.82
+    },
+    {
+      "date": "2008-01-01",
+      "quarter": "2008 Q1",
+      "interest_billions": 403.47,
+      "tax_receipts_billions": 1551.38,
+      "pct_of_tax_receipts": 26.01
+    },
+    {
+      "date": "2008-04-01",
+      "quarter": "2008 Q2",
+      "interest_billions": 388.35,
+      "tax_receipts_billions": 1528.24,
+      "pct_of_tax_receipts": 25.41
+    },
+    {
+      "date": "2008-07-01",
+      "quarter": "2008 Q3",
+      "interest_billions": 382.15,
+      "tax_receipts_billions": 1494.27,
+      "pct_of_tax_receipts": 25.57
+    },
+    {
+      "date": "2008-10-01",
+      "quarter": "2008 Q4",
+      "interest_billions": 379.61,
+      "tax_receipts_billions": 1384.17,
+      "pct_of_tax_receipts": 27.43
+    },
+    {
+      "date": "2009-01-01",
+      "quarter": "2009 Q1",
+      "interest_billions": 361.87,
+      "tax_receipts_billions": 1144.19,
+      "pct_of_tax_receipts": 31.63
+    },
+    {
+      "date": "2009-04-01",
+      "quarter": "2009 Q2",
+      "interest_billions": 352.13,
+      "tax_receipts_billions": 1102.46,
+      "pct_of_tax_receipts": 31.94
+    },
+    {
+      "date": "2009-07-01",
+      "quarter": "2009 Q3",
+      "interest_billions": 350.32,
+      "tax_receipts_billions": 1104.11,
+      "pct_of_tax_receipts": 31.73
+    },
+    {
+      "date": "2009-10-01",
+      "quarter": "2009 Q4",
+      "interest_billions": 353.81,
+      "tax_receipts_billions": 1143.89,
+      "pct_of_tax_receipts": 30.93
+    },
+    {
+      "date": "2010-01-01",
+      "quarter": "2010 Q1",
+      "interest_billions": 360.26,
+      "tax_receipts_billions": 1213.37,
+      "pct_of_tax_receipts": 29.69
+    },
+    {
+      "date": "2010-04-01",
+      "quarter": "2010 Q2",
+      "interest_billions": 376.93,
+      "tax_receipts_billions": 1257.38,
+      "pct_of_tax_receipts": 29.98
+    },
+    {
+      "date": "2010-07-01",
+      "quarter": "2010 Q3",
+      "interest_billions": 389.25,
+      "tax_receipts_billions": 1297.15,
+      "pct_of_tax_receipts": 30.01
+    },
+    {
+      "date": "2010-10-01",
+      "quarter": "2010 Q4",
+      "interest_billions": 399.51,
+      "tax_receipts_billions": 1326.49,
+      "pct_of_tax_receipts": 30.12
+    },
+    {
+      "date": "2011-01-01",
+      "quarter": "2011 Q1",
+      "interest_billions": 410.81,
+      "tax_receipts_billions": 1458.52,
+      "pct_of_tax_receipts": 28.17
+    },
+    {
+      "date": "2011-04-01",
+      "quarter": "2011 Q2",
+      "interest_billions": 424.99,
+      "tax_receipts_billions": 1476.19,
+      "pct_of_tax_receipts": 28.79
+    },
+    {
+      "date": "2011-07-01",
+      "quarter": "2011 Q3",
+      "interest_billions": 432.62,
+      "tax_receipts_billions": 1471.73,
+      "pct_of_tax_receipts": 29.4
+    },
+    {
+      "date": "2011-10-01",
+      "quarter": "2011 Q4",
+      "interest_billions": 433.35,
+      "tax_receipts_billions": 1507.17,
+      "pct_of_tax_receipts": 28.75
+    },
+    {
+      "date": "2012-01-01",
+      "quarter": "2012 Q1",
+      "interest_billions": 428.34,
+      "tax_receipts_billions": 1529.12,
+      "pct_of_tax_receipts": 28.01
+    },
+    {
+      "date": "2012-04-01",
+      "quarter": "2012 Q2",
+      "interest_billions": 424.35,
+      "tax_receipts_billions": 1556.65,
+      "pct_of_tax_receipts": 27.26
+    },
+    {
+      "date": "2012-07-01",
+      "quarter": "2012 Q3",
+      "interest_billions": 420.97,
+      "tax_receipts_billions": 1575.77,
+      "pct_of_tax_receipts": 26.72
+    },
+    {
+      "date": "2012-10-01",
+      "quarter": "2012 Q4",
+      "interest_billions": 416.83,
+      "tax_receipts_billions": 1630.26,
+      "pct_of_tax_receipts": 25.57
+    },
+    {
+      "date": "2013-01-01",
+      "quarter": "2013 Q1",
+      "interest_billions": 411.05,
+      "tax_receipts_billions": 1710.99,
+      "pct_of_tax_receipts": 24.02
+    },
+    {
+      "date": "2013-04-01",
+      "quarter": "2013 Q2",
+      "interest_billions": 412.51,
+      "tax_receipts_billions": 1730.87,
+      "pct_of_tax_receipts": 23.83
+    },
+    {
+      "date": "2013-07-01",
+      "quarter": "2013 Q3",
+      "interest_billions": 416.74,
+      "tax_receipts_billions": 1753.76,
+      "pct_of_tax_receipts": 23.76
+    },
+    {
+      "date": "2013-10-01",
+      "quarter": "2013 Q4",
+      "interest_billions": 425.0,
+      "tax_receipts_billions": 1783.93,
+      "pct_of_tax_receipts": 23.82
+    },
+    {
+      "date": "2014-01-01",
+      "quarter": "2014 Q1",
+      "interest_billions": 431.95,
+      "tax_receipts_billions": 1865.02,
+      "pct_of_tax_receipts": 23.16
+    },
+    {
+      "date": "2014-04-01",
+      "quarter": "2014 Q2",
+      "interest_billions": 440.03,
+      "tax_receipts_billions": 1903.37,
+      "pct_of_tax_receipts": 23.12
+    },
+    {
+      "date": "2014-07-01",
+      "quarter": "2014 Q3",
+      "interest_billions": 442.11,
+      "tax_receipts_billions": 1900.39,
+      "pct_of_tax_receipts": 23.26
+    },
+    {
+      "date": "2014-10-01",
+      "quarter": "2014 Q4",
+      "interest_billions": 442.28,
+      "tax_receipts_billions": 1933.01,
+      "pct_of_tax_receipts": 22.88
+    },
+    {
+      "date": "2015-01-01",
+      "quarter": "2015 Q1",
+      "interest_billions": 428.69,
+      "tax_receipts_billions": 2017.75,
+      "pct_of_tax_receipts": 21.25
+    },
+    {
+      "date": "2015-04-01",
+      "quarter": "2015 Q2",
+      "interest_billions": 425.88,
+      "tax_receipts_billions": 2045.28,
+      "pct_of_tax_receipts": 20.82
+    },
+    {
+      "date": "2015-07-01",
+      "quarter": "2015 Q3",
+      "interest_billions": 427.88,
+      "tax_receipts_billions": 2026.62,
+      "pct_of_tax_receipts": 21.11
+    },
+    {
+      "date": "2015-10-01",
+      "quarter": "2015 Q4",
+      "interest_billions": 434.68,
+      "tax_receipts_billions": 2013.19,
+      "pct_of_tax_receipts": 21.59
+    },
+    {
+      "date": "2016-01-01",
+      "quarter": "2016 Q1",
+      "interest_billions": 446.23,
+      "tax_receipts_billions": 2001.7,
+      "pct_of_tax_receipts": 22.29
+    },
+    {
+      "date": "2016-04-01",
+      "quarter": "2016 Q2",
+      "interest_billions": 453.29,
+      "tax_receipts_billions": 2011.67,
+      "pct_of_tax_receipts": 22.53
+    },
+    {
+      "date": "2016-07-01",
+      "quarter": "2016 Q3",
+      "interest_billions": 457.51,
+      "tax_receipts_billions": 2036.51,
+      "pct_of_tax_receipts": 22.47
+    },
+    {
+      "date": "2016-10-01",
+      "quarter": "2016 Q4",
+      "interest_billions": 460.18,
+      "tax_receipts_billions": 2034.65,
+      "pct_of_tax_receipts": 22.62
+    },
+    {
+      "date": "2017-01-01",
+      "quarter": "2017 Q1",
+      "interest_billions": 460.67,
+      "tax_receipts_billions": 1943.31,
+      "pct_of_tax_receipts": 23.71
+    },
+    {
+      "date": "2017-04-01",
+      "quarter": "2017 Q2",
+      "interest_billions": 471.21,
+      "tax_receipts_billions": 1982.37,
+      "pct_of_tax_receipts": 23.77
+    },
+    {
+      "date": "2017-07-01",
+      "quarter": "2017 Q3",
+      "interest_billions": 481.46,
+      "tax_receipts_billions": 2021.55,
+      "pct_of_tax_receipts": 23.82
+    },
+    {
+      "date": "2017-10-01",
+      "quarter": "2017 Q4",
+      "interest_billions": 493.44,
+      "tax_receipts_billions": 2051.99,
+      "pct_of_tax_receipts": 24.05
+    },
+    {
+      "date": "2018-01-01",
+      "quarter": "2018 Q1",
+      "interest_billions": 507.62,
+      "tax_receipts_billions": 1987.76,
+      "pct_of_tax_receipts": 25.54
+    },
+    {
+      "date": "2018-04-01",
+      "quarter": "2018 Q2",
+      "interest_billions": 531.78,
+      "tax_receipts_billions": 2017.63,
+      "pct_of_tax_receipts": 26.36
+    },
+    {
+      "date": "2018-07-01",
+      "quarter": "2018 Q3",
+      "interest_billions": 551.89,
+      "tax_receipts_billions": 2039.26,
+      "pct_of_tax_receipts": 27.06
+    },
+    {
+      "date": "2018-10-01",
+      "quarter": "2018 Q4",
+      "interest_billions": 571.23,
+      "tax_receipts_billions": 2069.11,
+      "pct_of_tax_receipts": 27.61
+    },
+    {
+      "date": "2019-01-01",
+      "quarter": "2019 Q1",
+      "interest_billions": 579.71,
+      "tax_receipts_billions": 2079.84,
+      "pct_of_tax_receipts": 27.87
+    },
+    {
+      "date": "2019-04-01",
+      "quarter": "2019 Q2",
+      "interest_billions": 586.41,
+      "tax_receipts_billions": 2088.04,
+      "pct_of_tax_receipts": 28.08
+    },
+    {
+      "date": "2019-07-01",
+      "quarter": "2019 Q3",
+      "interest_billions": 578.26,
+      "tax_receipts_billions": 2110.23,
+      "pct_of_tax_receipts": 27.4
+    },
+    {
+      "date": "2019-10-01",
+      "quarter": "2019 Q4",
+      "interest_billions": 564.24,
+      "tax_receipts_billions": 2173.77,
+      "pct_of_tax_receipts": 25.96
+    },
+    {
+      "date": "2020-01-01",
+      "quarter": "2020 Q1",
+      "interest_billions": 544.12,
+      "tax_receipts_billions": 2159.53,
+      "pct_of_tax_receipts": 25.2
+    },
+    {
+      "date": "2020-04-01",
+      "quarter": "2020 Q2",
+      "interest_billions": 514.74,
+      "tax_receipts_billions": 1977.89,
+      "pct_of_tax_receipts": 26.02
+    },
+    {
+      "date": "2020-07-01",
+      "quarter": "2020 Q3",
+      "interest_billions": 508.01,
+      "tax_receipts_billions": 2170.99,
+      "pct_of_tax_receipts": 23.4
+    },
+    {
+      "date": "2020-10-01",
+      "quarter": "2020 Q4",
+      "interest_billions": 516.71,
+      "tax_receipts_billions": 2288.48,
+      "pct_of_tax_receipts": 22.58
+    },
+    {
+      "date": "2021-01-01",
+      "quarter": "2021 Q1",
+      "interest_billions": 532.36,
+      "tax_receipts_billions": 2468.43,
+      "pct_of_tax_receipts": 21.57
+    },
+    {
+      "date": "2021-04-01",
+      "quarter": "2021 Q2",
+      "interest_billions": 559.51,
+      "tax_receipts_billions": 2647.44,
+      "pct_of_tax_receipts": 21.13
+    },
+    {
+      "date": "2021-07-01",
+      "quarter": "2021 Q3",
+      "interest_billions": 586.69,
+      "tax_receipts_billions": 2742.72,
+      "pct_of_tax_receipts": 21.39
+    },
+    {
+      "date": "2021-10-01",
+      "quarter": "2021 Q4",
+      "interest_billions": 610.83,
+      "tax_receipts_billions": 2844.41,
+      "pct_of_tax_receipts": 21.47
+    },
+    {
+      "date": "2022-01-01",
+      "quarter": "2022 Q1",
+      "interest_billions": 635.22,
+      "tax_receipts_billions": 3215.67,
+      "pct_of_tax_receipts": 19.75
+    },
+    {
+      "date": "2022-04-01",
+      "quarter": "2022 Q2",
+      "interest_billions": 683.05,
+      "tax_receipts_billions": 3260.12,
+      "pct_of_tax_receipts": 20.95
+    },
+    {
+      "date": "2022-07-01",
+      "quarter": "2022 Q3",
+      "interest_billions": 750.83,
+      "tax_receipts_billions": 3273.62,
+      "pct_of_tax_receipts": 22.94
+    },
+    {
+      "date": "2022-10-01",
+      "quarter": "2022 Q4",
+      "interest_billions": 822.71,
+      "tax_receipts_billions": 3255.2,
+      "pct_of_tax_receipts": 25.27
+    },
+    {
+      "date": "2023-01-01",
+      "quarter": "2023 Q1",
+      "interest_billions": 861.85,
+      "tax_receipts_billions": 2905.21,
+      "pct_of_tax_receipts": 29.67
+    },
+    {
+      "date": "2023-04-01",
+      "quarter": "2023 Q2",
+      "interest_billions": 894.44,
+      "tax_receipts_billions": 2900.89,
+      "pct_of_tax_receipts": 30.83
+    },
+    {
+      "date": "2023-07-01",
+      "quarter": "2023 Q3",
+      "interest_billions": 965.48,
+      "tax_receipts_billions": 2933.07,
+      "pct_of_tax_receipts": 32.92
+    },
+    {
+      "date": "2023-10-01",
+      "quarter": "2023 Q4",
+      "interest_billions": 1026.8,
+      "tax_receipts_billions": 2969.66,
+      "pct_of_tax_receipts": 34.58
+    },
+    {
+      "date": "2024-01-01",
+      "quarter": "2024 Q1",
+      "interest_billions": 1062.76,
+      "tax_receipts_billions": 3008.12,
+      "pct_of_tax_receipts": 35.33
+    },
+    {
+      "date": "2024-04-01",
+      "quarter": "2024 Q2",
+      "interest_billions": 1095.97,
+      "tax_receipts_billions": 3078.82,
+      "pct_of_tax_receipts": 35.6
+    },
+    {
+      "date": "2024-07-01",
+      "quarter": "2024 Q3",
+      "interest_billions": 1145.0,
+      "tax_receipts_billions": 3141.32,
+      "pct_of_tax_receipts": 36.45
+    },
+    {
+      "date": "2024-10-01",
+      "quarter": "2024 Q4",
+      "interest_billions": 1166.44,
+      "tax_receipts_billions": 3235.88,
+      "pct_of_tax_receipts": 36.05
+    },
+    {
+      "date": "2025-01-01",
+      "quarter": "2025 Q1",
+      "interest_billions": 1170.48,
+      "tax_receipts_billions": 3302.91,
+      "pct_of_tax_receipts": 35.44
+    },
+    {
+      "date": "2025-04-01",
+      "quarter": "2025 Q2",
+      "interest_billions": 1197.13,
+      "tax_receipts_billions": 3541.93,
+      "pct_of_tax_receipts": 33.8
+    },
+    {
+      "date": "2025-07-01",
+      "quarter": "2025 Q3",
+      "interest_billions": 1238.25,
+      "tax_receipts_billions": 3683.45,
+      "pct_of_tax_receipts": 33.62
+    },
+    {
+      "date": "2025-10-01",
+      "quarter": "2025 Q4",
+      "interest_billions": 1265.05,
+      "tax_receipts_billions": 3760.75,
+      "pct_of_tax_receipts": 33.64
+    },
+    {
+      "date": "2026-01-01",
+      "quarter": "2026 Q1",
+      "interest_billions": 1252.86,
+      "tax_receipts_billions": 3715.96,
+      "pct_of_tax_receipts": 33.72
+    },
+    {
+      "date": "2026-04-01",
+      "quarter": "2026 Q2",
+      "interest_billions": 1279.73,
+      "tax_receipts_billions": 3809.44,
+      "pct_of_tax_receipts": 33.59
+    },
+    {
+      "date": "2026-07-01",
+      "quarter": "2026 Q3",
+      "interest_billions": 1328.83,
+      "tax_receipts_billions": 3839.72,
+      "pct_of_tax_receipts": 34.61
+    }
+  ]
+}

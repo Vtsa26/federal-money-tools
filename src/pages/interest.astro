@@ -1,0 +1,158 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import interestData from "../data/interest.json";
+
+const latest = interestData.latest;
+const meta = interestData.meta;
+const defaultHouseholds = 137100000;
+
+const interestTrillions = latest.interest_billions / 1000;
+const perHousehold = Math.round((latest.interest_billions * 1e9) / defaultHouseholds);
+const recentQuarters = interestData.series.slice(-12).reverse();
+const defaultTaxPaid = 12000;
+const defaultInterestShare = Math.round(defaultTaxPaid * (latest.pct_of_tax_receipts / 100));
+---
+
+<BaseLayout
+  title="Interest on the National Debt — Federal Ledger"
+  description="Annualized U.S. federal interest payments, share of federal current tax receipts, daily cost, and taxpayer share calculator."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #04 &middot; Data as of {latest.quarter} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Interest on the National Debt
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Quarterly federal interest outlays measured at a seasonally adjusted annual rate (SAAR), compared against federal current tax receipts—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for BEA NIPA definitions.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Annualized Interest ({latest.quarter})
+        </p>
+        <p class="text-3xl font-bold font-mono">${interestTrillions.toFixed(2)}T</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${latest.interest_billions.toLocaleString("en-US")}B SAAR &middot; ~${perHousehold.toLocaleString("en-US")} per U.S. household.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Share of Tax Receipts
+        </p>
+        <p class="text-3xl font-bold font-mono">{latest.pct_of_tax_receipts.toFixed(1)}%</p>
+        <p class="text-xs" style="color: var(--muted);">
+          Of ${latest.tax_receipts_billions.toLocaleString("en-US")}B in federal current tax receipts (excludes payroll/social insurance).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Daily &amp; Per-Second Run Rate
+        </p>
+        <p class="text-3xl font-bold font-mono">${latest.per_day_millions.toFixed(1)}M/day</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${latest.per_second_dollars.toLocaleString("en-US")} every second at current {latest.quarter} run rate.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="interest-calc"
+      data-pct={latest.pct_of_tax_receipts}
+      class="p-6 rounded-lg border space-y-4"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="space-y-1">
+        <h2 class="font-semibold text-base">Your Federal Tax Bill&rsquo;s Interest Share</h2>
+        <p class="text-xs" style="color: var(--muted);">
+          Enter your estimated annual federal income taxes paid to see how much corresponds to debt service at the {latest.quarter} ratio ({latest.pct_of_tax_receipts.toFixed(2)}%).
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-4 items-end">
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Annual Federal Tax ($)</span>
+          <input
+            id="tax-input"
+            type="number"
+            min="0"
+            step="500"
+            value={defaultTaxPaid}
+            class="w-full px-3 py-2 rounded border font-mono text-base"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          />
+        </label>
+
+        <div class="p-3 rounded border" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Goes to Debt Interest / Year</p>
+          <p id="interest-year-out" class="text-xl font-bold font-mono">
+            ${defaultInterestShare.toLocaleString("en-US")}
+          </p>
+        </div>
+
+        <div class="p-3 rounded border" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Per Month</p>
+          <p id="interest-month-out" class="text-xl font-bold font-mono">
+            ${Math.round(defaultInterestShare / 12).toLocaleString("en-US")}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="font-semibold text-base">Recent 12 Quarters (BEA NIPA Table 3.2)</h2>
+        <span class="text-xs font-mono" style="color: var(--muted);">
+          Sources: {meta.source_interest} &amp; {meta.source_receipts}
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Quarter</th>
+              <th class="py-2 pr-4">Interest ($B SAAR)</th>
+              <th class="py-2 pr-4">Tax Receipts ($B SAAR)</th>
+              <th class="py-2">Interest / Tax Receipts</th>
+            </tr>
+          </thead>
+          <tbody>
+            {recentQuarters.map((row: { quarter: string; interest_billions: number; tax_receipts_billions: number; pct_of_tax_receipts: number }) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">{row.quarter}</td>
+                <td class="py-2 pr-4 font-mono">${row.interest_billions.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}B</td>
+                <td class="py-2 pr-4 font-mono">${row.tax_receipts_billions.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}B</td>
+                <td class="py-2 font-mono">{row.pct_of_tax_receipts.toFixed(2)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const calc = document.getElementById("interest-calc");
+    const taxInput = document.getElementById("tax-input");
+    const yearOut = document.getElementById("interest-year-out");
+    const monthOut = document.getElementById("interest-month-out");
+
+    if (calc && taxInput && yearOut && monthOut) {
+      const pct = Number(calc.dataset.pct) || 0;
+      taxInput.addEventListener("input", () => {
+        const tax = Math.max(0, Number(taxInput.value) || 0);
+        const annual = Math.round(tax * (pct / 100));
+        const monthly = Math.round(annual / 12);
+        yearOut.textContent = "$" + annual.toLocaleString("en-US");
+        monthOut.textContent = "$" + monthly.toLocaleString("en-US");
+      });
+    }
+  </script>
+</BaseLayout>
