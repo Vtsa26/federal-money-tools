@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "source": "U.S. Treasury Fiscal Data API (Monthly Treasury Statement, Table 9)",
+    "pulled": "2026-12-05",
+    "fiscal_year": "FY 2026",
+    "record_date": "2026-09-30",
+    "note": "Category shares sum to $100 across positive functional outlays; Undistributed Offsetting Receipts are reported separately as a net reduction."
+  },
+  "summary": {
+    "total_outlays_billions": 7395.8,
+    "total_receipts_billions": 5403.33,
+    "deficit_billions": -1992.47,
+    "gross_functional_outlays_billions": 7566.28,
+    "offsetting_receipts_billions": -170.48
+  },
+  "categories": [
+    {
+      "category": "Social Security",
+      "billions": 1667.1,
+      "share_pct": 22.03,
+      "per_100": 22.03
+    },
+    {
+      "category": "Medicare",
+      "billions": 1072.63,
+      "share_pct": 14.18,
+      "per_100": 14.18
+    },
+    {
+      "category": "Net Interest",
+      "billions": 1051.75,
+      "share_pct": 13.9,
+      "per_100": 13.9
+    },
+    {
+      "category": "Health",
+      "billions": 1025.59,
+      "share_pct": 13.55,
+      "per_100": 13.55
+    },
+    {
+      "category": "National Defense",
+      "billions": 965.16,
+      "share_pct": 12.76,
+      "per_100": 12.76
+    },
+    {
+      "category": "Income Security",
+      "billions": 694.22,
+      "share_pct": 9.18,
+      "per_100": 9.18
+    },
+    {
+      "category": "Veterans Benefits and Services",
+      "billions": 416.2,
+      "share_pct": 5.5,
+      "per_100": 5.5
+    },
+    {
+      "category": "Transportation",
+      "billions": 142.86,
+      "share_pct": 1.89,
+      "per_100": 1.89
+    },
+    {
+      "category": "Administration of Justice",
+      "billions": 109.92,
+      "share_pct": 1.45,
+      "per_100": 1.45
+    },
+    {
+      "category": "Education, Training, Employment, and Social Services",
+      "billions": 107.55,
+      "share_pct": 1.42,
+      "per_100": 1.42
+    },
+    {
+      "category": "Community and Regional Development",
+      "billions": 62.43,
+      "share_pct": 0.83,
+      "per_100": 0.83
+    },
+    {
+      "category": "Natural Resources and Environment",
+      "billions": 57.1,
+      "share_pct": 0.75,
+      "per_100": 0.75
+    },
+    {
+      "category": "Agriculture",
+      "billions": 52.57,
+      "share_pct": 0.69,
+      "per_100": 0.69
+    },
+    {
+      "category": "International Affairs",
+      "billions": 48.01,
+      "share_pct": 0.63,
+      "per_100": 0.63
+    },
+    {
+      "category": "General Science, Space, and Technology",
+      "billions": 39.88,
+      "share_pct": 0.53,
+      "per_100": 0.53
+    },
+    {
+      "category": "General Government",
+      "billions": 32.34,
+      "share_pct": 0.43,
+      "per_100": 0.43
+    },
+    {
+      "category": "Energy",
+      "billions": 20.97,
+      "share_pct": 0.28,
+      "per_100": 0.28
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import spendingData from "../data/spending.json";
+
+const meta = spendingData.meta;
+const summary = spendingData.summary;
+const categories = spendingData.categories;
+
+const outlaysT = summary.total_outlays_billions / 1000;
+const receiptsT = summary.total_receipts_billions / 1000;
+const deficitAbsT = Math.abs(summary.deficit_billions) / 1000;
+const isDeficit = summary.deficit_billions < 0;
+const coveragePct = (summary.total_receipts_billions / summary.total_outlays_billions) * 100;
+const defaultTax = 12000;
+---
+
+<BaseLayout
+  title="Federal Spending per $100 (Taxpayer Receipt) — Federal Ledger"
+  description="See how every $100 of U.S. federal spending—and your personal federal tax bill—is divided across Social Security, Medicare, Net Interest, Health, and Defense."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #03 &middot; {meta.fiscal_year} Final (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Federal Spending per $100
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Functional breakdown of U.S. federal outlays from the final {meta.fiscal_year} Monthly Treasury Statement (Table 9), scaled per $100 and to your personal federal tax bill—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for Treasury accounting notes.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Total Federal Outlays ({meta.fiscal_year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${outlaysT.toFixed(2)}T</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${summary.total_outlays_billions.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B net outlays through {meta.record_date}.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Total Federal Receipts ({meta.fiscal_year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${receiptsT.toFixed(2)}T</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${summary.total_receipts_billions.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B collected ({coveragePct.toFixed(1)}% of outlays).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          {isDeficit ? "Federal Budget Deficit" : "Federal Budget Surplus"}
+        </p>
+        <p class="text-3xl font-bold font-mono">${deficitAbsT.toFixed(2)}T</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${Math.abs(summary.deficit_billions).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B {isDeficit ? "borrowed to bridge the gap" : "net surplus"}.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="receipt-tool"
+      class="p-6 rounded-lg border space-y-5"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">Interactive Taxpayer Receipt</h2>
+          <p class="text-xs" style="color: var(--muted);">
+            Enter any dollar amount (or click a preset) to split it across federal spending categories.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <label class="flex items-center gap-2">
+            <span class="text-xs font-mono uppercase" style="color: var(--muted);">Tax Paid ($)</span>
+            <input
+              id="receipt-input"
+              type="number"
+              min="0"
+              step="100"
+              value={defaultTax}
+              class="w-36 px-3 py-1.5 rounded border font-mono text-sm"
+              style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+            />
+          </label>
+          <div class="flex gap-1.5 text-xs font-mono">
+            <button type="button" class="preset-btn px-2 py-1 rounded border cursor-pointer" data-val="100" style="border-color: var(--rule);">$100</button>
+            <button type="button" class="preset-btn px-2 py-1 rounded border cursor-pointer" data-val="5000" style="border-color: var(--rule);">$5k</button>
+            <button type="button" class="preset-btn px-2 py-1 rounded border cursor-pointer" data-val="12000" style="border-color: var(--rule);">$12k</button>
+            <button type="button" class="preset-btn px-2 py-1 rounded border cursor-pointer" data-val="25000" style="border-color: var(--rule);">$25k</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Budget Function</th>
+              <th class="py-2 pr-4">Per $100</th>
+              <th class="py-2 pr-4">{meta.fiscal_year} Outlays ($B)</th>
+              <th class="py-2 text-right">Your Share</th>
+            </tr>
+          </thead>
+          <tbody>
+            {categories.map((cat: { category: string; billions: number; share_pct: number; per_100: number }) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2.5 pr-4">
+                  <div class="font-medium">{cat.category}</div>
+                  <div class="mt-1 h-1.5 w-full max-w-[220px] rounded-full overflow-hidden" style="background: var(--bg);">
+                    <div
+                      class="h-full rounded-full"
+                      style={`width: ${Math.min(100, cat.share_pct * 3)}%; background: var(--accent);`}
+                    />
+                  </div>
+                </td>
+                <td class="py-2.5 pr-4 font-mono">${cat.per_100.toFixed(2)}</td>
+                <td class="py-2.5 pr-4 font-mono">${cat.billions.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}B</td>
+                <td
+                  class="py-2.5 font-mono font-semibold text-right tax-share-cell"
+                  data-pct={cat.share_pct}
+                >
+                  ${((defaultTax * cat.share_pct) / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs leading-relaxed" style="color: var(--muted);">
+        {meta.note} Gross positive functional outlays totaled ${summary.gross_functional_outlays_billions.toLocaleString("en-US")}B, offset by ${summary.offsetting_receipts_billions.toLocaleString("en-US")}B in Undistributed Offsetting Receipts. Source: {meta.source}.
+      </p>
+    </section>
+  </div>
+
+  <script is:inline>
+    const receiptInput = document.getElementById("receipt-input");
+    const cells = document.querySelectorAll(".tax-share-cell");
+    const presets = document.querySelectorAll(".preset-btn");
+
+    function updateReceipt() {
+      if (!receiptInput) return;
+      const total = Math.max(0, Number(receiptInput.value) || 0);
+      cells.forEach((cell) => {
+        const pct = Number(cell.dataset.pct) || 0;
+        const share = (total * pct) / 100;
+        cell.textContent =
+          "$" +
+          share.toLocaleString("en-US", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          });
+      });
+    }
+
+    receiptInput?.addEventListener("input", updateReceipt);
+    presets.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (!receiptInput) return;
+        receiptInput.value = btn.dataset.val || "100";
+        updateReceipt();
+      });
+    });
+  </script>
+</BaseLayout>
