@@ -29,6 +29,7 @@ jobs:
           python pipeline/interest_debt.py
           python pipeline/spending_receipt.py
           python pipeline/inflation_cpi.py
+          python pipeline/debt_to_gdp.py
 
       - name: Commit and push updated JSON
         run: |

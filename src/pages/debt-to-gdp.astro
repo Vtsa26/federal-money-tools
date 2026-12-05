@@ -1,0 +1,156 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import debtGdpData from "../data/debt_to_gdp.json";
+
+type DebtGdpRow = {
+  date: string;
+  quarter: string;
+  total_debt_pct_gdp: number;
+  public_debt_pct_gdp: number | null;
+  total_debt_billions: number;
+  gdp_billions: number;
+};
+
+type LatestDebtGdp = DebtGdpRow & {
+  yoy_pp_change: number | null;
+  latest_public_quarter: string | null;
+  latest_public_pct_gdp: number | null;
+};
+
+const meta = debtGdpData.meta;
+const latest = debtGdpData.latest as LatestDebtGdp;
+const extremes = debtGdpData.extremes;
+const series = debtGdpData.series as DebtGdpRow[];
+
+const recentQuarters = [...series].reverse().slice(0, 16);
+const debtTrillions = latest.total_debt_billions / 1000;
+const gdpTrillions = latest.gdp_billions / 1000;
+
+// Default simulator assumptions
+const defaultGrowthPct = 4.5;
+const defaultDeficitPct = 6.0;
+const defaultHorizon = 10;
+
+function simulateDebtRatio(startB: number, growthPct: number, deficitPct: number, years: number) {
+  const g = growthPct / 100;
+  let b = startB;
+  for (let i = 0; i < years; i++) {
+    b = b / (1 + g) + deficitPct;
+  }
+  return b;
+}
+
+const gDec = defaultGrowthPct / 100;
+const defaultProjected = simulateDebtRatio(
+  latest.total_debt_pct_gdp,
+  defaultGrowthPct,
+  defaultDeficitPct,
+  defaultHorizon
+);
+const defaultDelta = defaultProjected - latest.total_debt_pct_gdp;
+const defaultStabilizingDeficit = latest.total_debt_pct_gdp * (gDec / (1 + gDec));
+const defaultSteadyState = defaultDeficitPct * ((1 + gDec) / gDec);
+---
+
+<BaseLayout
+  title="U.S. Debt-to-GDP Ratio — Federal Ledger"
+  description="Quarterly U.S. federal debt as a percentage of GDP (total public debt and debt held by the public) from FRED/BEA, plus a 10-year debt-dynamics simulator."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #01 &middot; Data as of {latest.quarter} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        U.S. Debt-to-GDP Ratio
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Total federal public debt relative to nominal U.S. GDP from {meta.start_quarter} to {meta.latest_quarter}, paired with market-held debt and a macro trajectory simulator—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for series definitions.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Total Debt / GDP ({latest.quarter})
+        </p>
+        <p class="text-3xl font-bold font-mono">{latest.total_debt_pct_gdp.toFixed(1)}%</p>
+        <p class="text-xs" style="color: var(--muted);">
+          ${debtTrillions.toFixed(2)}T debt &divide; ${gdpTrillions.toFixed(2)}T GDP
+          {latest.yoy_pp_change !== null
+            ? ` (${latest.yoy_pp_change >= 0 ? "+" : ""}${latest.yoy_pp_change.toFixed(1)} pp YoY).`
+            : "."}
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Debt Held by Public / GDP
+        </p>
+        <p class="text-3xl font-bold font-mono">
+          {latest.latest_public_pct_gdp !== null ? `${latest.latest_public_pct_gdp.toFixed(1)}\%` : "N/A"} </p> <p class="text-xs" style="color: var(--muted);"> Excludes intragovernmental trust funds ({latest.latest_public_quarter ?? "latest available"}). </p> </div>  <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);"> <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);"> Modern Range ({meta.start_quarter}&ndash;{meta.latest_quarter}) </p> <p class="text-3xl font-bold font-mono">{extremes.peak_pct_gdp.toFixed(1)}\%</p> <p class="text-xs" style="color: var(--muted);"> Peak in {extremes.peak_quarter}; low of {extremes.trough_pct_gdp.toFixed(1)}\% in {extremes.trough_quarter}. </p> </div> </section>  <section id="debt-gdp-sim" data-start-ratio={latest.total_debt_pct_gdp} class="p-6 rounded-lg border space-y-5" style="background: var(--card); border-color: var(--rule);" > <div class="flex flex-wrap items-end justify-between gap-3"> <div class="space-y-1"> <h2 class="font-semibold text-base">Debt-to-GDP Trajectory Simulator</h2> <p class="text-xs" style="color: var(--muted);"> Project future total debt-to-GDP using annual nominal GDP growth (<em>g</em>) and total federal deficit as a share of GDP (<em>d</em>). Enter a negative deficit to test a budget surplus. </p> </div>  <div class="flex flex-wrap gap-1.5 text-xs font-mono"> <button type="button" class="sim-preset px-2 py-1 rounded border cursor-pointer" data-g="4.5" data-d="6.0" data-y="10" style="border-color: var(--rule);">Baseline</button> <button type="button" class="sim-preset px-2 py-1 rounded border cursor-pointer" data-g="4.5" data-d={defaultStabilizingDeficit.toFixed(1)} data-y="10" style="border-color: var(--rule);">Stabilize</button> <button type="button" class="sim-preset px-2 py-1 rounded border cursor-pointer" data-g="4.0" data-d="8.0" data-y="10" style="border-color: var(--rule);">High Deficit</button> <button type="button" class="sim-preset px-2 py-1 rounded border cursor-pointer" data-g="5.5" data-d="-1.0" data-y="10" style="border-color: var(--rule);">1990s Surplus</button> </div> </div>  <div class="grid sm:grid-cols-3 gap-4 items-end"> <label class="block space-y-1"> <span class="text-xs font-mono uppercase" style="color: var(--muted);">Nominal GDP Growth (\%/yr)</span> <input id="sim-growth" type="number" min="-5" max="15" step="0.1" value={defaultGrowthPct} class="w-full px-3 py-2 rounded border font-mono text-base" style="background: var(--bg); border-color: var(--rule); color: var(--fg);" /> </label>  <label class="block space-y-1"> <span class="text-xs font-mono uppercase" style="color: var(--muted);">Total Deficit (\% of GDP)</span> <input id="sim-deficit" type="number" min="-10" max="25" step="0.1" value={defaultDeficitPct} class="w-full px-3 py-2 rounded border font-mono text-base" style="background: var(--bg); border-color: var(--rule); color: var(--fg);" /> </label>  <label class="block space-y-1"> <span class="text-xs font-mono uppercase" style="color: var(--muted);">Horizon (Years)</span> <select id="sim-years" class="w-full px-3 py-2 rounded border font-mono text-base" style="background: var(--bg); border-color: var(--rule); color: var(--fg);" > <option value="5">5 years</option> <option value="10" selected>10 years</option> <option value="20">20 years</option> <option value="30">30 years</option> </select> </label> </div>  <div class="grid sm:grid-cols-3 gap-4"> <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);"> <p id="sim-proj-label" class="text-xs font-mono uppercase" style="color: var(--muted);"> Projected Ratio (Year {defaultHorizon}) </p> <p id="sim-proj-out" class="text-2xl font-bold font-mono" style="color: var(--accent);"> {defaultProjected.toFixed(1)}\% </p> <p id="sim-delta-out" class="text-xs font-mono" style="color: var(--muted);"> {defaultDelta >= 0 ? "+" : ""}{defaultDelta.toFixed(1)} pp vs. {latest.quarter} </p> </div>  <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);"> <p class="text-xs font-mono uppercase" style="color: var(--muted);">Debt-Stabilizing Deficit</p> <p id="sim-stab-out" class="text-2xl font-bold font-mono"> {defaultStabilizingDeficit.toFixed(2)}\% </p> <p class="text-xs" style="color: var(--muted);"> Max deficit (\% of GDP) to hold ratio flat at {defaultGrowthPct}\% growth. </p> </div>  <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);"> <p class="text-xs font-mono uppercase" style="color: var(--muted);">Long-Run Steady State</p> <p id="sim-steady-out" class="text-2xl font-bold font-mono"> {defaultSteadyState.toFixed(1)}\% </p> <p class="text-xs" style="color: var(--muted);"> Ratio the economy converges toward if <em>g</em> and <em>d</em> persist. </p> </div> </div>  <p id="sim-formula" class="text-xs font-mono" style="color: var(--muted);"> Law of motion: b(t+1) = b(t) / (1 + g) + d &middot; Starting b(0) = {latest.total_debt_pct_gdp.toFixed(2)}\% </p> </section>  <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);"> <div class="flex flex-wrap items-baseline justify-between gap-2"> <h2 class="font-semibold text-base">Recent 16 Quarters</h2> <span class="text-xs font-mono" style="color: var(--muted);"> Sources: {meta.source_total} &amp; {meta.source_components} </span> </div>  <div class="overflow-x-auto"> <table class="w-full text-sm text-left border-collapse"> <thead> <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);"> <th class="py-2 pr-4">Quarter</th> <th class="py-2 pr-4">Total Debt / GDP</th> <th class="py-2 pr-4">Public Held / GDP</th> <th class="py-2 pr-4">Total Debt ($T)</th> <th class="py-2 text-right">Nominal GDP ($T)</th> </tr> </thead> <tbody> {recentQuarters.map((row) => ( <tr class="border-b" style="border-color: var(--rule);"> <td class="py-2 pr-4 font-mono">{row.quarter}</td> <td class="py-2 pr-4 font-mono font-semibold">{row.total_debt_pct_gdp.toFixed(2)}\%</td> <td class="py-2 pr-4 font-mono"> {row.public_debt_pct_gdp !== null ? `${row.public_debt_pct_gdp.toFixed(2)}%` : "—"}
+                </td>
+                <td class="py-2 pr-4 font-mono">${(row.total_debt_billions / 1000).toFixed(2)}T</td>
+                <td class="py-2 font-mono text-right">${(row.gdp_billions / 1000).toFixed(2)}T</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const sim = document.getElementById("debt-gdp-sim");
+    const growthInput = document.getElementById("sim-growth");
+    const deficitInput = document.getElementById("sim-deficit");
+    const yearsSelect = document.getElementById("sim-years");
+    const projLabel = document.getElementById("sim-proj-label");
+    const projOut = document.getElementById("sim-proj-out");
+    const deltaOut = document.getElementById("sim-delta-out");
+    const stabOut = document.getElementById("sim-stab-out");
+    const steadyOut = document.getElementById("sim-steady-out");
+    const presets = document.querySelectorAll(".sim-preset");
+
+    if (sim && growthInput && deficitInput && yearsSelect && projLabel && projOut && deltaOut && stabOut && steadyOut) {
+      const startB = Number(sim.dataset.startRatio) || 120;
+
+      function updateSim() {
+        const gPct = Number(growthInput.value);
+        const dPct = Number(deficitInput.value);
+        const years = Number(yearsSelect.value) || 10;
+        if (!Number.isFinite(gPct) || !Number.isFinite(dPct)) return;
+
+        const g = gPct / 100;
+        if (1 + g <= 0.01) return;
+
+        let b = startB;
+        for (let i = 0; i < years; i++) {
+          b = b / (1 + g) + dPct;
+        }
+        const delta = b - startB;
+        const stabD = startB * (g / (1 + g));
+
+        projLabel.textContent = `Projected Ratio (Year ${years})`; projOut.textContent = `${b.toFixed(1)}%`;
+        deltaOut.textContent = `${delta >= 0 ? "+" : ""}${delta.toFixed(1)} pp vs. current`;
+        stabOut.textContent = `${stabD.toFixed(2)}\%`;  if (g > 0.0001) { const steady = dPct * ((1 + g) / g); steadyOut.textContent = steady >= 0 ? `${steady.toFixed(1)}%` : "0.0% (paid off)";
+        } else {
+          steadyOut.textContent = dPct > 0 ? "Unbounded" : "Declining";
+        }
+      }
+
+      growthInput.addEventListener("input", updateSim);
+      deficitInput.addEventListener("input", updateSim);
+      yearsSelect.addEventListener("change", updateSim);
+
+      presets.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.dataset.g) growthInput.value = btn.dataset.g;
+          if (btn.dataset.d) deficitInput.value = btn.dataset.d;
+          if (btn.dataset.y) yearsSelect.value = btn.dataset.y;
+          updateSim();
+        });
+      });
+    }
+  </script>
+</BaseLayout>

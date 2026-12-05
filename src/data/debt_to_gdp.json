@@ -1,0 +1,1965 @@
+{
+  "meta": {
+    "source_total": "OMB / St. Louis Fed via FRED (GFDEGDQ188S)",
+    "source_public": "OMB / St. Louis Fed via FRED (FYGFGDQ188S)",
+    "source_components": "FRED GFDEBTN (Debt) & BEA GDP",
+    "pulled": "2026-12-05",
+    "start_quarter": "1966 Q1",
+    "latest_quarter": "2026 Q2"
+  },
+  "latest": {
+    "date": "2026-04-01",
+    "quarter": "2026 Q2",
+    "total_debt_pct_gdp": 121.19,
+    "public_debt_pct_gdp": 97.37,
+    "total_debt_billions": 39462.4,
+    "gdp_billions": 32563.0,
+    "yoy_pp_change": 2.97,
+    "latest_public_quarter": "2026 Q2",
+    "latest_public_pct_gdp": 97.37
+  },
+  "extremes": {
+    "peak_quarter": "2020 Q2",
+    "peak_pct_gdp": 132.66,
+    "trough_quarter": "1981 Q3",
+    "trough_pct_gdp": 30.6
+  },
+  "series": [
+    {
+      "date": "1966-01-01",
+      "quarter": "1966 Q1",
+      "total_debt_pct_gdp": 40.34,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 321.0,
+      "gdp_billions": 795.7
+    },
+    {
+      "date": "1966-04-01",
+      "quarter": "1966 Q2",
+      "total_debt_pct_gdp": 39.27,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 316.1,
+      "gdp_billions": 805.0
+    },
+    {
+      "date": "1966-07-01",
+      "quarter": "1966 Q3",
+      "total_debt_pct_gdp": 39.62,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 324.7,
+      "gdp_billions": 819.6
+    },
+    {
+      "date": "1966-10-01",
+      "quarter": "1966 Q4",
+      "total_debt_pct_gdp": 39.52,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 329.3,
+      "gdp_billions": 833.3
+    },
+    {
+      "date": "1967-01-01",
+      "quarter": "1967 Q1",
+      "total_debt_pct_gdp": 39.2,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 330.9,
+      "gdp_billions": 844.2
+    },
+    {
+      "date": "1967-04-01",
+      "quarter": "1967 Q2",
+      "total_debt_pct_gdp": 38.03,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 322.9,
+      "gdp_billions": 849.0
+    },
+    {
+      "date": "1967-07-01",
+      "quarter": "1967 Q3",
+      "total_debt_pct_gdp": 38.82,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 335.9,
+      "gdp_billions": 865.2
+    },
+    {
+      "date": "1967-10-01",
+      "quarter": "1967 Q4",
+      "total_debt_pct_gdp": 39.1,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 344.7,
+      "gdp_billions": 881.4
+    },
+    {
+      "date": "1968-01-01",
+      "quarter": "1968 Q1",
+      "total_debt_pct_gdp": 38.43,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 349.5,
+      "gdp_billions": 909.4
+    },
+    {
+      "date": "1968-04-01",
+      "quarter": "1968 Q2",
+      "total_debt_pct_gdp": 36.96,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 345.4,
+      "gdp_billions": 934.3
+    },
+    {
+      "date": "1968-07-01",
+      "quarter": "1968 Q3",
+      "total_debt_pct_gdp": 37.31,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 354.7,
+      "gdp_billions": 950.8
+    },
+    {
+      "date": "1968-10-01",
+      "quarter": "1968 Q4",
+      "total_debt_pct_gdp": 36.99,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 358.0,
+      "gdp_billions": 968.0
+    },
+    {
+      "date": "1969-01-01",
+      "quarter": "1969 Q1",
+      "total_debt_pct_gdp": 36.2,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 359.5,
+      "gdp_billions": 993.3
+    },
+    {
+      "date": "1969-04-01",
+      "quarter": "1969 Q2",
+      "total_debt_pct_gdp": 34.97,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 352.9,
+      "gdp_billions": 1009.0
+    },
+    {
+      "date": "1969-07-01",
+      "quarter": "1969 Q3",
+      "total_debt_pct_gdp": 35.02,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 360.7,
+      "gdp_billions": 1030.0
+    },
+    {
+      "date": "1969-10-01",
+      "quarter": "1969 Q4",
+      "total_debt_pct_gdp": 35.47,
+      "public_debt_pct_gdp": null,
+      "total_debt_billions": 368.2,
+      "gdp_billions": 1038.1
+    },
+    {
+      "date": "1970-01-01",
+      "quarter": "1970 Q1",
+      "total_debt_pct_gdp": 35.39,
+      "public_debt_pct_gdp": 26.71,
+      "total_debt_billions": 372.0,
+      "gdp_billions": 1051.2
+    },
+    {
+      "date": "1970-04-01",
+      "quarter": "1970 Q2",
+      "total_debt_pct_gdp": 34.67,
+      "public_debt_pct_gdp": 25.76,
+      "total_debt_billions": 370.1,
+      "gdp_billions": 1067.4
+    },
+    {
+      "date": "1970-07-01",
+      "quarter": "1970 Q3",
+      "total_debt_pct_gdp": 34.87,
+      "public_debt_pct_gdp": 26.0,
+      "total_debt_billions": 378.7,
+      "gdp_billions": 1086.1
+    },
+    {
+      "date": "1970-10-01",
+      "quarter": "1970 Q4",
+      "total_debt_pct_gdp": 35.75,
+      "public_debt_pct_gdp": 26.75,
+      "total_debt_billions": 389.2,
+      "gdp_billions": 1088.6
+    },
+    {
+      "date": "1971-01-01",
+      "quarter": "1971 Q1",
+      "total_debt_pct_gdp": 34.5,
+      "public_debt_pct_gdp": 25.73,
+      "total_debt_billions": 391.7,
+      "gdp_billions": 1135.2
+    },
+    {
+      "date": "1971-04-01",
+      "quarter": "1971 Q2",
+      "total_debt_pct_gdp": 34.36,
+      "public_debt_pct_gdp": 25.46,
+      "total_debt_billions": 397.3,
+      "gdp_billions": 1156.3
+    },
+    {
+      "date": "1971-07-01",
+      "quarter": "1971 Q3",
+      "total_debt_pct_gdp": 35.01,
+      "public_debt_pct_gdp": 25.89,
+      "total_debt_billions": 412.3,
+      "gdp_billions": 1177.7
+    },
+    {
+      "date": "1971-10-01",
+      "quarter": "1971 Q4",
+      "total_debt_pct_gdp": 35.63,
+      "public_debt_pct_gdp": 26.64,
+      "total_debt_billions": 424.1,
+      "gdp_billions": 1190.3
+    },
+    {
+      "date": "1972-01-01",
+      "quarter": "1972 Q1",
+      "total_debt_pct_gdp": 34.73,
+      "public_debt_pct_gdp": 26.08,
+      "total_debt_billions": 427.3,
+      "gdp_billions": 1230.6
+    },
+    {
+      "date": "1972-04-01",
+      "quarter": "1972 Q2",
+      "total_debt_pct_gdp": 33.67,
+      "public_debt_pct_gdp": 24.87,
+      "total_debt_billions": 426.4,
+      "gdp_billions": 1266.4
+    },
+    {
+      "date": "1972-07-01",
+      "quarter": "1972 Q3",
+      "total_debt_pct_gdp": 33.62,
+      "public_debt_pct_gdp": 24.76,
+      "total_debt_billions": 433.9,
+      "gdp_billions": 1290.6
+    },
+    {
+      "date": "1972-10-01",
+      "quarter": "1972 Q4",
+      "total_debt_pct_gdp": 33.75,
+      "public_debt_pct_gdp": 24.95,
+      "total_debt_billions": 448.5,
+      "gdp_billions": 1328.9
+    },
+    {
+      "date": "1973-01-01",
+      "quarter": "1973 Q1",
+      "total_debt_pct_gdp": 33.29,
+      "public_debt_pct_gdp": 24.67,
+      "total_debt_billions": 458.6,
+      "gdp_billions": 1377.5
+    },
+    {
+      "date": "1973-04-01",
+      "quarter": "1973 Q2",
+      "total_debt_pct_gdp": 32.34,
+      "public_debt_pct_gdp": 23.62,
+      "total_debt_billions": 457.3,
+      "gdp_billions": 1413.9
+    },
+    {
+      "date": "1973-07-01",
+      "quarter": "1973 Q3",
+      "total_debt_pct_gdp": 32.12,
+      "public_debt_pct_gdp": 23.21,
+      "total_debt_billions": 460.6,
+      "gdp_billions": 1433.8
+    },
+    {
+      "date": "1973-10-01",
+      "quarter": "1973 Q4",
+      "total_debt_pct_gdp": 31.77,
+      "public_debt_pct_gdp": 22.99,
+      "total_debt_billions": 469.1,
+      "gdp_billions": 1476.3
+    },
+    {
+      "date": "1974-01-01",
+      "quarter": "1974 Q1",
+      "total_debt_pct_gdp": 31.76,
+      "public_debt_pct_gdp": 22.97,
+      "total_debt_billions": 473.7,
+      "gdp_billions": 1491.2
+    },
+    {
+      "date": "1974-04-01",
+      "quarter": "1974 Q2",
+      "total_debt_pct_gdp": 30.99,
+      "public_debt_pct_gdp": 21.96,
+      "total_debt_billions": 474.2,
+      "gdp_billions": 1530.1
+    },
+    {
+      "date": "1974-07-01",
+      "quarter": "1974 Q3",
+      "total_debt_pct_gdp": 30.86,
+      "public_debt_pct_gdp": 21.85,
+      "total_debt_billions": 481.5,
+      "gdp_billions": 1560.0
+    },
+    {
+      "date": "1974-10-01",
+      "quarter": "1974 Q4",
+      "total_debt_pct_gdp": 30.8,
+      "public_debt_pct_gdp": 21.97,
+      "total_debt_billions": 492.7,
+      "gdp_billions": 1599.7
+    },
+    {
+      "date": "1975-01-01",
+      "quarter": "1975 Q1",
+      "total_debt_pct_gdp": 31.54,
+      "public_debt_pct_gdp": 22.97,
+      "total_debt_billions": 509.7,
+      "gdp_billions": 1616.1
+    },
+    {
+      "date": "1975-04-01",
+      "quarter": "1975 Q2",
+      "total_debt_pct_gdp": 32.28,
+      "public_debt_pct_gdp": 23.48,
+      "total_debt_billions": 533.2,
+      "gdp_billions": 1651.9
+    },
+    {
+      "date": "1975-07-01",
+      "quarter": "1975 Q3",
+      "total_debt_pct_gdp": 32.38,
+      "public_debt_pct_gdp": 24.06,
+      "total_debt_billions": 553.6,
+      "gdp_billions": 1709.8
+    },
+    {
+      "date": "1975-10-01",
+      "quarter": "1975 Q4",
+      "total_debt_pct_gdp": 32.73,
+      "public_debt_pct_gdp": 24.82,
+      "total_debt_billions": 576.6,
+      "gdp_billions": 1761.8
+    },
+    {
+      "date": "1976-01-01",
+      "quarter": "1976 Q1",
+      "total_debt_pct_gdp": 32.99,
+      "public_debt_pct_gdp": 25.35,
+      "total_debt_billions": 600.5,
+      "gdp_billions": 1820.5
+    },
+    {
+      "date": "1976-04-01",
+      "quarter": "1976 Q2",
+      "total_debt_pct_gdp": 33.49,
+      "public_debt_pct_gdp": 25.42,
+      "total_debt_billions": 620.4,
+      "gdp_billions": 1852.3
+    },
+    {
+      "date": "1976-07-01",
+      "quarter": "1976 Q3",
+      "total_debt_pct_gdp": 33.64,
+      "public_debt_pct_gdp": 25.88,
+      "total_debt_billions": 634.7,
+      "gdp_billions": 1886.6
+    },
+    {
+      "date": "1976-10-01",
+      "quarter": "1976 Q4",
+      "total_debt_pct_gdp": 33.79,
+      "public_debt_pct_gdp": 26.18,
+      "total_debt_billions": 653.5,
+      "gdp_billions": 1934.3
+    },
+    {
+      "date": "1977-01-01",
+      "quarter": "1977 Q1",
+      "total_debt_pct_gdp": 33.65,
+      "public_debt_pct_gdp": 26.36,
+      "total_debt_billions": 669.2,
+      "gdp_billions": 1988.6
+    },
+    {
+      "date": "1977-04-01",
+      "quarter": "1977 Q2",
+      "total_debt_pct_gdp": 32.8,
+      "public_debt_pct_gdp": 25.45,
+      "total_debt_billions": 674.4,
+      "gdp_billions": 2055.9
+    },
+    {
+      "date": "1977-07-01",
+      "quarter": "1977 Q3",
+      "total_debt_pct_gdp": 32.99,
+      "public_debt_pct_gdp": 25.65,
+      "total_debt_billions": 698.8,
+      "gdp_billions": 2118.5
+    },
+    {
+      "date": "1977-10-01",
+      "quarter": "1977 Q4",
+      "total_debt_pct_gdp": 33.22,
+      "public_debt_pct_gdp": 26.06,
+      "total_debt_billions": 718.9,
+      "gdp_billions": 2164.3
+    },
+    {
+      "date": "1978-01-01",
+      "quarter": "1978 Q1",
+      "total_debt_pct_gdp": 33.5,
+      "public_debt_pct_gdp": 26.57,
+      "total_debt_billions": 738.0,
+      "gdp_billions": 2202.8
+    },
+    {
+      "date": "1978-04-01",
+      "quarter": "1978 Q2",
+      "total_debt_pct_gdp": 32.12,
+      "public_debt_pct_gdp": 25.22,
+      "total_debt_billions": 749.0,
+      "gdp_billions": 2331.6
+    },
+    {
+      "date": "1978-07-01",
+      "quarter": "1978 Q3",
+      "total_debt_pct_gdp": 32.21,
+      "public_debt_pct_gdp": 25.2,
+      "total_debt_billions": 771.5,
+      "gdp_billions": 2395.1
+    },
+    {
+      "date": "1978-10-01",
+      "quarter": "1978 Q4",
+      "total_debt_pct_gdp": 31.86,
+      "public_debt_pct_gdp": 25.0,
+      "total_debt_billions": 789.2,
+      "gdp_billions": 2476.9
+    },
+    {
+      "date": "1979-01-01",
+      "quarter": "1979 Q1",
+      "total_debt_pct_gdp": 31.54,
+      "public_debt_pct_gdp": 24.96,
+      "total_debt_billions": 796.8,
+      "gdp_billions": 2526.6
+    },
+    {
+      "date": "1979-04-01",
+      "quarter": "1979 Q2",
+      "total_debt_pct_gdp": 31.06,
+      "public_debt_pct_gdp": 24.17,
+      "total_debt_billions": 804.9,
+      "gdp_billions": 2591.2
+    },
+    {
+      "date": "1979-07-01",
+      "quarter": "1979 Q3",
+      "total_debt_pct_gdp": 30.98,
+      "public_debt_pct_gdp": 23.95,
+      "total_debt_billions": 826.5,
+      "gdp_billions": 2667.6
+    },
+    {
+      "date": "1979-10-01",
+      "quarter": "1979 Q4",
+      "total_debt_pct_gdp": 31.03,
+      "public_debt_pct_gdp": 24.16,
+      "total_debt_billions": 845.1,
+      "gdp_billions": 2723.9
+    },
+    {
+      "date": "1980-01-01",
+      "quarter": "1980 Q1",
+      "total_debt_pct_gdp": 30.95,
+      "public_debt_pct_gdp": 23.91,
+      "total_debt_billions": 863.5,
+      "gdp_billions": 2789.8
+    },
+    {
+      "date": "1980-04-01",
+      "quarter": "1980 Q2",
+      "total_debt_pct_gdp": 31.37,
+      "public_debt_pct_gdp": 24.41,
+      "total_debt_billions": 877.6,
+      "gdp_billions": 2797.4
+    },
+    {
+      "date": "1980-07-01",
+      "quarter": "1980 Q3",
+      "total_debt_pct_gdp": 31.78,
+      "public_debt_pct_gdp": 24.85,
+      "total_debt_billions": 907.7,
+      "gdp_billions": 2856.5
+    },
+    {
+      "date": "1980-10-01",
+      "quarter": "1980 Q4",
+      "total_debt_pct_gdp": 31.16,
+      "public_debt_pct_gdp": 24.71,
+      "total_debt_billions": 930.2,
+      "gdp_billions": 2985.6
+    },
+    {
+      "date": "1981-01-01",
+      "quarter": "1981 Q1",
+      "total_debt_pct_gdp": 30.87,
+      "public_debt_pct_gdp": 24.76,
+      "total_debt_billions": 964.5,
+      "gdp_billions": 3124.2
+    },
+    {
+      "date": "1981-04-01",
+      "quarter": "1981 Q2",
+      "total_debt_pct_gdp": 30.71,
+      "public_debt_pct_gdp": 24.39,
+      "total_debt_billions": 971.2,
+      "gdp_billions": 3162.5
+    },
+    {
+      "date": "1981-07-01",
+      "quarter": "1981 Q3",
+      "total_debt_pct_gdp": 30.6,
+      "public_debt_pct_gdp": 24.22,
+      "total_debt_billions": 997.9,
+      "gdp_billions": 3260.6
+    },
+    {
+      "date": "1981-10-01",
+      "quarter": "1981 Q4",
+      "total_debt_pct_gdp": 31.36,
+      "public_debt_pct_gdp": 25.16,
+      "total_debt_billions": 1028.7,
+      "gdp_billions": 3280.8
+    },
+    {
+      "date": "1982-01-01",
+      "quarter": "1982 Q1",
+      "total_debt_pct_gdp": 32.41,
+      "public_debt_pct_gdp": 26.23,
+      "total_debt_billions": 1061.3,
+      "gdp_billions": 3274.3
+    },
+    {
+      "date": "1982-04-01",
+      "quarter": "1982 Q2",
+      "total_debt_pct_gdp": 32.4,
+      "public_debt_pct_gdp": 26.05,
+      "total_debt_billions": 1079.6,
+      "gdp_billions": 3332.0
+    },
+    {
+      "date": "1982-07-01",
+      "quarter": "1982 Q3",
+      "total_debt_pct_gdp": 33.93,
+      "public_debt_pct_gdp": 27.5,
+      "total_debt_billions": 1142.0,
+      "gdp_billions": 3366.3
+    },
+    {
+      "date": "1982-10-01",
+      "quarter": "1982 Q4",
+      "total_debt_pct_gdp": 35.18,
+      "public_debt_pct_gdp": 29.03,
+      "total_debt_billions": 1197.1,
+      "gdp_billions": 3402.6
+    },
+    {
+      "date": "1983-01-01",
+      "quarter": "1983 Q1",
+      "total_debt_pct_gdp": 35.83,
+      "public_debt_pct_gdp": 30.04,
+      "total_debt_billions": 1244.5,
+      "gdp_billions": 3473.4
+    },
+    {
+      "date": "1983-04-01",
+      "quarter": "1983 Q2",
+      "total_debt_pct_gdp": 36.87,
+      "public_debt_pct_gdp": 30.46,
+      "total_debt_billions": 1319.6,
+      "gdp_billions": 3578.8
+    },
+    {
+      "date": "1983-07-01",
+      "quarter": "1983 Q3",
+      "total_debt_pct_gdp": 37.33,
+      "public_debt_pct_gdp": 30.85,
+      "total_debt_billions": 1377.2,
+      "gdp_billions": 3689.2
+    },
+    {
+      "date": "1983-10-01",
+      "quarter": "1983 Q4",
+      "total_debt_pct_gdp": 37.18,
+      "public_debt_pct_gdp": 30.95,
+      "total_debt_billions": 1410.7,
+      "gdp_billions": 3794.7
+    },
+    {
+      "date": "1984-01-01",
+      "quarter": "1984 Q1",
+      "total_debt_pct_gdp": 37.45,
+      "public_debt_pct_gdp": 31.32,
+      "total_debt_billions": 1463.7,
+      "gdp_billions": 3908.1
+    },
+    {
+      "date": "1984-04-01",
+      "quarter": "1984 Q2",
+      "total_debt_pct_gdp": 37.73,
+      "public_debt_pct_gdp": 31.3,
+      "total_debt_billions": 1512.7,
+      "gdp_billions": 4009.6
+    },
+    {
+      "date": "1984-07-01",
+      "quarter": "1984 Q3",
+      "total_debt_pct_gdp": 38.5,
+      "public_debt_pct_gdp": 32.05,
+      "total_debt_billions": 1572.3,
+      "gdp_billions": 4084.2
+    },
+    {
+      "date": "1984-10-01",
+      "quarter": "1984 Q4",
+      "total_debt_pct_gdp": 40.09,
+      "public_debt_pct_gdp": 33.1,
+      "total_debt_billions": 1663.0,
+      "gdp_billions": 4148.6
+    },
+    {
+      "date": "1985-01-01",
+      "quarter": "1985 Q1",
+      "total_debt_pct_gdp": 40.44,
+      "public_debt_pct_gdp": 33.46,
+      "total_debt_billions": 1710.7,
+      "gdp_billions": 4230.2
+    },
+    {
+      "date": "1985-04-01",
+      "quarter": "1985 Q2",
+      "total_debt_pct_gdp": 41.32,
+      "public_debt_pct_gdp": 34.01,
+      "total_debt_billions": 1774.6,
+      "gdp_billions": 4294.9
+    },
+    {
+      "date": "1985-07-01",
+      "quarter": "1985 Q3",
+      "total_debt_pct_gdp": 41.56,
+      "public_debt_pct_gdp": 34.34,
+      "total_debt_billions": 1823.1,
+      "gdp_billions": 4386.8
+    },
+    {
+      "date": "1985-10-01",
+      "quarter": "1985 Q4",
+      "total_debt_pct_gdp": 43.79,
+      "public_debt_pct_gdp": 35.94,
+      "total_debt_billions": 1945.9,
+      "gdp_billions": 4444.1
+    },
+    {
+      "date": "1986-01-01",
+      "quarter": "1986 Q1",
+      "total_debt_pct_gdp": 44.07,
+      "public_debt_pct_gdp": 36.25,
+      "total_debt_billions": 1986.8,
+      "gdp_billions": 4507.9
+    },
+    {
+      "date": "1986-04-01",
+      "quarter": "1986 Q2",
+      "total_debt_pct_gdp": 45.31,
+      "public_debt_pct_gdp": 37.07,
+      "total_debt_billions": 2059.3,
+      "gdp_billions": 4545.3
+    },
+    {
+      "date": "1986-07-01",
+      "quarter": "1986 Q3",
+      "total_debt_pct_gdp": 46.13,
+      "public_debt_pct_gdp": 37.82,
+      "total_debt_billions": 2125.3,
+      "gdp_billions": 4607.7
+    },
+    {
+      "date": "1986-10-01",
+      "quarter": "1986 Q4",
+      "total_debt_pct_gdp": 47.55,
+      "public_debt_pct_gdp": 38.9,
+      "total_debt_billions": 2214.8,
+      "gdp_billions": 4657.6
+    },
+    {
+      "date": "1987-01-01",
+      "quarter": "1987 Q1",
+      "total_debt_pct_gdp": 47.58,
+      "public_debt_pct_gdp": 38.95,
+      "total_debt_billions": 2246.7,
+      "gdp_billions": 4722.2
+    },
+    {
+      "date": "1987-04-01",
+      "quarter": "1987 Q2",
+      "total_debt_pct_gdp": 48.05,
+      "public_debt_pct_gdp": 38.93,
+      "total_debt_billions": 2309.3,
+      "gdp_billions": 4806.2
+    },
+    {
+      "date": "1987-07-01",
+      "quarter": "1987 Q3",
+      "total_debt_pct_gdp": 48.12,
+      "public_debt_pct_gdp": 38.76,
+      "total_debt_billions": 2350.3,
+      "gdp_billions": 4884.6
+    },
+    {
+      "date": "1987-10-01",
+      "quarter": "1987 Q4",
+      "total_debt_pct_gdp": 48.56,
+      "public_debt_pct_gdp": 39.02,
+      "total_debt_billions": 2431.7,
+      "gdp_billions": 5008.0
+    },
+    {
+      "date": "1988-01-01",
+      "quarter": "1988 Q1",
+      "total_debt_pct_gdp": 49.03,
+      "public_debt_pct_gdp": 39.36,
+      "total_debt_billions": 2487.6,
+      "gdp_billions": 5073.4
+    },
+    {
+      "date": "1988-04-01",
+      "quarter": "1988 Q2",
+      "total_debt_pct_gdp": 49.09,
+      "public_debt_pct_gdp": 38.79,
+      "total_debt_billions": 2547.7,
+      "gdp_billions": 5190.0
+    },
+    {
+      "date": "1988-07-01",
+      "quarter": "1988 Q3",
+      "total_debt_pct_gdp": 49.26,
+      "public_debt_pct_gdp": 38.84,
+      "total_debt_billions": 2602.2,
+      "gdp_billions": 5282.8
+    },
+    {
+      "date": "1988-10-01",
+      "quarter": "1988 Q4",
+      "total_debt_pct_gdp": 49.72,
+      "public_debt_pct_gdp": 38.8,
+      "total_debt_billions": 2684.4,
+      "gdp_billions": 5399.5
+    },
+    {
+      "date": "1989-01-01",
+      "quarter": "1989 Q1",
+      "total_debt_pct_gdp": 49.73,
+      "public_debt_pct_gdp": 38.71,
+      "total_debt_billions": 2740.9,
+      "gdp_billions": 5511.3
+    },
+    {
+      "date": "1989-04-01",
+      "quarter": "1989 Q2",
+      "total_debt_pct_gdp": 49.89,
+      "public_debt_pct_gdp": 38.17,
+      "total_debt_billions": 2799.9,
+      "gdp_billions": 5612.5
+    },
+    {
+      "date": "1989-07-01",
+      "quarter": "1989 Q3",
+      "total_debt_pct_gdp": 50.17,
+      "public_debt_pct_gdp": 38.29,
+      "total_debt_billions": 2857.4,
+      "gdp_billions": 5695.4
+    },
+    {
+      "date": "1989-10-01",
+      "quarter": "1989 Q4",
+      "total_debt_pct_gdp": 51.38,
+      "public_debt_pct_gdp": 39.07,
+      "total_debt_billions": 2953.0,
+      "gdp_billions": 5747.2
+    },
+    {
+      "date": "1990-01-01",
+      "quarter": "1990 Q1",
+      "total_debt_pct_gdp": 51.97,
+      "public_debt_pct_gdp": 39.66,
+      "total_debt_billions": 3052.0,
+      "gdp_billions": 5872.7
+    },
+    {
+      "date": "1990-04-01",
+      "quarter": "1990 Q2",
+      "total_debt_pct_gdp": 52.75,
+      "public_debt_pct_gdp": 39.74,
+      "total_debt_billions": 3143.8,
+      "gdp_billions": 5960.0
+    },
+    {
+      "date": "1990-07-01",
+      "quarter": "1990 Q3",
+      "total_debt_pct_gdp": 53.75,
+      "public_debt_pct_gdp": 40.52,
+      "total_debt_billions": 3233.3,
+      "gdp_billions": 6015.1
+    },
+    {
+      "date": "1990-10-01",
+      "quarter": "1990 Q4",
+      "total_debt_pct_gdp": 56.04,
+      "public_debt_pct_gdp": 42.24,
+      "total_debt_billions": 3364.8,
+      "gdp_billions": 6004.7
+    },
+    {
+      "date": "1991-01-01",
+      "quarter": "1991 Q1",
+      "total_debt_pct_gdp": 57.42,
+      "public_debt_pct_gdp": 43.05,
+      "total_debt_billions": 3465.2,
+      "gdp_billions": 6035.2
+    },
+    {
+      "date": "1991-04-01",
+      "quarter": "1991 Q2",
+      "total_debt_pct_gdp": 57.75,
+      "public_debt_pct_gdp": 43.14,
+      "total_debt_billions": 3538.0,
+      "gdp_billions": 6126.9
+    },
+    {
+      "date": "1991-07-01",
+      "quarter": "1991 Q3",
+      "total_debt_pct_gdp": 59.06,
+      "public_debt_pct_gdp": 44.24,
+      "total_debt_billions": 3665.3,
+      "gdp_billions": 6205.9
+    },
+    {
+      "date": "1991-10-01",
+      "quarter": "1991 Q4",
+      "total_debt_pct_gdp": 60.69,
+      "public_debt_pct_gdp": 45.22,
+      "total_debt_billions": 3801.7,
+      "gdp_billions": 6264.5
+    },
+    {
+      "date": "1992-01-01",
+      "quarter": "1992 Q1",
+      "total_debt_pct_gdp": 61.0,
+      "public_debt_pct_gdp": 45.85,
+      "total_debt_billions": 3881.3,
+      "gdp_billions": 6363.1
+    },
+    {
+      "date": "1992-04-01",
+      "quarter": "1992 Q2",
+      "total_debt_pct_gdp": 61.58,
+      "public_debt_pct_gdp": 46.0,
+      "total_debt_billions": 3984.7,
+      "gdp_billions": 6470.8
+    },
+    {
+      "date": "1992-07-01",
+      "quarter": "1992 Q3",
+      "total_debt_pct_gdp": 61.9,
+      "public_debt_pct_gdp": 46.42,
+      "total_debt_billions": 4064.6,
+      "gdp_billions": 6566.6
+    },
+    {
+      "date": "1992-10-01",
+      "quarter": "1992 Q4",
+      "total_debt_pct_gdp": 62.52,
+      "public_debt_pct_gdp": 46.84,
+      "total_debt_billions": 4177.0,
+      "gdp_billions": 6680.8
+    },
+    {
+      "date": "1993-01-01",
+      "quarter": "1993 Q1",
+      "total_debt_pct_gdp": 62.87,
+      "public_debt_pct_gdp": 47.37,
+      "total_debt_billions": 4230.6,
+      "gdp_billions": 6729.5
+    },
+    {
+      "date": "1993-04-01",
+      "quarter": "1993 Q2",
+      "total_debt_pct_gdp": 63.92,
+      "public_debt_pct_gdp": 47.76,
+      "total_debt_billions": 4351.9,
+      "gdp_billions": 6808.9
+    },
+    {
+      "date": "1993-07-01",
+      "quarter": "1993 Q3",
+      "total_debt_pct_gdp": 64.1,
+      "public_debt_pct_gdp": 47.87,
+      "total_debt_billions": 4411.5,
+      "gdp_billions": 6882.1
+    },
+    {
+      "date": "1993-10-01",
+      "quarter": "1993 Q4",
+      "total_debt_pct_gdp": 64.67,
+      "public_debt_pct_gdp": 48.22,
+      "total_debt_billions": 4535.7,
+      "gdp_billions": 7013.7
+    },
+    {
+      "date": "1994-01-01",
+      "quarter": "1994 Q1",
+      "total_debt_pct_gdp": 64.31,
+      "public_debt_pct_gdp": 48.26,
+      "total_debt_billions": 4575.9,
+      "gdp_billions": 7115.7
+    },
+    {
+      "date": "1994-04-01",
+      "quarter": "1994 Q2",
+      "total_debt_pct_gdp": 64.11,
+      "public_debt_pct_gdp": 47.51,
+      "total_debt_billions": 4645.8,
+      "gdp_billions": 7246.9
+    },
+    {
+      "date": "1994-07-01",
+      "quarter": "1994 Q3",
+      "total_debt_pct_gdp": 64.01,
+      "public_debt_pct_gdp": 47.46,
+      "total_debt_billions": 4692.8,
+      "gdp_billions": 7331.1
+    },
+    {
+      "date": "1994-10-01",
+      "quarter": "1994 Q4",
+      "total_debt_pct_gdp": 64.39,
+      "public_debt_pct_gdp": 47.52,
+      "total_debt_billions": 4800.1,
+      "gdp_billions": 7455.3
+    },
+    {
+      "date": "1995-01-01",
+      "quarter": "1995 Q1",
+      "total_debt_pct_gdp": 64.66,
+      "public_debt_pct_gdp": 47.98,
+      "total_debt_billions": 4864.1,
+      "gdp_billions": 7522.3
+    },
+    {
+      "date": "1995-04-01",
+      "quarter": "1995 Q2",
+      "total_debt_pct_gdp": 65.31,
+      "public_debt_pct_gdp": 47.95,
+      "total_debt_billions": 4951.4,
+      "gdp_billions": 7581.0
+    },
+    {
+      "date": "1995-07-01",
+      "quarter": "1995 Q3",
+      "total_debt_pct_gdp": 64.74,
+      "public_debt_pct_gdp": 47.55,
+      "total_debt_billions": 4974.0,
+      "gdp_billions": 7683.1
+    },
+    {
+      "date": "1995-10-01",
+      "quarter": "1995 Q4",
+      "total_debt_pct_gdp": 64.18,
+      "public_debt_pct_gdp": 47.4,
+      "total_debt_billions": 4988.7,
+      "gdp_billions": 7772.6
+    },
+    {
+      "date": "1996-01-01",
+      "quarter": "1996 Q1",
+      "total_debt_pct_gdp": 65.04,
+      "public_debt_pct_gdp": 47.84,
+      "total_debt_billions": 5117.8,
+      "gdp_billions": 7868.5
+    },
+    {
+      "date": "1996-04-01",
+      "quarter": "1996 Q2",
+      "total_debt_pct_gdp": 64.25,
+      "public_debt_pct_gdp": 46.54,
+      "total_debt_billions": 5161.1,
+      "gdp_billions": 8032.8
+    },
+    {
+      "date": "1996-07-01",
+      "quarter": "1996 Q3",
+      "total_debt_pct_gdp": 64.25,
+      "public_debt_pct_gdp": 46.46,
+      "total_debt_billions": 5224.8,
+      "gdp_billions": 8131.4
+    },
+    {
+      "date": "1996-10-01",
+      "quarter": "1996 Q4",
+      "total_debt_pct_gdp": 64.45,
+      "public_debt_pct_gdp": 46.32,
+      "total_debt_billions": 5323.2,
+      "gdp_billions": 8259.8
+    },
+    {
+      "date": "1997-01-01",
+      "quarter": "1997 Q1",
+      "total_debt_pct_gdp": 64.34,
+      "public_debt_pct_gdp": 46.33,
+      "total_debt_billions": 5380.9,
+      "gdp_billions": 8362.7
+    },
+    {
+      "date": "1997-04-01",
+      "quarter": "1997 Q2",
+      "total_debt_pct_gdp": 63.11,
+      "public_debt_pct_gdp": 44.66,
+      "total_debt_billions": 5376.2,
+      "gdp_billions": 8518.8
+    },
+    {
+      "date": "1997-07-01",
+      "quarter": "1997 Q3",
+      "total_debt_pct_gdp": 62.49,
+      "public_debt_pct_gdp": 44.05,
+      "total_debt_billions": 5413.1,
+      "gdp_billions": 8662.8
+    },
+    {
+      "date": "1997-10-01",
+      "quarter": "1997 Q4",
+      "total_debt_pct_gdp": 62.77,
+      "public_debt_pct_gdp": 43.88,
+      "total_debt_billions": 5502.4,
+      "gdp_billions": 8765.9
+    },
+    {
+      "date": "1998-01-01",
+      "quarter": "1998 Q1",
+      "total_debt_pct_gdp": 62.51,
+      "public_debt_pct_gdp": 43.67,
+      "total_debt_billions": 5542.4,
+      "gdp_billions": 8866.5
+    },
+    {
+      "date": "1998-04-01",
+      "quarter": "1998 Q2",
+      "total_debt_pct_gdp": 61.85,
+      "public_debt_pct_gdp": 42.26,
+      "total_debt_billions": 5547.9,
+      "gdp_billions": 8969.7
+    },
+    {
+      "date": "1998-07-01",
+      "quarter": "1998 Q3",
+      "total_debt_pct_gdp": 60.59,
+      "public_debt_pct_gdp": 41.25,
+      "total_debt_billions": 5526.2,
+      "gdp_billions": 9121.1
+    },
+    {
+      "date": "1998-10-01",
+      "quarter": "1998 Q4",
+      "total_debt_pct_gdp": 60.41,
+      "public_debt_pct_gdp": 40.75,
+      "total_debt_billions": 5614.2,
+      "gdp_billions": 9294.0
+    },
+    {
+      "date": "1999-01-01",
+      "quarter": "1999 Q1",
+      "total_debt_pct_gdp": 60.05,
+      "public_debt_pct_gdp": 40.32,
+      "total_debt_billions": 5651.6,
+      "gdp_billions": 9411.7
+    },
+    {
+      "date": "1999-04-01",
+      "quarter": "1999 Q2",
+      "total_debt_pct_gdp": 59.19,
+      "public_debt_pct_gdp": 38.68,
+      "total_debt_billions": 5638.8,
+      "gdp_billions": 9526.2
+    },
+    {
+      "date": "1999-07-01",
+      "quarter": "1999 Q3",
+      "total_debt_pct_gdp": 58.39,
+      "public_debt_pct_gdp": 37.86,
+      "total_debt_billions": 5656.3,
+      "gdp_billions": 9686.6
+    },
+    {
+      "date": "1999-10-01",
+      "quarter": "1999 Q4",
+      "total_debt_pct_gdp": 58.34,
+      "public_debt_pct_gdp": 37.53,
+      "total_debt_billions": 5776.1,
+      "gdp_billions": 9900.2
+    },
+    {
+      "date": "2000-01-01",
+      "quarter": "2000 Q1",
+      "total_debt_pct_gdp": 57.72,
+      "public_debt_pct_gdp": 36.87,
+      "total_debt_billions": 5773.4,
+      "gdp_billions": 10002.2
+    },
+    {
+      "date": "2000-04-01",
+      "quarter": "2000 Q2",
+      "total_debt_pct_gdp": 55.48,
+      "public_debt_pct_gdp": 34.11,
+      "total_debt_billions": 5685.9,
+      "gdp_billions": 10247.7
+    },
+    {
+      "date": "2000-07-01",
+      "quarter": "2000 Q3",
+      "total_debt_pct_gdp": 54.99,
+      "public_debt_pct_gdp": 33.32,
+      "total_debt_billions": 5674.2,
+      "gdp_billions": 10318.2
+    },
+    {
+      "date": "2000-10-01",
+      "quarter": "2000 Q4",
+      "total_debt_pct_gdp": 54.26,
+      "public_debt_pct_gdp": 32.71,
+      "total_debt_billions": 5662.2,
+      "gdp_billions": 10435.7
+    },
+    {
+      "date": "2001-01-01",
+      "quarter": "2001 Q1",
+      "total_debt_pct_gdp": 55.14,
+      "public_debt_pct_gdp": 32.8,
+      "total_debt_billions": 5773.7,
+      "gdp_billions": 10470.2
+    },
+    {
+      "date": "2001-04-01",
+      "quarter": "2001 Q2",
+      "total_debt_pct_gdp": 54.03,
+      "public_debt_pct_gdp": 30.89,
+      "total_debt_billions": 5726.8,
+      "gdp_billions": 10599.0
+    },
+    {
+      "date": "2001-07-01",
+      "quarter": "2001 Q3",
+      "total_debt_pct_gdp": 54.8,
+      "public_debt_pct_gdp": 31.5,
+      "total_debt_billions": 5807.5,
+      "gdp_billions": 10598.0
+    },
+    {
+      "date": "2001-10-01",
+      "quarter": "2001 Q4",
+      "total_debt_pct_gdp": 55.75,
+      "public_debt_pct_gdp": 31.83,
+      "total_debt_billions": 5943.4,
+      "gdp_billions": 10660.5
+    },
+    {
+      "date": "2002-01-01",
+      "quarter": "2002 Q1",
+      "total_debt_pct_gdp": 55.7,
+      "public_debt_pct_gdp": 31.93,
+      "total_debt_billions": 6006.0,
+      "gdp_billions": 10783.5
+    },
+    {
+      "date": "2002-04-01",
+      "quarter": "2002 Q2",
+      "total_debt_pct_gdp": 56.27,
+      "public_debt_pct_gdp": 31.81,
+      "total_debt_billions": 6126.5,
+      "gdp_billions": 10887.5
+    },
+    {
+      "date": "2002-07-01",
+      "quarter": "2002 Q3",
+      "total_debt_pct_gdp": 56.7,
+      "public_debt_pct_gdp": 32.34,
+      "total_debt_billions": 6228.2,
+      "gdp_billions": 10984.0
+    },
+    {
+      "date": "2002-10-01",
+      "quarter": "2002 Q4",
+      "total_debt_pct_gdp": 57.91,
+      "public_debt_pct_gdp": 32.97,
+      "total_debt_billions": 6405.7,
+      "gdp_billions": 11061.4
+    },
+    {
+      "date": "2003-01-01",
+      "quarter": "2003 Q1",
+      "total_debt_pct_gdp": 57.82,
+      "public_debt_pct_gdp": 33.21,
+      "total_debt_billions": 6460.8,
+      "gdp_billions": 11174.1
+    },
+    {
+      "date": "2003-04-01",
+      "quarter": "2003 Q2",
+      "total_debt_pct_gdp": 58.96,
+      "public_debt_pct_gdp": 33.73,
+      "total_debt_billions": 6670.1,
+      "gdp_billions": 11312.8
+    },
+    {
+      "date": "2003-07-01",
+      "quarter": "2003 Q3",
+      "total_debt_pct_gdp": 58.65,
+      "public_debt_pct_gdp": 33.93,
+      "total_debt_billions": 6783.3,
+      "gdp_billions": 11566.7
+    },
+    {
+      "date": "2003-10-01",
+      "quarter": "2003 Q4",
+      "total_debt_pct_gdp": 59.44,
+      "public_debt_pct_gdp": 34.35,
+      "total_debt_billions": 6998.0,
+      "gdp_billions": 11772.2
+    },
+    {
+      "date": "2004-01-01",
+      "quarter": "2004 Q1",
+      "total_debt_pct_gdp": 59.81,
+      "public_debt_pct_gdp": 35.03,
+      "total_debt_billions": 7131.1,
+      "gdp_billions": 11923.4
+    },
+    {
+      "date": "2004-04-01",
+      "quarter": "2004 Q2",
+      "total_debt_pct_gdp": 60.05,
+      "public_debt_pct_gdp": 34.83,
+      "total_debt_billions": 7274.3,
+      "gdp_billions": 12112.8
+    },
+    {
+      "date": "2004-07-01",
+      "quarter": "2004 Q3",
+      "total_debt_pct_gdp": 59.97,
+      "public_debt_pct_gdp": 34.97,
+      "total_debt_billions": 7379.1,
+      "gdp_billions": 12305.3
+    },
+    {
+      "date": "2004-10-01",
+      "quarter": "2004 Q4",
+      "total_debt_pct_gdp": 60.64,
+      "public_debt_pct_gdp": 35.17,
+      "total_debt_billions": 7596.1,
+      "gdp_billions": 12527.2
+    },
+    {
+      "date": "2005-01-01",
+      "quarter": "2005 Q1",
+      "total_debt_pct_gdp": 60.91,
+      "public_debt_pct_gdp": 35.81,
+      "total_debt_billions": 7776.9,
+      "gdp_billions": 12767.3
+    },
+    {
+      "date": "2005-04-01",
+      "quarter": "2005 Q2",
+      "total_debt_pct_gdp": 60.64,
+      "public_debt_pct_gdp": 35.04,
+      "total_debt_billions": 7836.5,
+      "gdp_billions": 12922.7
+    },
+    {
+      "date": "2005-07-01",
+      "quarter": "2005 Q3",
+      "total_debt_pct_gdp": 60.36,
+      "public_debt_pct_gdp": 35.01,
+      "total_debt_billions": 7932.7,
+      "gdp_billions": 13142.6
+    },
+    {
+      "date": "2005-10-01",
+      "quarter": "2005 Q4",
+      "total_debt_pct_gdp": 61.32,
+      "public_debt_pct_gdp": 35.38,
+      "total_debt_billions": 8170.4,
+      "gdp_billions": 13324.2
+    },
+    {
+      "date": "2006-01-01",
+      "quarter": "2006 Q1",
+      "total_debt_pct_gdp": 61.56,
+      "public_debt_pct_gdp": 35.83,
+      "total_debt_billions": 8371.2,
+      "gdp_billions": 13599.2
+    },
+    {
+      "date": "2006-04-01",
+      "quarter": "2006 Q2",
+      "total_debt_pct_gdp": 61.22,
+      "public_debt_pct_gdp": 34.88,
+      "total_debt_billions": 8420.0,
+      "gdp_billions": 13753.4
+    },
+    {
+      "date": "2006-07-01",
+      "quarter": "2006 Q3",
+      "total_debt_pct_gdp": 61.33,
+      "public_debt_pct_gdp": 34.92,
+      "total_debt_billions": 8507.0,
+      "gdp_billions": 13870.2
+    },
+    {
+      "date": "2006-10-01",
+      "quarter": "2006 Q4",
+      "total_debt_pct_gdp": 61.83,
+      "public_debt_pct_gdp": 34.91,
+      "total_debt_billions": 8680.2,
+      "gdp_billions": 14039.6
+    },
+    {
+      "date": "2007-01-01",
+      "quarter": "2007 Q1",
+      "total_debt_pct_gdp": 62.25,
+      "public_debt_pct_gdp": 35.55,
+      "total_debt_billions": 8849.7,
+      "gdp_billions": 14215.7
+    },
+    {
+      "date": "2007-04-01",
+      "quarter": "2007 Q2",
+      "total_debt_pct_gdp": 61.57,
+      "public_debt_pct_gdp": 34.32,
+      "total_debt_billions": 8867.7,
+      "gdp_billions": 14402.1
+    },
+    {
+      "date": "2007-07-01",
+      "quarter": "2007 Q3",
+      "total_debt_pct_gdp": 61.85,
+      "public_debt_pct_gdp": 34.67,
+      "total_debt_billions": 9007.7,
+      "gdp_billions": 14564.1
+    },
+    {
+      "date": "2007-10-01",
+      "quarter": "2007 Q4",
+      "total_debt_pct_gdp": 62.72,
+      "public_debt_pct_gdp": 34.9,
+      "total_debt_billions": 9229.2,
+      "gdp_billions": 14715.1
+    },
+    {
+      "date": "2008-01-01",
+      "quarter": "2008 Q1",
+      "total_debt_pct_gdp": 64.17,
+      "public_debt_pct_gdp": 36.27,
+      "total_debt_billions": 9437.6,
+      "gdp_billions": 14706.5
+    },
+    {
+      "date": "2008-04-01",
+      "quarter": "2008 Q2",
+      "total_debt_pct_gdp": 63.85,
+      "public_debt_pct_gdp": 35.55,
+      "total_debt_billions": 9492.0,
+      "gdp_billions": 14865.7
+    },
+    {
+      "date": "2008-07-01",
+      "quarter": "2008 Q3",
+      "total_debt_pct_gdp": 67.28,
+      "public_debt_pct_gdp": 39.02,
+      "total_debt_billions": 10024.7,
+      "gdp_billions": 14899.0
+    },
+    {
+      "date": "2008-10-01",
+      "quarter": "2008 Q4",
+      "total_debt_pct_gdp": 73.25,
+      "public_debt_pct_gdp": 43.62,
+      "total_debt_billions": 10699.8,
+      "gdp_billions": 14608.2
+    },
+    {
+      "date": "2009-01-01",
+      "quarter": "2009 Q1",
+      "total_debt_pct_gdp": 77.1,
+      "public_debt_pct_gdp": 47.37,
+      "total_debt_billions": 11126.9,
+      "gdp_billions": 14430.9
+    },
+    {
+      "date": "2009-04-01",
+      "quarter": "2009 Q2",
+      "total_debt_pct_gdp": 80.28,
+      "public_debt_pct_gdp": 49.9,
+      "total_debt_billions": 11545.3,
+      "gdp_billions": 14381.2
+    },
+    {
+      "date": "2009-07-01",
+      "quarter": "2009 Q3",
+      "total_debt_pct_gdp": 82.43,
+      "public_debt_pct_gdp": 52.28,
+      "total_debt_billions": 11909.8,
+      "gdp_billions": 14448.9
+    },
+    {
+      "date": "2009-10-01",
+      "quarter": "2009 Q4",
+      "total_debt_pct_gdp": 84.03,
+      "public_debt_pct_gdp": 53.34,
+      "total_debt_billions": 12311.3,
+      "gdp_billions": 14651.2
+    },
+    {
+      "date": "2010-01-01",
+      "quarter": "2010 Q1",
+      "total_debt_pct_gdp": 86.51,
+      "public_debt_pct_gdp": 56.18,
+      "total_debt_billions": 12773.1,
+      "gdp_billions": 14764.6
+    },
+    {
+      "date": "2010-04-01",
+      "quarter": "2010 Q2",
+      "total_debt_pct_gdp": 88.13,
+      "public_debt_pct_gdp": 57.67,
+      "total_debt_billions": 13201.8,
+      "gdp_billions": 14980.2
+    },
+    {
+      "date": "2010-07-01",
+      "quarter": "2010 Q3",
+      "total_debt_pct_gdp": 89.57,
+      "public_debt_pct_gdp": 59.62,
+      "total_debt_billions": 13561.6,
+      "gdp_billions": 15141.6
+    },
+    {
+      "date": "2010-10-01",
+      "quarter": "2010 Q4",
+      "total_debt_pct_gdp": 91.61,
+      "public_debt_pct_gdp": 61.37,
+      "total_debt_billions": 14025.2,
+      "gdp_billions": 15309.5
+    },
+    {
+      "date": "2011-01-01",
+      "quarter": "2011 Q1",
+      "total_debt_pct_gdp": 92.96,
+      "public_debt_pct_gdp": 62.9,
+      "total_debt_billions": 14270.1,
+      "gdp_billions": 15351.4
+    },
+    {
+      "date": "2011-04-01",
+      "quarter": "2011 Q2",
+      "total_debt_pct_gdp": 92.19,
+      "public_debt_pct_gdp": 62.65,
+      "total_debt_billions": 14343.1,
+      "gdp_billions": 15557.5
+    },
+    {
+      "date": "2011-07-01",
+      "quarter": "2011 Q3",
+      "total_debt_pct_gdp": 94.52,
+      "public_debt_pct_gdp": 64.75,
+      "total_debt_billions": 14790.3,
+      "gdp_billions": 15647.7
+    },
+    {
+      "date": "2011-10-01",
+      "quarter": "2011 Q4",
+      "total_debt_pct_gdp": 96.09,
+      "public_debt_pct_gdp": 65.98,
+      "total_debt_billions": 15222.9,
+      "gdp_billions": 15842.3
+    },
+    {
+      "date": "2012-01-01",
+      "quarter": "2012 Q1",
+      "total_debt_pct_gdp": 97.12,
+      "public_debt_pct_gdp": 67.69,
+      "total_debt_billions": 15606.5,
+      "gdp_billions": 16068.8
+    },
+    {
+      "date": "2012-04-01",
+      "quarter": "2012 Q2",
+      "total_debt_pct_gdp": 97.83,
+      "public_debt_pct_gdp": 68.17,
+      "total_debt_billions": 15855.0,
+      "gdp_billions": 16207.1
+    },
+    {
+      "date": "2012-07-01",
+      "quarter": "2012 Q3",
+      "total_debt_pct_gdp": 98.45,
+      "public_debt_pct_gdp": 69.09,
+      "total_debt_billions": 16066.2,
+      "gdp_billions": 16319.5
+    },
+    {
+      "date": "2012-10-01",
+      "quarter": "2012 Q4",
+      "total_debt_pct_gdp": 100.07,
+      "public_debt_pct_gdp": 70.56,
+      "total_debt_billions": 16432.7,
+      "gdp_billions": 16420.4
+    },
+    {
+      "date": "2013-01-01",
+      "quarter": "2013 Q1",
+      "total_debt_pct_gdp": 100.74,
+      "public_debt_pct_gdp": 71.61,
+      "total_debt_billions": 16771.4,
+      "gdp_billions": 16648.2
+    },
+    {
+      "date": "2013-04-01",
+      "quarter": "2013 Q2",
+      "total_debt_pct_gdp": 100.06,
+      "public_debt_pct_gdp": 71.17,
+      "total_debt_billions": 16738.3,
+      "gdp_billions": 16728.7
+    },
+    {
+      "date": "2013-07-01",
+      "quarter": "2013 Q3",
+      "total_debt_pct_gdp": 98.73,
+      "public_debt_pct_gdp": 70.67,
+      "total_debt_billions": 16738.2,
+      "gdp_billions": 16953.8
+    },
+    {
+      "date": "2013-10-01",
+      "quarter": "2013 Q4",
+      "total_debt_pct_gdp": 99.79,
+      "public_debt_pct_gdp": 71.87,
+      "total_debt_billions": 17156.1,
+      "gdp_billions": 17192.0
+    },
+    {
+      "date": "2014-01-01",
+      "quarter": "2014 Q1",
+      "total_debt_pct_gdp": 102.35,
+      "public_debt_pct_gdp": 73.52,
+      "total_debt_billions": 17601.2,
+      "gdp_billions": 17197.7
+    },
+    {
+      "date": "2014-04-01",
+      "quarter": "2014 Q2",
+      "total_debt_pct_gdp": 100.65,
+      "public_debt_pct_gdp": 71.76,
+      "total_debt_billions": 17632.6,
+      "gdp_billions": 17518.5
+    },
+    {
+      "date": "2014-07-01",
+      "quarter": "2014 Q3",
+      "total_debt_pct_gdp": 100.11,
+      "public_debt_pct_gdp": 71.81,
+      "total_debt_billions": 17824.1,
+      "gdp_billions": 17804.2
+    },
+    {
+      "date": "2014-10-01",
+      "quarter": "2014 Q4",
+      "total_debt_pct_gdp": 101.28,
+      "public_debt_pct_gdp": 72.71,
+      "total_debt_billions": 18141.4,
+      "gdp_billions": 17912.1
+    },
+    {
+      "date": "2015-01-01",
+      "quarter": "2015 Q1",
+      "total_debt_pct_gdp": 100.49,
+      "public_debt_pct_gdp": 72.47,
+      "total_debt_billions": 18152.1,
+      "gdp_billions": 18063.5
+    },
+    {
+      "date": "2015-04-01",
+      "quarter": "2015 Q2",
+      "total_debt_pct_gdp": 99.3,
+      "public_debt_pct_gdp": 71.53,
+      "total_debt_billions": 18152.0,
+      "gdp_billions": 18279.8
+    },
+    {
+      "date": "2015-07-01",
+      "quarter": "2015 Q3",
+      "total_debt_pct_gdp": 98.64,
+      "public_debt_pct_gdp": 71.32,
+      "total_debt_billions": 18150.6,
+      "gdp_billions": 18401.6
+    },
+    {
+      "date": "2015-10-01",
+      "quarter": "2015 Q4",
+      "total_debt_pct_gdp": 102.64,
+      "public_debt_pct_gdp": 74.31,
+      "total_debt_billions": 18922.2,
+      "gdp_billions": 18435.1
+    },
+    {
+      "date": "2016-01-01",
+      "quarter": "2016 Q1",
+      "total_debt_pct_gdp": 103.99,
+      "public_debt_pct_gdp": 75.19,
+      "total_debt_billions": 19264.9,
+      "gdp_billions": 18525.9
+    },
+    {
+      "date": "2016-04-01",
+      "quarter": "2016 Q2",
+      "total_debt_pct_gdp": 103.58,
+      "public_debt_pct_gdp": 74.48,
+      "total_debt_billions": 19381.6,
+      "gdp_billions": 18711.7
+    },
+    {
+      "date": "2016-07-01",
+      "quarter": "2016 Q3",
+      "total_debt_pct_gdp": 103.6,
+      "public_debt_pct_gdp": 75.04,
+      "total_debt_billions": 19573.4,
+      "gdp_billions": 18892.6
+    },
+    {
+      "date": "2016-10-01",
+      "quarter": "2016 Q4",
+      "total_debt_pct_gdp": 104.65,
+      "public_debt_pct_gdp": 75.64,
+      "total_debt_billions": 19976.8,
+      "gdp_billions": 19089.4
+    },
+    {
+      "date": "2017-01-01",
+      "quarter": "2017 Q1",
+      "total_debt_pct_gdp": 102.94,
+      "public_debt_pct_gdp": 74.56,
+      "total_debt_billions": 19846.4,
+      "gdp_billions": 19280.1
+    },
+    {
+      "date": "2017-04-01",
+      "quarter": "2017 Q2",
+      "total_debt_pct_gdp": 102.09,
+      "public_debt_pct_gdp": 73.93,
+      "total_debt_billions": 19844.6,
+      "gdp_billions": 19438.6
+    },
+    {
+      "date": "2017-07-01",
+      "quarter": "2017 Q3",
+      "total_debt_pct_gdp": 102.8,
+      "public_debt_pct_gdp": 74.56,
+      "total_debt_billions": 20244.9,
+      "gdp_billions": 19692.6
+    },
+    {
+      "date": "2017-10-01",
+      "quarter": "2017 Q4",
+      "total_debt_pct_gdp": 102.27,
+      "public_debt_pct_gdp": 73.98,
+      "total_debt_billions": 20492.7,
+      "gdp_billions": 20037.1
+    },
+    {
+      "date": "2018-01-01",
+      "quarter": "2018 Q1",
+      "total_debt_pct_gdp": 103.74,
+      "public_debt_pct_gdp": 75.94,
+      "total_debt_billions": 21089.6,
+      "gdp_billions": 20328.6
+    },
+    {
+      "date": "2018-04-01",
+      "quarter": "2018 Q2",
+      "total_debt_pct_gdp": 102.98,
+      "public_debt_pct_gdp": 75.23,
+      "total_debt_billions": 21195.1,
+      "gdp_billions": 20580.9
+    },
+    {
+      "date": "2018-07-01",
+      "quarter": "2018 Q3",
+      "total_debt_pct_gdp": 103.45,
+      "public_debt_pct_gdp": 75.86,
+      "total_debt_billions": 21516.1,
+      "gdp_billions": 20798.7
+    },
+    {
+      "date": "2018-10-01",
+      "quarter": "2018 Q4",
+      "total_debt_pct_gdp": 105.05,
+      "public_debt_pct_gdp": 77.07,
+      "total_debt_billions": 21974.1,
+      "gdp_billions": 20917.9
+    },
+    {
+      "date": "2019-01-01",
+      "quarter": "2019 Q1",
+      "total_debt_pct_gdp": 104.34,
+      "public_debt_pct_gdp": 76.85,
+      "total_debt_billions": 22027.9,
+      "gdp_billions": 21111.6
+    },
+    {
+      "date": "2019-04-01",
+      "quarter": "2019 Q2",
+      "total_debt_pct_gdp": 102.92,
+      "public_debt_pct_gdp": 75.73,
+      "total_debt_billions": 22023.3,
+      "gdp_billions": 21397.9
+    },
+    {
+      "date": "2019-07-01",
+      "quarter": "2019 Q3",
+      "total_debt_pct_gdp": 104.61,
+      "public_debt_pct_gdp": 77.48,
+      "total_debt_billions": 22719.4,
+      "gdp_billions": 21717.2
+    },
+    {
+      "date": "2019-10-01",
+      "quarter": "2019 Q4",
+      "total_debt_pct_gdp": 105.78,
+      "public_debt_pct_gdp": 78.36,
+      "total_debt_billions": 23201.4,
+      "gdp_billions": 21933.2
+    },
+    {
+      "date": "2020-01-01",
+      "quarter": "2020 Q1",
+      "total_debt_pct_gdp": 106.77,
+      "public_debt_pct_gdp": 79.21,
+      "total_debt_billions": 23223.8,
+      "gdp_billions": 21751.2
+    },
+    {
+      "date": "2020-04-01",
+      "quarter": "2020 Q2",
+      "total_debt_pct_gdp": 132.66,
+      "public_debt_pct_gdp": 102.96,
+      "total_debt_billions": 26477.2,
+      "gdp_billions": 19958.3
+    },
+    {
+      "date": "2020-07-01",
+      "quarter": "2020 Q3",
+      "total_debt_pct_gdp": 124.15,
+      "public_debt_pct_gdp": 96.93,
+      "total_debt_billions": 26945.4,
+      "gdp_billions": 21704.4
+    },
+    {
+      "date": "2020-10-01",
+      "quarter": "2020 Q4",
+      "total_debt_pct_gdp": 125.63,
+      "public_debt_pct_gdp": 98.03,
+      "total_debt_billions": 27747.8,
+      "gdp_billions": 22087.2
+    },
+    {
+      "date": "2021-01-01",
+      "quarter": "2021 Q1",
+      "total_debt_pct_gdp": 123.91,
+      "public_debt_pct_gdp": 96.93,
+      "total_debt_billions": 28132.6,
+      "gdp_billions": 22704.7
+    },
+    {
+      "date": "2021-04-01",
+      "quarter": "2021 Q2",
+      "total_debt_pct_gdp": 121.63,
+      "public_debt_pct_gdp": 95.3,
+      "total_debt_billions": 28529.4,
+      "gdp_billions": 23456.7
+    },
+    {
+      "date": "2021-07-01",
+      "quarter": "2021 Q3",
+      "total_debt_pct_gdp": 118.46,
+      "public_debt_pct_gdp": 92.95,
+      "total_debt_billions": 28428.9,
+      "gdp_billions": 23998.8
+    },
+    {
+      "date": "2021-10-01",
+      "quarter": "2021 Q4",
+      "total_debt_pct_gdp": 119.31,
+      "public_debt_pct_gdp": 93.33,
+      "total_debt_billions": 29617.2,
+      "gdp_billions": 24823.2
+    },
+    {
+      "date": "2022-01-01",
+      "quarter": "2022 Q1",
+      "total_debt_pct_gdp": 120.35,
+      "public_debt_pct_gdp": 94.63,
+      "total_debt_billions": 30401.0,
+      "gdp_billions": 25260.0
+    },
+    {
+      "date": "2022-04-01",
+      "quarter": "2022 Q2",
+      "total_debt_pct_gdp": 118.17,
+      "public_debt_pct_gdp": 92.52,
+      "total_debt_billions": 30568.6,
+      "gdp_billions": 25869.4
+    },
+    {
+      "date": "2022-07-01",
+      "quarter": "2022 Q3",
+      "total_debt_pct_gdp": 117.44,
+      "public_debt_pct_gdp": 92.35,
+      "total_debt_billions": 30928.9,
+      "gdp_billions": 26335.4
+    },
+    {
+      "date": "2022-10-01",
+      "quarter": "2022 Q4",
+      "total_debt_pct_gdp": 117.35,
+      "public_debt_pct_gdp": 91.65,
+      "total_debt_billions": 31419.7,
+      "gdp_billions": 26774.1
+    },
+    {
+      "date": "2023-01-01",
+      "quarter": "2023 Q1",
+      "total_debt_pct_gdp": 115.48,
+      "public_debt_pct_gdp": 90.73,
+      "total_debt_billions": 31458.4,
+      "gdp_billions": 27241.3
+    },
+    {
+      "date": "2023-04-01",
+      "quarter": "2023 Q2",
+      "total_debt_pct_gdp": 117.43,
+      "public_debt_pct_gdp": 92.55,
+      "total_debt_billions": 32332.3,
+      "gdp_billions": 27533.9
+    },
+    {
+      "date": "2023-07-01",
+      "quarter": "2023 Q3",
+      "total_debt_pct_gdp": 118.18,
+      "public_debt_pct_gdp": 93.89,
+      "total_debt_billions": 33167.3,
+      "gdp_billions": 28064.0
+    },
+    {
+      "date": "2023-10-01",
+      "quarter": "2023 Q4",
+      "total_debt_pct_gdp": 119.45,
+      "public_debt_pct_gdp": 94.72,
+      "total_debt_billions": 34001.5,
+      "gdp_billions": 28464.3
+    },
+    {
+      "date": "2024-01-01",
+      "quarter": "2024 Q1",
+      "total_debt_pct_gdp": 120.12,
+      "public_debt_pct_gdp": 95.62,
+      "total_debt_billions": 34586.5,
+      "gdp_billions": 28793.2
+    },
+    {
+      "date": "2024-04-01",
+      "quarter": "2024 Q2",
+      "total_debt_pct_gdp": 119.15,
+      "public_debt_pct_gdp": 94.53,
+      "total_debt_billions": 34831.6,
+      "gdp_billions": 29233.0
+    },
+    {
+      "date": "2024-07-01",
+      "quarter": "2024 Q3",
+      "total_debt_pct_gdp": 119.94,
+      "public_debt_pct_gdp": 95.8,
+      "total_debt_billions": 35464.7,
+      "gdp_billions": 29568.3
+    },
+    {
+      "date": "2024-10-01",
+      "quarter": "2024 Q4",
+      "total_debt_pct_gdp": 121.01,
+      "public_debt_pct_gdp": 96.42,
+      "total_debt_billions": 36218.6,
+      "gdp_billions": 29929.6
+    },
+    {
+      "date": "2025-01-01",
+      "quarter": "2025 Q1",
+      "total_debt_pct_gdp": 120.03,
+      "public_debt_pct_gdp": 95.89,
+      "total_debt_billions": 36214.3,
+      "gdp_billions": 30172.0
+    },
+    {
+      "date": "2025-04-01",
+      "quarter": "2025 Q2",
+      "total_debt_pct_gdp": 118.22,
+      "public_debt_pct_gdp": 94.6,
+      "total_debt_billions": 36211.5,
+      "gdp_billions": 30630.2
+    },
+    {
+      "date": "2025-07-01",
+      "quarter": "2025 Q3",
+      "total_debt_pct_gdp": 120.71,
+      "public_debt_pct_gdp": 97.17,
+      "total_debt_billions": 37637.6,
+      "gdp_billions": 31180.5
+    },
+    {
+      "date": "2025-10-01",
+      "quarter": "2025 Q4",
+      "total_debt_pct_gdp": 122.41,
+      "public_debt_pct_gdp": 98.12,
+      "total_debt_billions": 38514.0,
+      "gdp_billions": 31462.5
+    },
+    {
+      "date": "2026-01-01",
+      "quarter": "2026 Q1",
+      "total_debt_pct_gdp": 122.44,
+      "public_debt_pct_gdp": 98.59,
+      "total_debt_billions": 39065.4,
+      "gdp_billions": 31906.3
+    },
+    {
+      "date": "2026-04-01",
+      "quarter": "2026 Q2",
+      "total_debt_pct_gdp": 121.19,
+      "public_debt_pct_gdp": 97.37,
+      "total_debt_billions": 39462.4,
+      "gdp_billions": 32563.0
+    }
+  ]
+}
