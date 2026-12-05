@@ -1,0 +1,705 @@
+{
+  "meta": {
+    "source": "U.S. BLS via FRED (CPIAUCNS, Not Seasonally Adjusted)",
+    "base_period": "1982-1984 = 100",
+    "pulled": "2026-12-05",
+    "start_year": "1913",
+    "latest_year": "2026",
+    "latest_month": "2026-10"
+  },
+  "latest": {
+    "month": "2026-10",
+    "monthly_cpi": 337.511,
+    "trailing_12m_pct": null,
+    "latest_year_avg_cpi": 332.769,
+    "latest_year_months": 10,
+    "dollar_1913_today": 33.67,
+    "cumulative_since_1913_pct": 3267.1
+  },
+  "series": [
+    {
+      "year": "1913",
+      "cpi_u": 9.883,
+      "yoy_pct": null,
+      "months_count": 12
+    },
+    {
+      "year": "1914",
+      "cpi_u": 10.017,
+      "yoy_pct": 1.35,
+      "months_count": 12
+    },
+    {
+      "year": "1915",
+      "cpi_u": 10.108,
+      "yoy_pct": 0.92,
+      "months_count": 12
+    },
+    {
+      "year": "1916",
+      "cpi_u": 10.883,
+      "yoy_pct": 7.67,
+      "months_count": 12
+    },
+    {
+      "year": "1917",
+      "cpi_u": 12.825,
+      "yoy_pct": 17.84,
+      "months_count": 12
+    },
+    {
+      "year": "1918",
+      "cpi_u": 15.042,
+      "yoy_pct": 17.28,
+      "months_count": 12
+    },
+    {
+      "year": "1919",
+      "cpi_u": 17.333,
+      "yoy_pct": 15.24,
+      "months_count": 12
+    },
+    {
+      "year": "1920",
+      "cpi_u": 20.042,
+      "yoy_pct": 15.63,
+      "months_count": 12
+    },
+    {
+      "year": "1921",
+      "cpi_u": 17.85,
+      "yoy_pct": -10.94,
+      "months_count": 12
+    },
+    {
+      "year": "1922",
+      "cpi_u": 16.75,
+      "yoy_pct": -6.16,
+      "months_count": 12
+    },
+    {
+      "year": "1923",
+      "cpi_u": 17.05,
+      "yoy_pct": 1.79,
+      "months_count": 12
+    },
+    {
+      "year": "1924",
+      "cpi_u": 17.125,
+      "yoy_pct": 0.44,
+      "months_count": 12
+    },
+    {
+      "year": "1925",
+      "cpi_u": 17.542,
+      "yoy_pct": 2.43,
+      "months_count": 12
+    },
+    {
+      "year": "1926",
+      "cpi_u": 17.7,
+      "yoy_pct": 0.9,
+      "months_count": 12
+    },
+    {
+      "year": "1927",
+      "cpi_u": 17.358,
+      "yoy_pct": -1.93,
+      "months_count": 12
+    },
+    {
+      "year": "1928",
+      "cpi_u": 17.158,
+      "yoy_pct": -1.15,
+      "months_count": 12
+    },
+    {
+      "year": "1929",
+      "cpi_u": 17.158,
+      "yoy_pct": 0.0,
+      "months_count": 12
+    },
+    {
+      "year": "1930",
+      "cpi_u": 16.7,
+      "yoy_pct": -2.67,
+      "months_count": 12
+    },
+    {
+      "year": "1931",
+      "cpi_u": 15.208,
+      "yoy_pct": -8.93,
+      "months_count": 12
+    },
+    {
+      "year": "1932",
+      "cpi_u": 13.642,
+      "yoy_pct": -10.3,
+      "months_count": 12
+    },
+    {
+      "year": "1933",
+      "cpi_u": 12.933,
+      "yoy_pct": -5.19,
+      "months_count": 12
+    },
+    {
+      "year": "1934",
+      "cpi_u": 13.383,
+      "yoy_pct": 3.48,
+      "months_count": 12
+    },
+    {
+      "year": "1935",
+      "cpi_u": 13.725,
+      "yoy_pct": 2.55,
+      "months_count": 12
+    },
+    {
+      "year": "1936",
+      "cpi_u": 13.867,
+      "yoy_pct": 1.03,
+      "months_count": 12
+    },
+    {
+      "year": "1937",
+      "cpi_u": 14.383,
+      "yoy_pct": 3.73,
+      "months_count": 12
+    },
+    {
+      "year": "1938",
+      "cpi_u": 14.092,
+      "yoy_pct": -2.03,
+      "months_count": 12
+    },
+    {
+      "year": "1939",
+      "cpi_u": 13.908,
+      "yoy_pct": -1.3,
+      "months_count": 12
+    },
+    {
+      "year": "1940",
+      "cpi_u": 14.008,
+      "yoy_pct": 0.72,
+      "months_count": 12
+    },
+    {
+      "year": "1941",
+      "cpi_u": 14.725,
+      "yoy_pct": 5.12,
+      "months_count": 12
+    },
+    {
+      "year": "1942",
+      "cpi_u": 16.333,
+      "yoy_pct": 10.92,
+      "months_count": 12
+    },
+    {
+      "year": "1943",
+      "cpi_u": 17.308,
+      "yoy_pct": 5.97,
+      "months_count": 12
+    },
+    {
+      "year": "1944",
+      "cpi_u": 17.592,
+      "yoy_pct": 1.64,
+      "months_count": 12
+    },
+    {
+      "year": "1945",
+      "cpi_u": 17.992,
+      "yoy_pct": 2.27,
+      "months_count": 12
+    },
+    {
+      "year": "1946",
+      "cpi_u": 19.517,
+      "yoy_pct": 8.48,
+      "months_count": 12
+    },
+    {
+      "year": "1947",
+      "cpi_u": 22.325,
+      "yoy_pct": 14.39,
+      "months_count": 12
+    },
+    {
+      "year": "1948",
+      "cpi_u": 24.042,
+      "yoy_pct": 7.69,
+      "months_count": 12
+    },
+    {
+      "year": "1949",
+      "cpi_u": 23.808,
+      "yoy_pct": -0.97,
+      "months_count": 12
+    },
+    {
+      "year": "1950",
+      "cpi_u": 24.067,
+      "yoy_pct": 1.09,
+      "months_count": 12
+    },
+    {
+      "year": "1951",
+      "cpi_u": 25.958,
+      "yoy_pct": 7.86,
+      "months_count": 12
+    },
+    {
+      "year": "1952",
+      "cpi_u": 26.55,
+      "yoy_pct": 2.28,
+      "months_count": 12
+    },
+    {
+      "year": "1953",
+      "cpi_u": 26.767,
+      "yoy_pct": 0.82,
+      "months_count": 12
+    },
+    {
+      "year": "1954",
+      "cpi_u": 26.85,
+      "yoy_pct": 0.31,
+      "months_count": 12
+    },
+    {
+      "year": "1955",
+      "cpi_u": 26.775,
+      "yoy_pct": -0.28,
+      "months_count": 12
+    },
+    {
+      "year": "1956",
+      "cpi_u": 27.183,
+      "yoy_pct": 1.53,
+      "months_count": 12
+    },
+    {
+      "year": "1957",
+      "cpi_u": 28.092,
+      "yoy_pct": 3.34,
+      "months_count": 12
+    },
+    {
+      "year": "1958",
+      "cpi_u": 28.858,
+      "yoy_pct": 2.73,
+      "months_count": 12
+    },
+    {
+      "year": "1959",
+      "cpi_u": 29.15,
+      "yoy_pct": 1.01,
+      "months_count": 12
+    },
+    {
+      "year": "1960",
+      "cpi_u": 29.575,
+      "yoy_pct": 1.46,
+      "months_count": 12
+    },
+    {
+      "year": "1961",
+      "cpi_u": 29.892,
+      "yoy_pct": 1.07,
+      "months_count": 12
+    },
+    {
+      "year": "1962",
+      "cpi_u": 30.25,
+      "yoy_pct": 1.2,
+      "months_count": 12
+    },
+    {
+      "year": "1963",
+      "cpi_u": 30.625,
+      "yoy_pct": 1.24,
+      "months_count": 12
+    },
+    {
+      "year": "1964",
+      "cpi_u": 31.017,
+      "yoy_pct": 1.28,
+      "months_count": 12
+    },
+    {
+      "year": "1965",
+      "cpi_u": 31.508,
+      "yoy_pct": 1.59,
+      "months_count": 12
+    },
+    {
+      "year": "1966",
+      "cpi_u": 32.458,
+      "yoy_pct": 3.02,
+      "months_count": 12
+    },
+    {
+      "year": "1967",
+      "cpi_u": 33.358,
+      "yoy_pct": 2.77,
+      "months_count": 12
+    },
+    {
+      "year": "1968",
+      "cpi_u": 34.783,
+      "yoy_pct": 4.27,
+      "months_count": 12
+    },
+    {
+      "year": "1969",
+      "cpi_u": 36.683,
+      "yoy_pct": 5.46,
+      "months_count": 12
+    },
+    {
+      "year": "1970",
+      "cpi_u": 38.825,
+      "yoy_pct": 5.84,
+      "months_count": 12
+    },
+    {
+      "year": "1971",
+      "cpi_u": 40.492,
+      "yoy_pct": 4.29,
+      "months_count": 12
+    },
+    {
+      "year": "1972",
+      "cpi_u": 41.817,
+      "yoy_pct": 3.27,
+      "months_count": 12
+    },
+    {
+      "year": "1973",
+      "cpi_u": 44.4,
+      "yoy_pct": 6.18,
+      "months_count": 12
+    },
+    {
+      "year": "1974",
+      "cpi_u": 49.308,
+      "yoy_pct": 11.05,
+      "months_count": 12
+    },
+    {
+      "year": "1975",
+      "cpi_u": 53.817,
+      "yoy_pct": 9.14,
+      "months_count": 12
+    },
+    {
+      "year": "1976",
+      "cpi_u": 56.908,
+      "yoy_pct": 5.74,
+      "months_count": 12
+    },
+    {
+      "year": "1977",
+      "cpi_u": 60.608,
+      "yoy_pct": 6.5,
+      "months_count": 12
+    },
+    {
+      "year": "1978",
+      "cpi_u": 65.233,
+      "yoy_pct": 7.63,
+      "months_count": 12
+    },
+    {
+      "year": "1979",
+      "cpi_u": 72.575,
+      "yoy_pct": 11.25,
+      "months_count": 12
+    },
+    {
+      "year": "1980",
+      "cpi_u": 82.408,
+      "yoy_pct": 13.55,
+      "months_count": 12
+    },
+    {
+      "year": "1981",
+      "cpi_u": 90.925,
+      "yoy_pct": 10.33,
+      "months_count": 12
+    },
+    {
+      "year": "1982",
+      "cpi_u": 96.5,
+      "yoy_pct": 6.13,
+      "months_count": 12
+    },
+    {
+      "year": "1983",
+      "cpi_u": 99.6,
+      "yoy_pct": 3.21,
+      "months_count": 12
+    },
+    {
+      "year": "1984",
+      "cpi_u": 103.883,
+      "yoy_pct": 4.3,
+      "months_count": 12
+    },
+    {
+      "year": "1985",
+      "cpi_u": 107.567,
+      "yoy_pct": 3.55,
+      "months_count": 12
+    },
+    {
+      "year": "1986",
+      "cpi_u": 109.608,
+      "yoy_pct": 1.9,
+      "months_count": 12
+    },
+    {
+      "year": "1987",
+      "cpi_u": 113.625,
+      "yoy_pct": 3.66,
+      "months_count": 12
+    },
+    {
+      "year": "1988",
+      "cpi_u": 118.258,
+      "yoy_pct": 4.08,
+      "months_count": 12
+    },
+    {
+      "year": "1989",
+      "cpi_u": 123.967,
+      "yoy_pct": 4.83,
+      "months_count": 12
+    },
+    {
+      "year": "1990",
+      "cpi_u": 130.658,
+      "yoy_pct": 5.4,
+      "months_count": 12
+    },
+    {
+      "year": "1991",
+      "cpi_u": 136.192,
+      "yoy_pct": 4.23,
+      "months_count": 12
+    },
+    {
+      "year": "1992",
+      "cpi_u": 140.317,
+      "yoy_pct": 3.03,
+      "months_count": 12
+    },
+    {
+      "year": "1993",
+      "cpi_u": 144.458,
+      "yoy_pct": 2.95,
+      "months_count": 12
+    },
+    {
+      "year": "1994",
+      "cpi_u": 148.225,
+      "yoy_pct": 2.61,
+      "months_count": 12
+    },
+    {
+      "year": "1995",
+      "cpi_u": 152.383,
+      "yoy_pct": 2.81,
+      "months_count": 12
+    },
+    {
+      "year": "1996",
+      "cpi_u": 156.85,
+      "yoy_pct": 2.93,
+      "months_count": 12
+    },
+    {
+      "year": "1997",
+      "cpi_u": 160.517,
+      "yoy_pct": 2.34,
+      "months_count": 12
+    },
+    {
+      "year": "1998",
+      "cpi_u": 163.008,
+      "yoy_pct": 1.55,
+      "months_count": 12
+    },
+    {
+      "year": "1999",
+      "cpi_u": 166.575,
+      "yoy_pct": 2.19,
+      "months_count": 12
+    },
+    {
+      "year": "2000",
+      "cpi_u": 172.2,
+      "yoy_pct": 3.38,
+      "months_count": 12
+    },
+    {
+      "year": "2001",
+      "cpi_u": 177.067,
+      "yoy_pct": 2.83,
+      "months_count": 12
+    },
+    {
+      "year": "2002",
+      "cpi_u": 179.875,
+      "yoy_pct": 1.59,
+      "months_count": 12
+    },
+    {
+      "year": "2003",
+      "cpi_u": 183.958,
+      "yoy_pct": 2.27,
+      "months_count": 12
+    },
+    {
+      "year": "2004",
+      "cpi_u": 188.883,
+      "yoy_pct": 2.68,
+      "months_count": 12
+    },
+    {
+      "year": "2005",
+      "cpi_u": 195.292,
+      "yoy_pct": 3.39,
+      "months_count": 12
+    },
+    {
+      "year": "2006",
+      "cpi_u": 201.592,
+      "yoy_pct": 3.23,
+      "months_count": 12
+    },
+    {
+      "year": "2007",
+      "cpi_u": 207.342,
+      "yoy_pct": 2.85,
+      "months_count": 12
+    },
+    {
+      "year": "2008",
+      "cpi_u": 215.303,
+      "yoy_pct": 3.84,
+      "months_count": 12
+    },
+    {
+      "year": "2009",
+      "cpi_u": 214.537,
+      "yoy_pct": -0.36,
+      "months_count": 12
+    },
+    {
+      "year": "2010",
+      "cpi_u": 218.056,
+      "yoy_pct": 1.64,
+      "months_count": 12
+    },
+    {
+      "year": "2011",
+      "cpi_u": 224.939,
+      "yoy_pct": 3.16,
+      "months_count": 12
+    },
+    {
+      "year": "2012",
+      "cpi_u": 229.594,
+      "yoy_pct": 2.07,
+      "months_count": 12
+    },
+    {
+      "year": "2013",
+      "cpi_u": 232.957,
+      "yoy_pct": 1.46,
+      "months_count": 12
+    },
+    {
+      "year": "2014",
+      "cpi_u": 236.736,
+      "yoy_pct": 1.62,
+      "months_count": 12
+    },
+    {
+      "year": "2015",
+      "cpi_u": 237.017,
+      "yoy_pct": 0.12,
+      "months_count": 12
+    },
+    {
+      "year": "2016",
+      "cpi_u": 240.007,
+      "yoy_pct": 1.26,
+      "months_count": 12
+    },
+    {
+      "year": "2017",
+      "cpi_u": 245.12,
+      "yoy_pct": 2.13,
+      "months_count": 12
+    },
+    {
+      "year": "2018",
+      "cpi_u": 251.107,
+      "yoy_pct": 2.44,
+      "months_count": 12
+    },
+    {
+      "year": "2019",
+      "cpi_u": 255.657,
+      "yoy_pct": 1.81,
+      "months_count": 12
+    },
+    {
+      "year": "2020",
+      "cpi_u": 258.811,
+      "yoy_pct": 1.23,
+      "months_count": 12
+    },
+    {
+      "year": "2021",
+      "cpi_u": 270.97,
+      "yoy_pct": 4.7,
+      "months_count": 12
+    },
+    {
+      "year": "2022",
+      "cpi_u": 292.655,
+      "yoy_pct": 8.0,
+      "months_count": 12
+    },
+    {
+      "year": "2023",
+      "cpi_u": 304.702,
+      "yoy_pct": 4.12,
+      "months_count": 12
+    },
+    {
+      "year": "2024",
+      "cpi_u": 313.689,
+      "yoy_pct": 2.95,
+      "months_count": 12
+    },
+    {
+      "year": "2025",
+      "cpi_u": 321.943,
+      "yoy_pct": 2.63,
+      "months_count": 11
+    },
+    {
+      "year": "2026",
+      "cpi_u": 332.769,
+      "yoy_pct": 3.36,
+      "months_count": 10
+    }
+  ]
+}

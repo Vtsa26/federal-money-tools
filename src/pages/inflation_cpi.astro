@@ -1,0 +1,283 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import inflationData from "../data/inflation.json";
+
+type CpiRow = {
+  year: string;
+  cpi_u: number;
+  yoy_pct: number | null;
+  months_count: number;
+};
+
+const meta = inflationData.meta;
+const latest = inflationData.latest;
+const series = inflationData.series as CpiRow[];
+
+const yearsDesc = [...series].reverse();
+const recentYears = yearsDesc.slice(0, 15);
+const cpiMap = Object.fromEntries(series.map((row) => [row.year, row.cpi_u]));
+
+const defaultAmount = 100;
+const defaultStartYear = "2000";
+const defaultEndYear = meta.latest_year;
+
+const startCpi = cpiMap[defaultStartYear] ?? series[0].cpi_u;
+const endCpi = cpiMap[defaultEndYear] ?? series[series.length - 1].cpi_u;
+const defaultAdjusted = defaultAmount * (endCpi / startCpi);
+const defaultCumPct = ((endCpi / startCpi) - 1) * 100;
+const spanYears = Math.abs(Number(defaultEndYear) - Number(defaultStartYear));
+const defaultCagr =
+  spanYears > 0 ? (Math.pow(endCpi / startCpi, 1 / spanYears) - 1) * 100 : 0;
+---
+
+<BaseLayout
+  title="U.S. Inflation Calculator (CPI-U) — Federal Ledger"
+  description="Convert U.S. dollars between any two years from 1913 to present using official BLS Consumer Price Index (CPI-U, not seasonally adjusted) data."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #05 &middot; Data through {meta.latest_month} (pulled {meta.pulled})
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        U.S. Inflation Calculator (CPI-U)
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Compare U.S. dollar purchasing power across {series.length} years ({meta.start_year}&ndash;{meta.latest_year}) using unrevised Bureau of Labor Statistics CPI-U annual averages ({meta.base_period})—see <a href="/methodology" class="underline" style="color: var(--accent);">methodology</a> for index formulas.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Trailing 12-Month Inflation
+        </p>
+        <p class="text-3xl font-bold font-mono">
+          {latest.trailing_12m_pct !== null ? `${latest.trailing_12m_pct.toFixed(2)}%` : "N/A"}
+        </p>
+        <p class="text-xs" style="color: var(--muted);">
+          CPI-U for {latest.month}: {latest.monthly_cpi.toFixed(3)} ({meta.base_period}).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          $100 in 2000 Today ({meta.latest_year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${defaultAdjusted.toFixed(2)}</p>
+        <p class="text-xs" style="color: var(--muted);">
+          +{defaultCumPct.toFixed(1)}% cumulative ({defaultCagr.toFixed(2)}%/yr average).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          $1 in 1913 Today ({meta.latest_year})
+        </p>
+        <p class="text-3xl font-bold font-mono">${latest.dollar_1913_today.toFixed(2)}</p>
+        <p class="text-xs" style="color: var(--muted);">
+          +{latest.cumulative_since_1913_pct.toLocaleString("en-US")}% total change since CPI inception.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="inflation-calc"
+      data-cpi={JSON.stringify(cpiMap)}
+      class="p-6 rounded-lg border space-y-5"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">Compare Any Two Years</h2>
+          <p class="text-xs" style="color: var(--muted);">
+            Adjust forward to see today&rsquo;s equivalent cost, or backward to see past purchasing power.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+          <button type="button" class="inf-preset px-2 py-1 rounded border cursor-pointer" data-amt="100" data-start="1970" data-end={defaultEndYear} style="border-color: var(--rule);">1970</button>
+          <button type="button" class="inf-preset px-2 py-1 rounded border cursor-pointer" data-amt="100" data-start="1990" data-end={defaultEndYear} style="border-color: var(--rule);">1990</button>
+          <button type="button" class="inf-preset px-2 py-1 rounded border cursor-pointer" data-amt="100" data-start="2000" data-end={defaultEndYear} style="border-color: var(--rule);">2000</button>
+          <button type="button" class="inf-preset px-2 py-1 rounded border cursor-pointer" data-amt="100" data-start="2020" data-end={defaultEndYear} style="border-color: var(--rule);">2020</button>
+          <button type="button" id="inf-swap" class="px-2 py-1 rounded border cursor-pointer" style="border-color: var(--rule); color: var(--accent);">Swap</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-4 items-end">
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Amount ($)</span>
+          <input
+            id="inf-amount"
+            type="number"
+            min="0"
+            step="10"
+            value={defaultAmount}
+            class="w-full px-3 py-2 rounded border font-mono text-base"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          />
+        </label>
+
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Start Year</span>
+          <select
+            id="inf-start"
+            class="w-full px-3 py-2 rounded border font-mono text-base"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          >
+            {yearsDesc.map((row) => (
+              <option value={row.year} selected={row.year === defaultStartYear}>
+                {row.year}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">End Year</span>
+          <select
+            id="inf-end"
+            class="w-full px-3 py-2 rounded border font-mono text-base"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          >
+            {yearsDesc.map((row) => (
+              <option value={row.year} selected={row.year === defaultEndYear}>
+                {row.year}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Equivalent Value</p>
+          <p id="inf-result" class="text-2xl font-bold font-mono" style="color: var(--accent);">
+            ${defaultAdjusted.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+          </p>
+        </div>
+
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Cumulative Change</p>
+          <p id="inf-change" class="text-2xl font-bold font-mono">
+            +{defaultCumPct.toFixed(1)}%
+          </p>
+        </div>
+
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Avg. Annual Inflation</p>
+          <p id="inf-cagr" class="text-2xl font-bold font-mono">
+            {defaultCagr.toFixed(2)}%/yr
+          </p>
+        </div>
+      </div>
+
+      <p id="inf-formula" class="text-xs font-mono" style="color: var(--muted);">
+        Formula: ${defaultAmount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} &times; ({endCpi.toFixed(3)} &divide; {startCpi.toFixed(3)}) = ${defaultAdjusted.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+      </p>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="font-semibold text-base">Recent 15 Years (Annual Average CPI-U)</h2>
+        <span class="text-xs font-mono" style="color: var(--muted);">
+          Source: {meta.source}
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Year</th>
+              <th class="py-2 pr-4">Annual Avg. CPI-U</th>
+              <th class="py-2 pr-4">YoY Inflation</th>
+              <th class="py-2 text-right">$100 in {meta.latest_year} Dollars</th>
+            </tr>
+          </thead>
+          <tbody>
+            {recentYears.map((row) => {
+              const equiv = 100 * (endCpi / row.cpi_u);
+              return (
+                <tr class="border-b" style="border-color: var(--rule);">
+                  <td class="py-2 pr-4 font-mono">
+                    {row.year}{row.months_count < 12 ? ` (${row.months_count}m)` : ""}
+                  </td>
+                  <td class="py-2 pr-4 font-mono">{row.cpi_u.toFixed(3)}</td>
+                  <td class="py-2 pr-4 font-mono">
+                    {row.yoy_pct !== null ? `${row.yoy_pct >= 0 ? "+" : ""}${row.yoy_pct.toFixed(2)}%` : "—"}
+                  </td>
+                  <td class="py-2 font-mono text-right">
+                    ${equiv.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const calc = document.getElementById("inflation-calc");
+    const amountInput = document.getElementById("inf-amount");
+    const startSelect = document.getElementById("inf-start");
+    const endSelect = document.getElementById("inf-end");
+    const swapBtn = document.getElementById("inf-swap");
+    const resultOut = document.getElementById("inf-result");
+    const changeOut = document.getElementById("inf-change");
+    const cagrOut = document.getElementById("inf-cagr");
+    const formulaOut = document.getElementById("inf-formula");
+    const presets = document.querySelectorAll(".inf-preset");
+
+    if (calc && amountInput && startSelect && endSelect && resultOut && changeOut && cagrOut && formulaOut) {
+      const cpiMap = JSON.parse(calc.dataset.cpi || "{}");
+
+      function fmtMoney(val) {
+        return "$" + val.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+
+      function updateInflation() {
+        const amt = Math.max(0, Number(amountInput.value) || 0);
+        const y1 = startSelect.value;
+        const y2 = endSelect.value;
+        const cpi1 = Number(cpiMap[y1]);
+        const cpi2 = Number(cpiMap[y2]);
+        if (!cpi1 || !cpi2) return;
+
+        const adjusted = amt * (cpi2 / cpi1);
+        const cumPct = ((cpi2 / cpi1) - 1) * 100;
+        const span = Math.abs(Number(y2) - Number(y1));
+        const earlierCpi = Number(y2) >= Number(y1) ? cpi1 : cpi2;
+        const laterCpi = Number(y2) >= Number(y1) ? cpi2 : cpi1;
+        const cagr = span > 0 ? (Math.pow(laterCpi / earlierCpi, 1 / span) - 1) * 100 : 0;
+
+        resultOut.textContent = fmtMoney(adjusted);
+        changeOut.textContent = `${cumPct >= 0 ? "+" : ""}${cumPct.toFixed(1)}%`;
+        cagrOut.textContent = `${cagr.toFixed(2)}%/yr`;
+        formulaOut.textContent = `Formula: ${fmtMoney(amt)} × (${cpi2.toFixed(3)} ÷ ${cpi1.toFixed(3)}) = ${fmtMoney(adjusted)}`;
+      }
+
+      amountInput.addEventListener("input", updateInflation);
+      startSelect.addEventListener("change", updateInflation);
+      endSelect.addEventListener("change", updateInflation);
+
+      swapBtn?.addEventListener("click", () => {
+        const prevStart = startSelect.value;
+        startSelect.value = endSelect.value;
+        endSelect.value = prevStart;
+        updateInflation();
+      });
+
+      presets.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.dataset.amt) amountInput.value = btn.dataset.amt;
+          if (btn.dataset.start) startSelect.value = btn.dataset.start;
+          if (btn.dataset.end) endSelect.value = btn.dataset.end;
+          updateInflation();
+        });
+      });
+    }
+  </script>
+</BaseLayout>

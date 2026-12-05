@@ -28,6 +28,7 @@ jobs:
           python pipeline/min_wage.py
           python pipeline/interest_debt.py
           python pipeline/spending_receipt.py
+          python pipeline/inflation_cpi.py
 
       - name: Commit and push updated JSON
         run: |
