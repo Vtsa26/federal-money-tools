@@ -55,7 +55,7 @@ const defaultInterestShare = Math.round(defaultTaxPaid * (latest.pct_of_tax_rece
         <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
           Daily &amp; Per-Second Run Rate
         </p>
-        <p class="text-3xl font-bold font-mono">${latest.per_day_millions.toFixed(1)}M/day</p>
+        <p class="text-3xl font-bold font-mono">${(latest.per_day_millions / 1000).toFixed(2)}B/day</p>
         <p class="text-xs" style="color: var(--muted);">
           ${latest.per_second_dollars.toLocaleString("en-US")} every second at current {latest.quarter} run rate.
         </p>
