@@ -20,8 +20,42 @@ type YearSchedule = {
   statuses: Record<string, StatusSchedule>;
 };
 
-const meta = taxData.meta;
+type HistoryRow = {
+  year: string;
+  top_rate: number;
+  low_rate: number | null;
+  top_threshold: number | null;
+  real_top_threshold: number | null;
+};
+
+type TaxMeta = {
+  source_schedules: string;
+  source_history: string;
+  source_cpi: string;
+  boundary_basis: string;
+  real_base_year: string;
+  updated: string;
+  calculator_years: string[];
+  history_start: string;
+  history_end: string;
+};
+
+type TaxStats = {
+  history_years: number;
+  peak_top_rate: number;
+  peak_top_year: string;
+  trough_top_rate: number;
+  trough_top_year: string;
+};
+
+const meta = taxData.meta as TaxMeta;
+const stats = taxData.stats as TaxStats;
 const years = taxData.years as Record<string, YearSchedule>;
+const history = taxData.history as HistoryRow[];
+
+const calcYearsDesc = [...meta.calculator_years].reverse();
+const historyDesc = [...history].reverse();
+const defaultHistoryRows = historyDesc.filter((r) => Number(r.year) >= 2000);
 
 const defaultYear = "2026";
 const defaultStatus = "single";
@@ -54,25 +88,28 @@ function computeTax(gross: number, deduction: number, brackets: Bracket[]) {
 
 const sched2026 = years["2026"].statuses[defaultStatus];
 const sched2027 = years["2027"].statuses[defaultStatus];
+const sched2018 = years["2018"].statuses[defaultStatus];
 const init2026 = computeTax(defaultGross, sched2026.standard_deduction, sched2026.brackets);
 const init2027 = computeTax(defaultGross, sched2027.standard_deduction, sched2027.brackets);
+const init2018 = computeTax(defaultGross, sched2018.standard_deduction, sched2018.brackets);
 const initYearSavings = init2026.totalTax - init2027.totalTax;
+const initSince2018 = init2018.totalTax - init2026.totalTax;
 ---
 
 <BaseLayout
-  title="2026 & 2027 Federal Income Tax Brackets & Effective Rate Calculator — Federal Ledger"
-  description="Calculate your 2026 and 2027 U.S. federal income tax, marginal bracket, effective tax rate, and dollar-by-dollar bracket breakdown using official IRS Revenue Procedures."
+  title="Federal Income Tax Brackets & Historical Rates (1913–2027) — Federal Ledger"
+  description="Calculate U.S. federal income tax, marginal bracket, and effective tax rate across 2018–2027 IRS schedules, plus explore 115 years of historical top and bottom rates since 1913."
 >
   <div class="space-y-8">
     <section class="space-y-3">
       <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
-        Tool #09 &middot; Official IRS Schedules (2026 &amp; 2027)
+        Tool #09 &middot; IRS Schedules ({meta.calculator_years[0]}&ndash;{meta.calculator_years[meta.calculator_years.length - 1]}) &amp; History ({meta.history_start}&ndash;{meta.history_end})
       </p>
       <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
         Federal Income Tax Brackets &amp; Effective Rate
       </h1>
       <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
-        See how progressive U.S. federal brackets slice your taxable income dollar by dollar under IRS Rev. Proc. 2025-32 (2026) and Rev. Proc. 2026-35 (2027), and compare your exact tax bill across both years.
+        Calculate exact progressive U.S. federal income tax across 10 modern tax years (2018&ndash;2027) and compare over a century of historical top and bottom marginal rates since {meta.history_start}.
       </p>
     </section>
 
@@ -99,11 +136,11 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
 
       <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
         <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
-          Permanent Rate Structure
+          Historical Top Rate ({meta.history_start}&ndash;{meta.history_end})
         </p>
-        <p class="text-3xl font-bold font-mono">10%&ndash;37%</p>
+        <p class="text-3xl font-bold font-mono">{stats.peak_top_rate.toFixed(0)}% Peak</p>
         <p class="text-xs" style="color: var(--muted);">
-          7 statutory brackets; top 37% starts at $640,600 (2026) / $661,375 (2027) Single.
+          High of {stats.peak_top_rate.toFixed(0)}% in {stats.peak_top_year}; low of {stats.trough_top_rate.toFixed(0)}% in {stats.trough_top_year}; 37% today.
         </p>
       </div>
     </section>
@@ -116,7 +153,7 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
     >
       <div class="flex flex-wrap items-end justify-between gap-3">
         <div class="space-y-1">
-          <h2 class="font-semibold text-base">Federal Income Tax Calculator</h2>
+          <h2 class="font-semibold text-base">Federal Income Tax Calculator (2018&ndash;2027)</h2>
           <p id="tax-year-note" class="text-xs" style="color: var(--muted);">
             {years[defaultYear].source} &middot; {years[defaultYear].filing_note}
           </p>
@@ -138,8 +175,15 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
             class="w-full px-3 py-2 rounded border font-mono text-sm"
             style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
           >
-            <option value="2026" selected>2026 (File 2027)</option>
-            <option value="2027">2027 (File 2028)</option>
+            {calcYearsDesc.map((yr) => (
+              <option value={yr} selected={yr === defaultYear}>
+                {yr === "2027"
+                  ? "2027 (File 2028)"
+                  : yr === "2026"
+                    ? "2026 (File 2027)"
+                    : yr}
+              </option>
+            ))}
           </select>
         </label>
 
@@ -177,7 +221,7 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
             type="number"
             min="0"
             step="500"
-            placeholder="16100 (Standard)"
+            placeholder="16,100 (Standard)"
             class="w-full px-3 py-2 rounded border font-mono text-sm"
             style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
           />
@@ -230,7 +274,7 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
 
       <div class="p-3 rounded border text-xs font-mono flex flex-wrap items-center justify-between gap-2" style="background: var(--bg); border-color: var(--rule); color: var(--muted);">
         <span id="out-yoy-compare">
-          2026 vs. 2027 inflation indexing: same income saves ${initYearSavings.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} in 2027 (${init2027.totalTax.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} vs. ${init2026.totalTax.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}).
+          Bracket indexing: same income pays ${initYearSavings.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} less in 2027, and ${initSince2018.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} less than in 2018 (${init2018.totalTax.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}).
         </span>
         <a href="/spending" class="underline" style="color: var(--accent);">
           See where your tax goes &rarr;
@@ -249,7 +293,10 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
           </thead>
           <tbody id="bracket-tbody">
             {init2026.rows.map((r) => (
-              <tr class="border-b" style="border-color: var(--rule);">
+              <tr
+                class="border-b"
+                style={`border-color: var(--rule); ${r.taxedInBracket > 0 ? "" : "opacity: 0.55;"}`}
+              >
                 <td class="py-2 pr-4 font-mono font-semibold">{r.rate}%</td>
                 <td class="py-2 pr-4 font-mono">
                   ${r.min.toLocaleString("en-US")} &ndash; {r.max !== null ? `$${r.max.toLocaleString("en-US")}` : "and up"}
@@ -263,7 +310,68 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
       </div>
 
       <p class="text-xs leading-relaxed" style="color: var(--muted);">
-        Covers ordinary federal income tax only (excludes FICA payroll taxes, state/local taxes, capital gains preference rates, and tax credits). Source: {meta.source}.
+        Covers ordinary federal income tax only (excludes FICA payroll taxes, state/local taxes, capital gains preference rates, and tax credits). Source: {meta.source_schedules}.
+      </p>
+    </section>
+
+    <section
+      id="tax-history"
+      data-history={JSON.stringify(historyDesc)}
+      class="p-6 rounded-lg border space-y-4"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">
+            Historical U.S. Federal Marginal Tax Rates ({meta.history_start}&ndash;{meta.history_end})
+          </h2>
+          <p class="text-xs" style="color: var(--muted);">
+            {stats.history_years} years of statutory lowest and highest federal rates. Top-bracket threshold reflects {meta.boundary_basis}, adjusted to {meta.real_base_year} dollars via BLS CPI-U.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+          <button type="button" class="era-btn px-2 py-1 rounded border cursor-pointer" data-min="2000" data-max="2030" style="border-color: var(--accent); color: var(--accent);">2000&ndash;2027</button>
+          <button type="button" class="era-btn px-2 py-1 rounded border cursor-pointer" data-min="1970" data-max="1999" style="border-color: var(--rule);">1970&ndash;1999</button>
+          <button type="button" class="era-btn px-2 py-1 rounded border cursor-pointer" data-min="1940" data-max="1969" style="border-color: var(--rule);">1940&ndash;1969</button>
+          <button type="button" class="era-btn px-2 py-1 rounded border cursor-pointer" data-min="1913" data-max="1939" style="border-color: var(--rule);">1913&ndash;1939</button>
+          <button type="button" class="era-btn px-2 py-1 rounded border cursor-pointer" data-min="1913" data-max="2030" style="border-color: var(--rule);">All {stats.history_years} Yrs</button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Year</th>
+              <th class="py-2 pr-4">Lowest Rate</th>
+              <th class="py-2 pr-4">Top Marginal Rate</th>
+              <th class="py-2 pr-4">Top Bracket Starts (Nominal)</th>
+              <th class="py-2 text-right">Top Bracket ({meta.real_base_year} Dollars)</th>
+            </tr>
+          </thead>
+          <tbody id="history-tbody">
+            {defaultHistoryRows.map((row) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">{row.year}</td>
+                <td class="py-2 pr-4 font-mono">
+                  {row.low_rate !== null ? `${row.low_rate.toFixed(1)}%` : "—"}
+                </td>
+                <td class="py-2 pr-4 font-mono font-semibold">{row.top_rate.toFixed(1)}%</td>
+                <td class="py-2 pr-4 font-mono">
+                  {row.top_threshold !== null ? `$${row.top_threshold.toLocaleString("en-US")}` : "—"}
+                </td>
+                <td class="py-2 font-mono text-right">
+                  {row.real_top_threshold !== null ? `$${row.real_top_threshold.toLocaleString("en-US")}` : "—"}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs leading-relaxed" style="color: var(--muted);">
+        Sources: {meta.source_history}. Inflation adjustment: {meta.source_cpi}.
       </p>
     </section>
   </div>
@@ -288,12 +396,12 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
     const outYoy = document.getElementById("out-yoy-compare");
     const presets = document.querySelectorAll(".tax-preset");
 
+    function fmtMoney(v, decimals = 2) {
+      return "$" + v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+    }
+
     if (root && yearEl && statusEl && incomeEl && dedEl && tbody) {
       const yearsData = JSON.parse(root.dataset.years || "{}");
-
-      function fmtMoney(v, decimals = 2) {
-        return "$" + v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
-      }
 
       function calcSchedule(gross, ded, brackets) {
         const taxable = Math.max(0, gross - ded);
@@ -352,47 +460,15 @@ const initYearSavings = init2026.totalTax - init2027.totalTax;
           outDedUsed.textContent = `After ${fmtMoney(dedUsed, 0)} ${isCustomDed ? "custom" : "standard"} ded.`;
         }
 
-        // Compare 2026 vs 2027 at same income & deduction type
-        const s26 = yearsData["2026"]?.statuses?.[st];
-        const s27 = yearsData["2027"]?.statuses?.[st];
-        if (outYoy && s26 && s27) {
-          const d26 = isCustomDed ? dedUsed : s26.standard_deduction;
-          const d27 = isCustomDed ? dedUsed : s27.standard_deduction;
-          const r26 = calcSchedule(gross, d26, s26.brackets);
-          const r27 = calcSchedule(gross, d27, s27.brackets);
-          const diff = r26.totalTax - r27.totalTax;
-          outYoy.textContent =
-            `2026 vs. 2027 inflation indexing: same income saves ${fmtMoney(Math.max(0, diff))} in 2027 ` +
-            `(${fmtMoney(r27.totalTax)} vs. ${fmtMoney(r26.totalTax)}).`;
-        }
-
-        tbody.innerHTML = res.rows
-          .map((r) => {
-            const rangeStr = `${fmtMoney(r.min, 0)} – ${r.max !== null ? fmtMoney(r.max, 0) : "and up"}`;
-            const activeStyle = r.inBracket > 0 ? "" : "opacity: 0.55;";
-            return `
-              <tr class="border-b" style="border-color: var(--rule); ${activeStyle}">
-                <td class="py-2 pr-4 font-mono font-semibold">${r.rate}%</td>
-                <td class="py-2 pr-4 font-mono">${rangeStr}</td>
-                <td class="py-2 pr-4 font-mono">${fmtMoney(r.inBracket)}</td>
-                <td class="py-2 font-mono text-right">${fmtMoney(r.owed)}</td>
-              </tr>
-            `;
-          })
-          .join("");
-      }
-
-      yearEl.addEventListener("change", updateTax);
-      statusEl.addEventListener("change", updateTax);
-      incomeEl.addEventListener("input", updateTax);
-      dedEl.addEventListener("input", updateTax);
-
-      presets.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          if (btn.dataset.inc) incomeEl.value = btn.dataset.inc;
-          updateTax();
-        });
-      });
-    }
-  </script>
-</BaseLayout>
+        const compareYear = yr === "2027" ? "2026" : "2027";
+        const cmpObj = yearsData[compareYear]?.statuses?.[st];
+        const s18Obj = yearsData["2018"]?.statuses?.[st];
+        if (outYoy && cmpObj && s18Obj) {
+          const cmpDed = isCustomDed ? dedUsed : cmpObj.standard_deduction;
+          const d18 = isCustomDed ? dedUsed : s18Obj.standard_deduction;
+          const rCmp = calcSchedule(gross, cmpDed, cmpObj.brackets);
+          const r18 = calcSchedule(gross, d18, s18Obj.brackets);
+          const diffCmp = res.totalTax - rCmp.totalTax;
+          const diff18 = r18.totalTax - res.totalTax;
+          const cmpDir = diffCmp >= 0 ? "less" : "more";
+          const dir18 = diff18 >=

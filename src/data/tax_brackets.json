@@ -1,13 +1,1394 @@
 {
   "meta": {
-    "source": "Internal Revenue Service (Rev. Proc. 2025-32 & Rev. Proc. 2026-35)",
-    "updated": "2026-12-05",
-    "years": [
+    "source_schedules": "Internal Revenue Service (Rev. Proc. 2018-18 through Rev. Proc. 2026-35)",
+    "source_history": "IRS SOI via FRED (IITTRHB, IITTRLB, IITTIHB, 1913\u20132018) + Statutory IRS Schedules (2019\u20132027)",
+    "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
+    "boundary_basis": "Married Filing Jointly (post-1948)",
+    "real_base_year": "2026",
+    "updated": "2026-12-07",
+    "calculator_years": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
       "2026",
       "2027"
-    ]
+    ],
+    "history_start": "1913",
+    "history_end": "2027"
+  },
+  "stats": {
+    "history_years": 115,
+    "peak_top_rate": 94.0,
+    "peak_top_year": "1944",
+    "trough_top_rate": 7.0,
+    "trough_top_year": "1913"
   },
   "years": {
+    "2018": {
+      "source": "IRS Rev. Proc. 2018-18 (TCJA)",
+      "filing_note": "First year of the modern 7-bracket structure (filed in spring 2019).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 12000,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9525
+            },
+            {
+              "rate": 12,
+              "min": 9525,
+              "max": 38700
+            },
+            {
+              "rate": 22,
+              "min": 38700,
+              "max": 82500
+            },
+            {
+              "rate": 24,
+              "min": 82500,
+              "max": 157500
+            },
+            {
+              "rate": 32,
+              "min": 157500,
+              "max": 200000
+            },
+            {
+              "rate": 35,
+              "min": 200000,
+              "max": 500000
+            },
+            {
+              "rate": 37,
+              "min": 500000,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 24000,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 19050
+            },
+            {
+              "rate": 12,
+              "min": 19050,
+              "max": 77400
+            },
+            {
+              "rate": 22,
+              "min": 77400,
+              "max": 165000
+            },
+            {
+              "rate": 24,
+              "min": 165000,
+              "max": 315000
+            },
+            {
+              "rate": 32,
+              "min": 315000,
+              "max": 400000
+            },
+            {
+              "rate": 35,
+              "min": 400000,
+              "max": 600000
+            },
+            {
+              "rate": 37,
+              "min": 600000,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 18000,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 13600
+            },
+            {
+              "rate": 12,
+              "min": 13600,
+              "max": 51800
+            },
+            {
+              "rate": 22,
+              "min": 51800,
+              "max": 82500
+            },
+            {
+              "rate": 24,
+              "min": 82500,
+              "max": 157500
+            },
+            {
+              "rate": 32,
+              "min": 157500,
+              "max": 200000
+            },
+            {
+              "rate": 35,
+              "min": 200000,
+              "max": 500000
+            },
+            {
+              "rate": 37,
+              "min": 500000,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 12000,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9525
+            },
+            {
+              "rate": 12,
+              "min": 9525,
+              "max": 38700
+            },
+            {
+              "rate": 22,
+              "min": 38700,
+              "max": 82500
+            },
+            {
+              "rate": 24,
+              "min": 82500,
+              "max": 157500
+            },
+            {
+              "rate": 32,
+              "min": 157500,
+              "max": 200000
+            },
+            {
+              "rate": 35,
+              "min": 200000,
+              "max": 300000
+            },
+            {
+              "rate": 37,
+              "min": 300000,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2019": {
+      "source": "IRS Rev. Proc. 2018-57",
+      "filing_note": "Applies to income earned in 2019 (returns filed in 2020).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 12200,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9700
+            },
+            {
+              "rate": 12,
+              "min": 9700,
+              "max": 39475
+            },
+            {
+              "rate": 22,
+              "min": 39475,
+              "max": 84200
+            },
+            {
+              "rate": 24,
+              "min": 84200,
+              "max": 160725
+            },
+            {
+              "rate": 32,
+              "min": 160725,
+              "max": 204100
+            },
+            {
+              "rate": 35,
+              "min": 204100,
+              "max": 510300
+            },
+            {
+              "rate": 37,
+              "min": 510300,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 24400,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 19400
+            },
+            {
+              "rate": 12,
+              "min": 19400,
+              "max": 78950
+            },
+            {
+              "rate": 22,
+              "min": 78950,
+              "max": 168400
+            },
+            {
+              "rate": 24,
+              "min": 168400,
+              "max": 321450
+            },
+            {
+              "rate": 32,
+              "min": 321450,
+              "max": 408200
+            },
+            {
+              "rate": 35,
+              "min": 408200,
+              "max": 612350
+            },
+            {
+              "rate": 37,
+              "min": 612350,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 18350,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 13850
+            },
+            {
+              "rate": 12,
+              "min": 13850,
+              "max": 52850
+            },
+            {
+              "rate": 22,
+              "min": 52850,
+              "max": 84200
+            },
+            {
+              "rate": 24,
+              "min": 84200,
+              "max": 160700
+            },
+            {
+              "rate": 32,
+              "min": 160700,
+              "max": 204100
+            },
+            {
+              "rate": 35,
+              "min": 204100,
+              "max": 510300
+            },
+            {
+              "rate": 37,
+              "min": 510300,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 12200,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9700
+            },
+            {
+              "rate": 12,
+              "min": 9700,
+              "max": 39475
+            },
+            {
+              "rate": 22,
+              "min": 39475,
+              "max": 84200
+            },
+            {
+              "rate": 24,
+              "min": 84200,
+              "max": 160725
+            },
+            {
+              "rate": 32,
+              "min": 160725,
+              "max": 204100
+            },
+            {
+              "rate": 35,
+              "min": 204100,
+              "max": 306175
+            },
+            {
+              "rate": 37,
+              "min": 306175,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2020": {
+      "source": "IRS Rev. Proc. 2019-44",
+      "filing_note": "Applies to income earned in 2020 (returns filed in 2021).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 12400,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9875
+            },
+            {
+              "rate": 12,
+              "min": 9875,
+              "max": 40125
+            },
+            {
+              "rate": 22,
+              "min": 40125,
+              "max": 85525
+            },
+            {
+              "rate": 24,
+              "min": 85525,
+              "max": 163300
+            },
+            {
+              "rate": 32,
+              "min": 163300,
+              "max": 207350
+            },
+            {
+              "rate": 35,
+              "min": 207350,
+              "max": 518400
+            },
+            {
+              "rate": 37,
+              "min": 518400,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 24800,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 19750
+            },
+            {
+              "rate": 12,
+              "min": 19750,
+              "max": 80250
+            },
+            {
+              "rate": 22,
+              "min": 80250,
+              "max": 171050
+            },
+            {
+              "rate": 24,
+              "min": 171050,
+              "max": 326600
+            },
+            {
+              "rate": 32,
+              "min": 326600,
+              "max": 414700
+            },
+            {
+              "rate": 35,
+              "min": 414700,
+              "max": 622050
+            },
+            {
+              "rate": 37,
+              "min": 622050,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 18650,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 14100
+            },
+            {
+              "rate": 12,
+              "min": 14100,
+              "max": 53700
+            },
+            {
+              "rate": 22,
+              "min": 53700,
+              "max": 85500
+            },
+            {
+              "rate": 24,
+              "min": 85500,
+              "max": 163300
+            },
+            {
+              "rate": 32,
+              "min": 163300,
+              "max": 207350
+            },
+            {
+              "rate": 35,
+              "min": 207350,
+              "max": 518400
+            },
+            {
+              "rate": 37,
+              "min": 518400,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 12400,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9875
+            },
+            {
+              "rate": 12,
+              "min": 9875,
+              "max": 40125
+            },
+            {
+              "rate": 22,
+              "min": 40125,
+              "max": 85525
+            },
+            {
+              "rate": 24,
+              "min": 85525,
+              "max": 163300
+            },
+            {
+              "rate": 32,
+              "min": 163300,
+              "max": 207350
+            },
+            {
+              "rate": 35,
+              "min": 207350,
+              "max": 311025
+            },
+            {
+              "rate": 37,
+              "min": 311025,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2021": {
+      "source": "IRS Rev. Proc. 2020-45",
+      "filing_note": "Applies to income earned in 2021 (returns filed in 2022).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 12550,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9950
+            },
+            {
+              "rate": 12,
+              "min": 9950,
+              "max": 40525
+            },
+            {
+              "rate": 22,
+              "min": 40525,
+              "max": 86375
+            },
+            {
+              "rate": 24,
+              "min": 86375,
+              "max": 164925
+            },
+            {
+              "rate": 32,
+              "min": 164925,
+              "max": 209425
+            },
+            {
+              "rate": 35,
+              "min": 209425,
+              "max": 523600
+            },
+            {
+              "rate": 37,
+              "min": 523600,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 25100,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 19900
+            },
+            {
+              "rate": 12,
+              "min": 19900,
+              "max": 81050
+            },
+            {
+              "rate": 22,
+              "min": 81050,
+              "max": 172750
+            },
+            {
+              "rate": 24,
+              "min": 172750,
+              "max": 329850
+            },
+            {
+              "rate": 32,
+              "min": 329850,
+              "max": 418850
+            },
+            {
+              "rate": 35,
+              "min": 418850,
+              "max": 628300
+            },
+            {
+              "rate": 37,
+              "min": 628300,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 18800,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 14200
+            },
+            {
+              "rate": 12,
+              "min": 14200,
+              "max": 54200
+            },
+            {
+              "rate": 22,
+              "min": 54200,
+              "max": 86350
+            },
+            {
+              "rate": 24,
+              "min": 86350,
+              "max": 164900
+            },
+            {
+              "rate": 32,
+              "min": 164900,
+              "max": 209400
+            },
+            {
+              "rate": 35,
+              "min": 209400,
+              "max": 523600
+            },
+            {
+              "rate": 37,
+              "min": 523600,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 12550,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 9950
+            },
+            {
+              "rate": 12,
+              "min": 9950,
+              "max": 40525
+            },
+            {
+              "rate": 22,
+              "min": 40525,
+              "max": 86375
+            },
+            {
+              "rate": 24,
+              "min": 86375,
+              "max": 164925
+            },
+            {
+              "rate": 32,
+              "min": 164925,
+              "max": 209425
+            },
+            {
+              "rate": 35,
+              "min": 209425,
+              "max": 314150
+            },
+            {
+              "rate": 37,
+              "min": 314150,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2022": {
+      "source": "IRS Rev. Proc. 2021-45",
+      "filing_note": "Applies to income earned in 2022 (returns filed in 2023).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 12950,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 10275
+            },
+            {
+              "rate": 12,
+              "min": 10275,
+              "max": 41775
+            },
+            {
+              "rate": 22,
+              "min": 41775,
+              "max": 89075
+            },
+            {
+              "rate": 24,
+              "min": 89075,
+              "max": 170050
+            },
+            {
+              "rate": 32,
+              "min": 170050,
+              "max": 215950
+            },
+            {
+              "rate": 35,
+              "min": 215950,
+              "max": 539900
+            },
+            {
+              "rate": 37,
+              "min": 539900,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 25900,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 20550
+            },
+            {
+              "rate": 12,
+              "min": 20550,
+              "max": 83550
+            },
+            {
+              "rate": 22,
+              "min": 83550,
+              "max": 178150
+            },
+            {
+              "rate": 24,
+              "min": 178150,
+              "max": 340100
+            },
+            {
+              "rate": 32,
+              "min": 340100,
+              "max": 431900
+            },
+            {
+              "rate": 35,
+              "min": 431900,
+              "max": 647850
+            },
+            {
+              "rate": 37,
+              "min": 647850,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 19400,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 14650
+            },
+            {
+              "rate": 12,
+              "min": 14650,
+              "max": 55900
+            },
+            {
+              "rate": 22,
+              "min": 55900,
+              "max": 89050
+            },
+            {
+              "rate": 24,
+              "min": 89050,
+              "max": 170050
+            },
+            {
+              "rate": 32,
+              "min": 170050,
+              "max": 215950
+            },
+            {
+              "rate": 35,
+              "min": 215950,
+              "max": 539900
+            },
+            {
+              "rate": 37,
+              "min": 539900,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 12950,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 10275
+            },
+            {
+              "rate": 12,
+              "min": 10275,
+              "max": 41775
+            },
+            {
+              "rate": 22,
+              "min": 41775,
+              "max": 89075
+            },
+            {
+              "rate": 24,
+              "min": 89075,
+              "max": 170050
+            },
+            {
+              "rate": 32,
+              "min": 170050,
+              "max": 215950
+            },
+            {
+              "rate": 35,
+              "min": 215950,
+              "max": 323925
+            },
+            {
+              "rate": 37,
+              "min": 323925,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2023": {
+      "source": "IRS Rev. Proc. 2022-38",
+      "filing_note": "Applies to income earned in 2023 (returns filed in 2024).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 13850,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11000
+            },
+            {
+              "rate": 12,
+              "min": 11000,
+              "max": 44725
+            },
+            {
+              "rate": 22,
+              "min": 44725,
+              "max": 95375
+            },
+            {
+              "rate": 24,
+              "min": 95375,
+              "max": 182100
+            },
+            {
+              "rate": 32,
+              "min": 182100,
+              "max": 231250
+            },
+            {
+              "rate": 35,
+              "min": 231250,
+              "max": 578125
+            },
+            {
+              "rate": 37,
+              "min": 578125,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 27700,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 22000
+            },
+            {
+              "rate": 12,
+              "min": 22000,
+              "max": 89450
+            },
+            {
+              "rate": 22,
+              "min": 89450,
+              "max": 190750
+            },
+            {
+              "rate": 24,
+              "min": 190750,
+              "max": 364200
+            },
+            {
+              "rate": 32,
+              "min": 364200,
+              "max": 462500
+            },
+            {
+              "rate": 35,
+              "min": 462500,
+              "max": 693750
+            },
+            {
+              "rate": 37,
+              "min": 693750,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 20800,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 15700
+            },
+            {
+              "rate": 12,
+              "min": 15700,
+              "max": 59850
+            },
+            {
+              "rate": 22,
+              "min": 59850,
+              "max": 95350
+            },
+            {
+              "rate": 24,
+              "min": 95350,
+              "max": 182100
+            },
+            {
+              "rate": 32,
+              "min": 182100,
+              "max": 231250
+            },
+            {
+              "rate": 35,
+              "min": 231250,
+              "max": 578100
+            },
+            {
+              "rate": 37,
+              "min": 578100,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 13850,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11000
+            },
+            {
+              "rate": 12,
+              "min": 11000,
+              "max": 44725
+            },
+            {
+              "rate": 22,
+              "min": 44725,
+              "max": 95375
+            },
+            {
+              "rate": 24,
+              "min": 95375,
+              "max": 182100
+            },
+            {
+              "rate": 32,
+              "min": 182100,
+              "max": 231250
+            },
+            {
+              "rate": 35,
+              "min": 231250,
+              "max": 346875
+            },
+            {
+              "rate": 37,
+              "min": 346875,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2024": {
+      "source": "IRS Rev. Proc. 2023-34",
+      "filing_note": "Applies to income earned in 2024 (returns filed in 2025).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 14600,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11600
+            },
+            {
+              "rate": 12,
+              "min": 11600,
+              "max": 47150
+            },
+            {
+              "rate": 22,
+              "min": 47150,
+              "max": 100525
+            },
+            {
+              "rate": 24,
+              "min": 100525,
+              "max": 191950
+            },
+            {
+              "rate": 32,
+              "min": 191950,
+              "max": 243725
+            },
+            {
+              "rate": 35,
+              "min": 243725,
+              "max": 609350
+            },
+            {
+              "rate": 37,
+              "min": 609350,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 29200,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 23200
+            },
+            {
+              "rate": 12,
+              "min": 23200,
+              "max": 94300
+            },
+            {
+              "rate": 22,
+              "min": 94300,
+              "max": 201050
+            },
+            {
+              "rate": 24,
+              "min": 201050,
+              "max": 383900
+            },
+            {
+              "rate": 32,
+              "min": 383900,
+              "max": 487450
+            },
+            {
+              "rate": 35,
+              "min": 487450,
+              "max": 731200
+            },
+            {
+              "rate": 37,
+              "min": 731200,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 21900,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 16550
+            },
+            {
+              "rate": 12,
+              "min": 16550,
+              "max": 63100
+            },
+            {
+              "rate": 22,
+              "min": 63100,
+              "max": 100500
+            },
+            {
+              "rate": 24,
+              "min": 100500,
+              "max": 191950
+            },
+            {
+              "rate": 32,
+              "min": 191950,
+              "max": 243700
+            },
+            {
+              "rate": 35,
+              "min": 243700,
+              "max": 609350
+            },
+            {
+              "rate": 37,
+              "min": 609350,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 14600,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11600
+            },
+            {
+              "rate": 12,
+              "min": 11600,
+              "max": 47150
+            },
+            {
+              "rate": 22,
+              "min": 47150,
+              "max": 100525
+            },
+            {
+              "rate": 24,
+              "min": 100525,
+              "max": 191950
+            },
+            {
+              "rate": 32,
+              "min": 191950,
+              "max": 243725
+            },
+            {
+              "rate": 35,
+              "min": 243725,
+              "max": 365600
+            },
+            {
+              "rate": 37,
+              "min": 365600,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
+    "2025": {
+      "source": "IRS Rev. Proc. 2024-40 & P.L. 119-21 (Rev. Proc. 2025-32)",
+      "filing_note": "Applies to income earned in 2025 (returns filed in spring 2026).",
+      "statuses": {
+        "single": {
+          "label": "Single",
+          "standard_deduction": 15750,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11925
+            },
+            {
+              "rate": 12,
+              "min": 11925,
+              "max": 48475
+            },
+            {
+              "rate": 22,
+              "min": 48475,
+              "max": 103350
+            },
+            {
+              "rate": 24,
+              "min": 103350,
+              "max": 197300
+            },
+            {
+              "rate": 32,
+              "min": 197300,
+              "max": 250525
+            },
+            {
+              "rate": 35,
+              "min": 250525,
+              "max": 626350
+            },
+            {
+              "rate": 37,
+              "min": 626350,
+              "max": null
+            }
+          ]
+        },
+        "mfj": {
+          "label": "Married Filing Jointly",
+          "standard_deduction": 31500,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 23850
+            },
+            {
+              "rate": 12,
+              "min": 23850,
+              "max": 96950
+            },
+            {
+              "rate": 22,
+              "min": 96950,
+              "max": 206700
+            },
+            {
+              "rate": 24,
+              "min": 206700,
+              "max": 394600
+            },
+            {
+              "rate": 32,
+              "min": 394600,
+              "max": 501050
+            },
+            {
+              "rate": 35,
+              "min": 501050,
+              "max": 751600
+            },
+            {
+              "rate": 37,
+              "min": 751600,
+              "max": null
+            }
+          ]
+        },
+        "hoh": {
+          "label": "Head of Household",
+          "standard_deduction": 23625,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 17000
+            },
+            {
+              "rate": 12,
+              "min": 17000,
+              "max": 64850
+            },
+            {
+              "rate": 22,
+              "min": 64850,
+              "max": 103350
+            },
+            {
+              "rate": 24,
+              "min": 103350,
+              "max": 197300
+            },
+            {
+              "rate": 32,
+              "min": 197300,
+              "max": 250500
+            },
+            {
+              "rate": 35,
+              "min": 250500,
+              "max": 626350
+            },
+            {
+              "rate": 37,
+              "min": 626350,
+              "max": null
+            }
+          ]
+        },
+        "mfs": {
+          "label": "Married Filing Separately",
+          "standard_deduction": 15750,
+          "brackets": [
+            {
+              "rate": 10,
+              "min": 0,
+              "max": 11925
+            },
+            {
+              "rate": 12,
+              "min": 11925,
+              "max": 48475
+            },
+            {
+              "rate": 22,
+              "min": 48475,
+              "max": 103350
+            },
+            {
+              "rate": 24,
+              "min": 103350,
+              "max": 197300
+            },
+            {
+              "rate": 32,
+              "min": 197300,
+              "max": 250525
+            },
+            {
+              "rate": 35,
+              "min": 250525,
+              "max": 375800
+            },
+            {
+              "rate": 37,
+              "min": 375800,
+              "max": null
+            }
+          ]
+        }
+      }
+    },
     "2026": {
       "source": "IRS Rev. Proc. 2025-32",
       "filing_note": "Applies to income earned in 2026 (returns filed in spring 2027).",
@@ -348,5 +1729,812 @@
         }
       }
     }
-  }
+  },
+  "history": [
+    {
+      "year": "1913",
+      "top_rate": 7.0,
+      "low_rate": 1.0,
+      "top_threshold": 500000,
+      "real_top_threshold": 16834877
+    },
+    {
+      "year": "1914",
+      "top_rate": 7.0,
+      "low_rate": 1.0,
+      "top_threshold": 500000,
+      "real_top_threshold": 16610785
+    },
+    {
+      "year": "1915",
+      "top_rate": 7.0,
+      "low_rate": 1.0,
+      "top_threshold": 500000,
+      "real_top_threshold": 16460152
+    },
+    {
+      "year": "1916",
+      "top_rate": 15.0,
+      "low_rate": 2.0,
+      "top_threshold": 2000000,
+      "real_top_threshold": 61152110
+    },
+    {
+      "year": "1917",
+      "top_rate": 67.0,
+      "low_rate": 2.0,
+      "top_threshold": 2000000,
+      "real_top_threshold": 51893864
+    },
+    {
+      "year": "1918",
+      "top_rate": 77.0,
+      "low_rate": 6.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 22123173
+    },
+    {
+      "year": "1919",
+      "top_rate": 73.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 19198235
+    },
+    {
+      "year": "1920",
+      "top_rate": 73.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 16603879
+    },
+    {
+      "year": "1921",
+      "top_rate": 73.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 18642543
+    },
+    {
+      "year": "1922",
+      "top_rate": 58.0,
+      "low_rate": 4.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3973366
+    },
+    {
+      "year": "1923",
+      "top_rate": 43.5,
+      "low_rate": 3.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3903453
+    },
+    {
+      "year": "1924",
+      "top_rate": 46.0,
+      "low_rate": 1.5,
+      "top_threshold": 500000,
+      "real_top_threshold": 9715895
+    },
+    {
+      "year": "1925",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 1897023
+    },
+    {
+      "year": "1926",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 1880053
+    },
+    {
+      "year": "1927",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 1917058
+    },
+    {
+      "year": "1928",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 1939404
+    },
+    {
+      "year": "1929",
+      "top_rate": 24.0,
+      "low_rate": 0.38,
+      "top_threshold": 100000,
+      "real_top_threshold": 1939404
+    },
+    {
+      "year": "1930",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 1992631
+    },
+    {
+      "year": "1931",
+      "top_rate": 25.0,
+      "low_rate": 1.12,
+      "top_threshold": 100000,
+      "real_top_threshold": 2188073
+    },
+    {
+      "year": "1932",
+      "top_rate": 63.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 24393603
+    },
+    {
+      "year": "1933",
+      "top_rate": 63.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 25729593
+    },
+    {
+      "year": "1934",
+      "top_rate": 63.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 24864463
+    },
+    {
+      "year": "1935",
+      "top_rate": 63.0,
+      "low_rate": 4.0,
+      "top_threshold": 1000000,
+      "real_top_threshold": 24245494
+    },
+    {
+      "year": "1936",
+      "top_rate": 79.0,
+      "low_rate": 4.0,
+      "top_threshold": 5000000,
+      "real_top_threshold": 119988966
+    },
+    {
+      "year": "1937",
+      "top_rate": 79.0,
+      "low_rate": 4.0,
+      "top_threshold": 5000000,
+      "real_top_threshold": 115678818
+    },
+    {
+      "year": "1938",
+      "top_rate": 79.0,
+      "low_rate": 4.0,
+      "top_threshold": 5000000,
+      "real_top_threshold": 118073116
+    },
+    {
+      "year": "1939",
+      "top_rate": 79.0,
+      "low_rate": 4.0,
+      "top_threshold": 5000000,
+      "real_top_threshold": 119629503
+    },
+    {
+      "year": "1940",
+      "top_rate": 81.1,
+      "low_rate": 4.4,
+      "top_threshold": 5000000,
+      "real_top_threshold": 118775515
+    },
+    {
+      "year": "1941",
+      "top_rate": 81.0,
+      "low_rate": 10.0,
+      "top_threshold": 5000000,
+      "real_top_threshold": 112994703
+    },
+    {
+      "year": "1942",
+      "top_rate": 88.0,
+      "low_rate": 19.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 4074727
+    },
+    {
+      "year": "1943",
+      "top_rate": 88.0,
+      "low_rate": 19.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3845193
+    },
+    {
+      "year": "1944",
+      "top_rate": 94.0,
+      "low_rate": 23.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3783262
+    },
+    {
+      "year": "1945",
+      "top_rate": 94.0,
+      "low_rate": 23.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3699150
+    },
+    {
+      "year": "1946",
+      "top_rate": 86.45,
+      "low_rate": 19.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 3410105
+    },
+    {
+      "year": "1947",
+      "top_rate": 86.45,
+      "low_rate": 19.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 2981137
+    },
+    {
+      "year": "1948",
+      "top_rate": 82.13,
+      "low_rate": 16.6,
+      "top_threshold": 400000,
+      "real_top_threshold": 5536545
+    },
+    {
+      "year": "1949",
+      "top_rate": 82.13,
+      "low_rate": 16.6,
+      "top_threshold": 400000,
+      "real_top_threshold": 5590805
+    },
+    {
+      "year": "1950",
+      "top_rate": 84.36,
+      "low_rate": 17.4,
+      "top_threshold": 400000,
+      "real_top_threshold": 5530793
+    },
+    {
+      "year": "1951",
+      "top_rate": 91.0,
+      "low_rate": 20.4,
+      "top_threshold": 400000,
+      "real_top_threshold": 5127747
+    },
+    {
+      "year": "1952",
+      "top_rate": 92.0,
+      "low_rate": 22.2,
+      "top_threshold": 400000,
+      "real_top_threshold": 5013475
+    },
+    {
+      "year": "1953",
+      "top_rate": 92.0,
+      "low_rate": 22.2,
+      "top_threshold": 400000,
+      "real_top_threshold": 4972893
+    },
+    {
+      "year": "1954",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4957458
+    },
+    {
+      "year": "1955",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4971345
+    },
+    {
+      "year": "1956",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4896668
+    },
+    {
+      "year": "1957",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4738336
+    },
+    {
+      "year": "1958",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4612455
+    },
+    {
+      "year": "1959",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4566304
+    },
+    {
+      "year": "1960",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4500685
+    },
+    {
+      "year": "1961",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4453006
+    },
+    {
+      "year": "1962",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4400257
+    },
+    {
+      "year": "1963",
+      "top_rate": 91.0,
+      "low_rate": 20.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4346376
+    },
+    {
+      "year": "1964",
+      "top_rate": 77.0,
+      "low_rate": 16.0,
+      "top_threshold": 400000,
+      "real_top_threshold": 4291491
+    },
+    {
+      "year": "1965",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 2112263
+    },
+    {
+      "year": "1966",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 2050440
+    },
+    {
+      "year": "1967",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1995120
+    },
+    {
+      "year": "1968",
+      "top_rate": 75.25,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1913384
+    },
+    {
+      "year": "1969",
+      "top_rate": 77.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1814281
+    },
+    {
+      "year": "1970",
+      "top_rate": 71.75,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1714202
+    },
+    {
+      "year": "1971",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1643644
+    },
+    {
+      "year": "1972",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1591563
+    },
+    {
+      "year": "1973",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1498961
+    },
+    {
+      "year": "1974",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1349749
+    },
+    {
+      "year": "1975",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1236678
+    },
+    {
+      "year": "1976",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 200000,
+      "real_top_threshold": 1169493
+    },
+    {
+      "year": "1977",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 203200,
+      "real_top_threshold": 1115667
+    },
+    {
+      "year": "1978",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 203200,
+      "real_top_threshold": 1036567
+    },
+    {
+      "year": "1979",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 215400,
+      "real_top_threshold": 987648
+    },
+    {
+      "year": "1980",
+      "top_rate": 70.0,
+      "low_rate": 14.0,
+      "top_threshold": 215400,
+      "real_top_threshold": 869797
+    },
+    {
+      "year": "1981",
+      "top_rate": 69.12,
+      "low_rate": 14.0,
+      "top_threshold": 215400,
+      "real_top_threshold": 788326
+    },
+    {
+      "year": "1982",
+      "top_rate": 50.0,
+      "low_rate": 12.0,
+      "top_threshold": 85600,
+      "real_top_threshold": 295182
+    },
+    {
+      "year": "1983",
+      "top_rate": 50.0,
+      "low_rate": 11.0,
+      "top_threshold": 109400,
+      "real_top_threshold": 365512
+    },
+    {
+      "year": "1984",
+      "top_rate": 50.0,
+      "low_rate": 11.0,
+      "top_threshold": 162400,
+      "real_top_threshold": 520216
+    },
+    {
+      "year": "1985",
+      "top_rate": 50.0,
+      "low_rate": 11.0,
+      "top_threshold": 169020,
+      "real_top_threshold": 522882
+    },
+    {
+      "year": "1986",
+      "top_rate": 50.0,
+      "low_rate": 11.0,
+      "top_threshold": 175250,
+      "real_top_threshold": 532057
+    },
+    {
+      "year": "1987",
+      "top_rate": 38.5,
+      "low_rate": 11.0,
+      "top_threshold": 90000,
+      "real_top_threshold": 263580
+    },
+    {
+      "year": "1988",
+      "top_rate": 28.0,
+      "low_rate": 15.0,
+      "top_threshold": 29750,
+      "real_top_threshold": 83714
+    },
+    {
+      "year": "1989",
+      "top_rate": 28.0,
+      "low_rate": 15.0,
+      "top_threshold": 30950,
+      "real_top_threshold": 83081
+    },
+    {
+      "year": "1990",
+      "top_rate": 28.0,
+      "low_rate": 15.0,
+      "top_threshold": 32450,
+      "real_top_threshold": 82646
+    },
+    {
+      "year": "1991",
+      "top_rate": 31.0,
+      "low_rate": 15.0,
+      "top_threshold": 82150,
+      "real_top_threshold": 200725
+    },
+    {
+      "year": "1992",
+      "top_rate": 31.0,
+      "low_rate": 15.0,
+      "top_threshold": 86500,
+      "real_top_threshold": 205140
+    },
+    {
+      "year": "1993",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 250000,
+      "real_top_threshold": 575892
+    },
+    {
+      "year": "1994",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 250000,
+      "real_top_threshold": 561257
+    },
+    {
+      "year": "1995",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 256500,
+      "real_top_threshold": 560136
+    },
+    {
+      "year": "1996",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 263750,
+      "real_top_threshold": 559566
+    },
+    {
+      "year": "1997",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 271050,
+      "real_top_threshold": 561918
+    },
+    {
+      "year": "1998",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 278450,
+      "real_top_threshold": 568435
+    },
+    {
+      "year": "1999",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 283150,
+      "real_top_threshold": 565653
+    },
+    {
+      "year": "2000",
+      "top_rate": 39.6,
+      "low_rate": 15.0,
+      "top_threshold": 288350,
+      "real_top_threshold": 557224
+    },
+    {
+      "year": "2001",
+      "top_rate": 39.1,
+      "low_rate": 10.0,
+      "top_threshold": 297350,
+      "real_top_threshold": 558823
+    },
+    {
+      "year": "2002",
+      "top_rate": 38.6,
+      "low_rate": 10.0,
+      "top_threshold": 307050,
+      "real_top_threshold": 568044
+    },
+    {
+      "year": "2003",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 311950,
+      "real_top_threshold": 564299
+    },
+    {
+      "year": "2004",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 319100,
+      "real_top_threshold": 562181
+    },
+    {
+      "year": "2005",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 326450,
+      "real_top_threshold": 556258
+    },
+    {
+      "year": "2006",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 336550,
+      "real_top_threshold": 555546
+    },
+    {
+      "year": "2007",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 349700,
+      "real_top_threshold": 561243
+    },
+    {
+      "year": "2008",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 357700,
+      "real_top_threshold": 552858
+    },
+    {
+      "year": "2009",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 372950,
+      "real_top_threshold": 578485
+    },
+    {
+      "year": "2010",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 373650,
+      "real_top_threshold": 570219
+    },
+    {
+      "year": "2011",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 379150,
+      "real_top_threshold": 560905
+    },
+    {
+      "year": "2012",
+      "top_rate": 35.0,
+      "low_rate": 10.0,
+      "top_threshold": 388350,
+      "real_top_threshold": 562868
+    },
+    {
+      "year": "2013",
+      "top_rate": 39.6,
+      "low_rate": 10.0,
+      "top_threshold": 450000,
+      "real_top_threshold": 642806
+    },
+    {
+      "year": "2014",
+      "top_rate": 39.6,
+      "low_rate": 10.0,
+      "top_threshold": 457600,
+      "real_top_threshold": 643228
+    },
+    {
+      "year": "2015",
+      "top_rate": 39.6,
+      "low_rate": 10.0,
+      "top_threshold": 464850,
+      "real_top_threshold": 652645
+    },
+    {
+      "year": "2016",
+      "top_rate": 39.6,
+      "low_rate": 10.0,
+      "top_threshold": 466950,
+      "real_top_threshold": 647425
+    },
+    {
+      "year": "2017",
+      "top_rate": 39.6,
+      "low_rate": 10.0,
+      "top_threshold": 470700,
+      "real_top_threshold": 639013
+    },
+    {
+      "year": "2018",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 600000,
+      "real_top_threshold": 795126
+    },
+    {
+      "year": "2019",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 612350,
+      "real_top_threshold": 797048
+    },
+    {
+      "year": "2020",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 622050,
+      "real_top_threshold": 799808
+    },
+    {
+      "year": "2021",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 628300,
+      "real_top_threshold": 771595
+    },
+    {
+      "year": "2022",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 647850,
+      "real_top_threshold": 736651
+    },
+    {
+      "year": "2023",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 693750,
+      "real_top_threshold": 757655
+    },
+    {
+      "year": "2024",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 731200,
+      "real_top_threshold": 775676
+    },
+    {
+      "year": "2025",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 751600,
+      "real_top_threshold": 776875
+    },
+    {
+      "year": "2026",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 768700,
+      "real_top_threshold": 768700
+    },
+    {
+      "year": "2027",
+      "top_rate": 37.0,
+      "low_rate": 10.0,
+      "top_threshold": 793650,
+      "real_top_threshold": null
+    }
+  ]
 }
