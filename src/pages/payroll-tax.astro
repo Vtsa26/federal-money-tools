@@ -1,0 +1,617 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import payrollData from "../data/payroll_tax.json";
+
+type PayrollHistoryRow = {
+  year: string;
+  wage_base: number;
+  real_wage_base: number | null;
+  yoy_pct: number | null;
+  employee_oasdi_rate: number | null;
+  max_oasdi_employee: number | null;
+};
+
+type PayrollMeta = {
+  source_ssa: string;
+  source_rates: string;
+  source_cpi: string;
+  pulled: string;
+  start_year: string;
+  latest_year: string;
+  calculator_years: string[];
+  real_base_year: string;
+};
+
+type PayrollRules = {
+  oasdi_rate_employee: number;
+  oasdi_rate_employer: number;
+  medicare_rate_employee: number;
+  medicare_rate_employer: number;
+  addl_medicare_rate: number;
+  se_taxable_factor: number;
+  addl_medicare_thresholds: Record<string, number>;
+};
+
+const meta = payrollData.meta as PayrollMeta;
+const rules = payrollData.rules as PayrollRules;
+const history = payrollData.history as PayrollHistoryRow[];
+
+const historyDesc = [...history].reverse();
+const calcYearsDesc = [...meta.calculator_years].reverse();
+const defaultHistoryRows = historyDesc.filter((r) => Number(r.year) >= 2000);
+
+const capMap = Object.fromEntries(history.map((r) => [r.year, r.wage_base]));
+const row2026 = history.find((r) => r.year === "2026") ?? history[history.length - 2];
+const row2027 = history.find((r) => r.year === "2027") ?? history[history.length - 1];
+
+const defaultYear = capMap["2026"] ? "2026" : meta.latest_year;
+const defaultWages = 120000;
+const defaultCap = capMap[defaultYear] ?? row2026.wage_base;
+
+const initSsWages = Math.min(defaultWages, defaultCap);
+const initEmpSs = initSsWages * (rules.oasdi_rate_employee / 100);
+const initErSs = initSsWages * (rules.oasdi_rate_employer / 100);
+const initEmpMed = defaultWages * (rules.medicare_rate_employee / 100);
+const initErMed = defaultWages * (rules.medicare_rate_employer / 100);
+const initAddlMed = 0;
+const initEmpTotal = initEmpSs + initEmpMed + initAddlMed;
+const initErTotal = initErSs + initErMed;
+const initCombined = initEmpTotal + initErTotal;
+const initEffRate = (initEmpTotal / defaultWages) * 100;
+const initCapRoom = Math.max(0, defaultCap - defaultWages);
+---
+
+<BaseLayout
+  title="Social Security & FICA Payroll Tax Calculator (1937–2027) — Federal Ledger"
+  description="Calculate 2026 and 2027 Social Security (OASDI), Medicare, Additional Medicare surtax, and self-employment (SECA) payroll taxes, plus browse the 1937–2027 SSA wage cap history."
+>
+  <div class="space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Tool #10 &middot; SSA Wage Base ({meta.start_year}&ndash;{meta.latest_year}) &middot; Pulled {meta.pulled}
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Social Security &amp; FICA Payroll Tax Calculator
+      </h1>
+      <p class="text-base sm:text-lg max-w-2xl" style="color: var(--muted);">
+        Break down employee, employer, and self-employed (SECA) Social Security and Medicare taxes across 2013&ndash;{meta.latest_year}, estimate when high earners hit the annual OASDI cap, and explore {history.length} years of SSA wage base history.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--accent-soft); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          {row2026.year} Social Security Cap
+        </p>
+        <p class="text-3xl font-bold font-mono">${row2026.wage_base.toLocaleString("en-US")}</p>
+        <p class="text-xs" style="color: var(--muted);">
+          Max employee OASDI tax: ${row2026.max_oasdi_employee !== null ? row2026.max_oasdi_employee.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : "—"} (6.2%).
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          {row2027.year} Social Security Cap
+        </p>
+        <p class="text-3xl font-bold font-mono">${row2027.wage_base.toLocaleString("en-US")}</p>
+        <p class="text-xs" style="color: var(--muted);">
+          {row2027.yoy_pct !== null ? `+${row2027.yoy_pct.toFixed(2)}% YoY` : ""} &middot; Max employee OASDI: ${row2027.max_oasdi_employee !== null ? row2027.max_oasdi_employee.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : "—"}.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          Statutory FICA / SECA Rates
+        </p>
+        <p class="text-3xl font-bold font-mono">7.65% / 15.3%</p>
+        <p class="text-xs" style="color: var(--muted);">
+          6.2% OASDI + 1.45% Medicare each for worker &amp; employer; +0.9% Medicare surtax above threshold.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="fica-calc"
+      data-caps={JSON.stringify(capMap)}
+      data-rules={JSON.stringify(rules)}
+      class="p-6 rounded-lg border space-y-5"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">FICA &amp; Self-Employment Tax Calculator (2013&ndash;{meta.latest_year})</h2>
+          <p id="fica-note" class="text-xs" style="color: var(--muted);">
+            W-2 employees split 15.3% evenly with their employer; self-employed filers pay both halves on 92.35% of net earnings.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+          <button type="button" class="fica-preset px-2 py-1 rounded border cursor-pointer" data-inc="60000" style="border-color: var(--rule);">$60k</button>
+          <button type="button" class="fica-preset px-2 py-1 rounded border cursor-pointer" data-inc="120000" style="border-color: var(--rule);">$120k</button>
+          <button type="button" class="fica-preset px-2 py-1 rounded border cursor-pointer" data-inc="200000" style="border-color: var(--rule);">$200k</button>
+          <button type="button" class="fica-preset px-2 py-1 rounded border cursor-pointer" data-inc="300000" style="border-color: var(--rule);">$300k</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-4 gap-4 items-end">
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Tax Year</span>
+          <select
+            id="fica-year"
+            class="w-full px-3 py-2 rounded border font-mono text-sm"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          >
+            {calcYearsDesc.map((yr) => (
+              <option value={yr} selected={yr === defaultYear}>
+                {yr}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Worker Type</span>
+          <select
+            id="fica-worker"
+            class="w-full px-3 py-2 rounded border font-mono text-sm"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          >
+            <option value="w2" selected>W-2 Employee</option>
+            <option value="se">Self-Employed (1099)</option>
+          </select>
+        </label>
+
+        <label class="block space-y-1">
+          <span class="text-xs font-mono uppercase" style="color: var(--muted);">Filing Status</span>
+          <select
+            id="fica-status"
+            class="w-full px-3 py-2 rounded border font-mono text-sm"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          >
+            <option value="single" selected>Single ($200k surtax)</option>
+            <option value="mfj">Married Joint ($250k)</option>
+            <option value="hoh">Head of Household ($200k)</option>
+            <option value="mfs">Married Sep. ($125k)</option>
+          </select>
+        </label>
+
+        <label class="block space-y-1">
+          <span id="fica-inc-label" class="text-xs font-mono uppercase" style="color: var(--muted);">Annual Wages ($)</span>
+          <input
+            id="fica-income"
+            type="number"
+            min="0"
+            step="1000"
+            value={defaultWages}
+            class="w-full px-3 py-2 rounded border font-mono text-sm"
+            style="background: var(--bg); border-color: var(--rule); color: var(--fg);"
+          />
+        </label>
+      </div>
+
+      <div class="grid sm:grid-cols-4 gap-4">
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p id="fica-you-label" class="text-xs font-mono uppercase" style="color: var(--muted);">Your FICA Tax</p>
+          <p id="fica-you-out" class="text-2xl font-bold font-mono" style="color: var(--accent);">
+            ${initEmpTotal.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+          </p>
+          <p id="fica-you-sub" class="text-xs font-mono" style="color: var(--muted);">
+            ${(initEmpTotal / 12).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })}/mo average
+          </p>
+        </div>
+
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Effective Payroll Rate</p>
+          <p id="fica-eff-out" class="text-2xl font-bold font-mono">
+            {initEffRate.toFixed(2)}%
+          </p>
+          <p id="fica-marg-sub" class="text-xs font-mono" style="color: var(--muted);">
+            Marginal rate on next $1: 7.65%
+          </p>
+        </div>
+
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p id="fica-side-label" class="text-xs font-mono uppercase" style="color: var(--muted);">Employer Match</p>
+          <p id="fica-side-out" class="text-2xl font-bold font-mono">
+            ${initErTotal.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+          </p>
+          <p id="fica-side-sub" class="text-xs font-mono" style="color: var(--muted);">
+            Combined to Treasury: ${initCombined.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })}
+          </p>
+        </div>
+
+        <div class="p-4 rounded border space-y-1" style="background: var(--bg); border-color: var(--rule);">
+          <p class="text-xs font-mono uppercase" style="color: var(--muted);">Social Security Cap</p>
+          <p id="fica-cap-out" class="text-2xl font-bold font-mono">
+            Under Cap
+          </p>
+          <p id="fica-cap-sub" class="text-xs font-mono" style="color: var(--muted);">
+            ${initCapRoom.toLocaleString("en-US")} below ${defaultYear} cap
+          </p>
+        </div>
+      </div>
+
+      <div class="p-3 rounded border text-xs font-mono flex flex-wrap items-center justify-between gap-2" style="background: var(--bg); border-color: var(--rule); color: var(--muted);">
+        <span id="fica-insight">
+          Every dollar up to ${defaultCap.toLocaleString("en-US")} pays 6.2% Social Security + 1.45% Medicare; wages above the cap pay Medicare only.
+        </span>
+        <a href="/tax-brackets" class="underline" style="color: var(--accent);">
+          Estimate federal income tax &rarr;
+        </a>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Payroll Component</th>
+              <th class="py-2 pr-4">Taxable Base</th>
+              <th class="py-2 pr-4">You Pay</th>
+              <th class="py-2 pr-4">Employer Pays</th>
+              <th class="py-2 text-right">Total to Treasury</th>
+            </tr>
+          </thead>
+          <tbody id="fica-tbody">
+            <tr class="border-b" style="border-color: var(--rule);">
+              <td class="py-2 pr-4 font-mono">Social Security (OASDI, 6.2% each)</td>
+              <td class="py-2 pr-4 font-mono">${initSsWages.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 pr-4 font-mono">${initEmpSs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 pr-4 font-mono">${initErSs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 font-mono text-right">${(initEmpSs + initErSs).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+            </tr>
+            <tr class="border-b" style="border-color: var(--rule);">
+              <td class="py-2 pr-4 font-mono">Medicare Base (HI, 1.45% each)</td>
+              <td class="py-2 pr-4 font-mono">${defaultWages.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 pr-4 font-mono">${initEmpMed.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 pr-4 font-mono">${initErMed.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 font-mono text-right">${(initEmpMed + initErMed).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+            </tr>
+            <tr class="border-b" style="border-color: var(--rule); opacity: 0.55;">
+              <td class="py-2 pr-4 font-mono">Additional Medicare Surtax (0.9%)</td>
+              <td class="py-2 pr-4 font-mono">$0.00</td>
+              <td class="py-2 pr-4 font-mono">$0.00</td>
+              <td class="py-2 pr-4 font-mono">$0.00</td>
+              <td class="py-2 font-mono text-right">$0.00</td>
+            </tr>
+            <tr class="border-b font-semibold" style="border-color: var(--rule);">
+              <td class="py-2 pr-4 font-mono">Total Payroll Taxes</td>
+              <td class="py-2 pr-4 font-mono">—</td>
+              <td class="py-2 pr-4 font-mono">${initEmpTotal.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 pr-4 font-mono">${initErTotal.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+              <td class="py-2 font-mono text-right">${initCombined.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs leading-relaxed" style="color: var(--muted);">
+        Self-employment mode follows IRS Schedule SE (tax applied to 92.35% of net self-employment earnings; half of the 12.4% + 2.9% portion is deductible when computing AGI). Additional Medicare Tax thresholds ($200k Single/HoH, $250k MFJ, $125k MFS) are not indexed for inflation by statute. Source: {meta.source_rates}.
+      </p>
+    </section>
+
+    <section
+      id="fica-history"
+      data-history={JSON.stringify(historyDesc)}
+      class="p-6 rounded-lg border space-y-4"
+      style="background: var(--card); border-color: var(--rule);"
+    >
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-semibold text-base">
+            Historical Social Security Taxable Wage Base ({meta.start_year}&ndash;{meta.latest_year})
+          </h2>
+          <p class="text-xs" style="color: var(--muted);">
+            {history.length} years of SSA OASDI Contribution and Benefit Base caps, adjusted to {meta.real_base_year} dollars via BLS CPI-U.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 text-xs font-mono">
+          <button type="button" class="cap-era-btn px-2 py-1 rounded border cursor-pointer" data-min="2000" data-max="2030" style="border-color: var(--accent); color: var(--accent);">2000&ndash;{meta.latest_year}</button>
+          <button type="button" class="cap-era-btn px-2 py-1 rounded border cursor-pointer" data-min="1970" data-max="1999" style="border-color: var(--rule);">1970&ndash;1999</button>
+          <button type="button" class="cap-era-btn px-2 py-1 rounded border cursor-pointer" data-min="1937" data-max="1969" style="border-color: var(--rule);">1937&ndash;1969</button>
+          <button type="button" class="cap-era-btn px-2 py-1 rounded border cursor-pointer" data-min="1937" data-max="2030" style="border-color: var(--rule);">All {history.length} Yrs</button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted);">
+              <th class="py-2 pr-4">Year</th>
+              <th class="py-2 pr-4">Wage Cap (Nominal)</th>
+              <th class="py-2 pr-4">Cap ({meta.real_base_year} Dollars)</th>
+              <th class="py-2 pr-4">YoY Change</th>
+              <th class="py-2 text-right">Max Employee OASDI</th>
+            </tr>
+          </thead>
+          <tbody id="cap-history-tbody">
+            {defaultHistoryRows.map((row) => (
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">{row.year}</td>
+                <td class="py-2 pr-4 font-mono font-semibold">${row.wage_base.toLocaleString("en-US")}</td>
+                <td class="py-2 pr-4 font-mono">
+                  {row.real_wage_base !== null ? `$${row.real_wage_base.toLocaleString("en-US")}` : "—"}
+                </td>
+                <td class="py-2 pr-4 font-mono">
+                  {row.yoy_pct !== null ? `${row.yoy_pct >= 0 ? "+" : ""}${row.yoy_pct.toFixed(2)}%` : "—"}
+                </td>
+                <td class="py-2 font-mono text-right">
+                  {row.max_oasdi_employee !== null
+                    ? `$${row.max_oasdi_employee.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+                    : "—"}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs leading-relaxed" style="color: var(--muted);">
+        Sources: {meta.source_ssa}. Inflation adjustment: {meta.source_cpi}. Employee OASDI rate has been 6.2% since 1990 (temporarily 4.2% in 2011&ndash;2012).
+      </p>
+    </section>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const root = document.getElementById("fica-calc");
+      const yearEl = document.getElementById("fica-year");
+      const workerEl = document.getElementById("fica-worker");
+      const statusEl = document.getElementById("fica-status");
+      const incomeEl = document.getElementById("fica-income");
+      const incLabel = document.getElementById("fica-inc-label");
+      const noteEl = document.getElementById("fica-note");
+
+      const youLabel = document.getElementById("fica-you-label");
+      const youOut = document.getElementById("fica-you-out");
+      const youSub = document.getElementById("fica-you-sub");
+      const effOut = document.getElementById("fica-eff-out");
+      const margSub = document.getElementById("fica-marg-sub");
+      const sideLabel = document.getElementById("fica-side-label");
+      const sideOut = document.getElementById("fica-side-out");
+      const sideSub = document.getElementById("fica-side-sub");
+      const capOut = document.getElementById("fica-cap-out");
+      const capSub = document.getElementById("fica-cap-sub");
+      const insightEl = document.getElementById("fica-insight");
+      const tbody = document.getElementById("fica-tbody");
+      const presets = document.querySelectorAll(".fica-preset");
+
+      function fmtMoney(v, decimals) {
+        const d = typeof decimals === "number" ? decimals : 2;
+        return "$" + v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+      }
+
+      function makeCell(text, extraClass) {
+        const td = document.createElement("td");
+        td.className = "py-2 font-mono " + (extraClass || "pr-4");
+        td.textContent = text;
+        return td;
+      }
+
+      function estimateCapDate(yearStr, cap, basis) {
+        const yr = Number(yearStr) || 2026;
+        const fraction = cap / basis;
+        const dayOfYear = Math.min(365, Math.max(1, Math.ceil(fraction * 365)));
+        const dt = new Date(Date.UTC(yr, 0, dayOfYear));
+        return dt.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+      }
+
+      if (root && yearEl && workerEl && statusEl && incomeEl && tbody) {
+        const caps = JSON.parse(root.dataset.caps || "{}");
+        const rules = JSON.parse(root.dataset.rules || "{}");
+
+        function updateFica() {
+          const yr = yearEl.value;
+          const worker = workerEl.value;
+          const status = statusEl.value;
+          const gross = Math.max(0, Number(incomeEl.value) || 0);
+          const cap = Number(caps[yr]) || 184500;
+          const addlThresh = (rules.addl_medicare_thresholds && rules.addl_medicare_thresholds[status]) || 200000;
+          const seFactor = Number(rules.se_taxable_factor) || 0.9235;
+          const isSe = worker === "se";
+
+          if (incLabel) {
+            incLabel.textContent = isSe ? "Net SE Earnings ($)" : "Annual Wages ($)";
+          }
+
+          const taxableBase = isSe ? gross * seFactor : gross;
+          const ssTaxable = Math.min(taxableBase, cap);
+          const addlTaxable = Math.max(0, taxableBase - addlThresh);
+
+          let youSs = 0;
+          let erSs = 0;
+          let youMed = 0;
+          let erMed = 0;
+          const youAddl = addlTaxable * (rules.addl_medicare_rate / 100);
+
+          if (isSe) {
+            youSs = ssTaxable * ((rules.oasdi_rate_employee + rules.oasdi_rate_employer) / 100);
+            youMed = taxableBase * ((rules.medicare_rate_employee + rules.medicare_rate_employer) / 100);
+          } else {
+            youSs = ssTaxable * (rules.oasdi_rate_employee / 100);
+            erSs = ssTaxable * (rules.oasdi_rate_employer / 100);
+            youMed = taxableBase * (rules.medicare_rate_employee / 100);
+            erMed = taxableBase * (rules.medicare_rate_employer / 100);
+          }
+
+          const youTotal = youSs + youMed + youAddl;
+          const erTotal = erSs + erMed;
+          const combined = youTotal + erTotal;
+          const effRate = gross > 0 ? (youTotal / gross) * 100 : 0;
+
+          // Marginal payroll rate on the next $1 of gross wages / net SE earnings
+          const underCap = taxableBase < cap;
+          const overSurtax = taxableBase >= addlThresh;
+          let marginalRate = 0;
+          if (isSe) {
+            const baseMarginal = (underCap ? 12.4 : 0) + 2.9 + (overSurtax ? 0.9 : 0);
+            marginalRate = baseMarginal * seFactor;
+          } else {
+            marginalRate = (underCap ? 6.2 : 0) + 1.45 + (overSurtax ? 0.9 : 0);
+          }
+
+          if (youLabel) youLabel.textContent = isSe ? "Self-Employment Tax" : "Your FICA Tax";
+          if (youOut) youOut.textContent = fmtMoney(youTotal, 2);
+          if (youSub) youSub.textContent = fmtMoney(youTotal / 12, 0) + "/mo average";
+          if (effOut) effOut.textContent = effRate.toFixed(2) + "%";
+          if (margSub) margSub.textContent = "Marginal rate on next $1: " + marginalRate.toFixed(2) + "%";
+
+          if (isSe) {
+            const dedHalf = 0.5 * (youSs + youMed);
+            if (sideLabel) sideLabel.textContent = "Deductible Half (AGI)";
+            if (sideOut) sideOut.textContent = fmtMoney(dedHalf, 2);
+            if (sideSub) sideSub.textContent = "92.35% SE base: " + fmtMoney(taxableBase, 0);
+          } else {
+            if (sideLabel) sideLabel.textContent = "Employer Match";
+            if (sideOut) sideOut.textContent = fmtMoney(erTotal, 2);
+            if (sideSub) sideSub.textContent = "Combined to Treasury: " + fmtMoney(combined, 0);
+          }
+
+          if (taxableBase > cap) {
+            const capDate = estimateCapDate(yr, cap, taxableBase);
+            if (capOut) capOut.textContent = "Cap Reached";
+            if (capSub) capSub.textContent = isSe ? "Capped at " + fmtMoney(cap, 0) + " SE base" : "Est. hit ~" + capDate + " (even pay)";
+          } else {
+            const room = Math.max(0, cap - taxableBase);
+            if (capOut) capOut.textContent = "Under Cap";
+            if (capSub) capSub.textContent = fmtMoney(room, 0) + " below " + yr + " cap";
+          }
+
+          if (insightEl) {
+            if (taxableBase > cap && !isSe) {
+              const capDate = estimateCapDate(yr, cap, taxableBase);
+              insightEl.textContent =
+                "At " + fmtMoney(gross, 0) + " in " + yr + ", Social Security withholding stops around " + capDate +
+                " (raising take-home pay by 6.2% per paycheck" +
+                (taxableBase > addlThresh ? ", offset by +0.9% Additional Medicare above " + fmtMoney(addlThresh, 0) : "") +
+                ").";
+            } else if (isSe) {
+              insightEl.textContent =
+                "Schedule SE applies 15.3% to 92.35% of net earnings (" + fmtMoney(taxableBase, 0) +
+                "), with the 12.4% Social Security portion capped at " + fmtMoney(cap, 0) + ".";
+            } else {
+              insightEl.textContent =
+                "Every dollar up to " + fmtMoney(cap, 0) + " pays 6.2% Social Security + 1.45% Medicare; wages above the cap pay Medicare only.";
+            }
+          }
+
+          if (noteEl) {
+            noteEl.textContent = isSe
+              ? "Schedule SE mode: 12.4% Social Security (up to " + fmtMoney(cap, 0) + ") + 2.9% Medicare on 92.35% of net earnings, plus 0.9% above " + fmtMoney(addlThresh, 0) + "."
+              : "W-2 mode: employee & employer each pay 6.2% Social Security (up to " + fmtMoney(cap, 0) + ") + 1.45% Medicare; employee pays +0.9% above " + fmtMoney(addlThresh, 0) + ".";
+          }
+
+          const rows = [
+            {
+              label: isSe ? "Social Security (OASDI, 12.4% SECA)" : "Social Security (OASDI, 6.2% each)",
+              base: fmtMoney(ssTaxable, 2),
+              you: fmtMoney(youSs, 2),
+              er: fmtMoney(erSs, 2),
+              tot: fmtMoney(youSs + erSs, 2),
+              dim: ssTaxable <= 0,
+              bold: false,
+            },
+            {
+              label: isSe ? "Medicare Base (HI, 2.9% SECA)" : "Medicare Base (HI, 1.45% each)",
+              base: fmtMoney(taxableBase, 2),
+              you: fmtMoney(youMed, 2),
+              er: fmtMoney(erMed, 2),
+              tot: fmtMoney(youMed + erMed, 2),
+              dim: taxableBase <= 0,
+              bold: false,
+            },
+            {
+              label: "Additional Medicare Surtax (0.9%)",
+              base: fmtMoney(addlTaxable, 2),
+              you: fmtMoney(youAddl, 2),
+              er: fmtMoney(0, 2),
+              tot: fmtMoney(youAddl, 2),
+              dim: addlTaxable <= 0,
+              bold: false,
+            },
+            {
+              label: isSe ? "Total Self-Employment Tax" : "Total Payroll Taxes",
+              base: "—",
+              you: fmtMoney(youTotal, 2),
+              er: fmtMoney(erTotal, 2),
+              tot: fmtMoney(combined, 2),
+              dim: false,
+              bold: true,
+            },
+          ];
+
+          tbody.innerHTML = "";
+          rows.forEach(function (r) {
+            const tr = document.createElement("tr");
+            tr.className = r.bold ? "border-b font-semibold" : "border-b";
+            tr.style.borderColor = "var(--rule)";
+            if (r.dim) tr.style.opacity = "0.55";
+
+            tr.appendChild(makeCell(r.label, "pr-4"));
+            tr.appendChild(makeCell(r.base, "pr-4"));
+            tr.appendChild(makeCell(r.you, "pr-4"));
+            tr.appendChild(makeCell(r.er, "pr-4"));
+            tr.appendChild(makeCell(r.tot, "text-right"));
+            tbody.appendChild(tr);
+          });
+        }
+
+        yearEl.addEventListener("change", updateFica);
+        workerEl.addEventListener("change", updateFica);
+        statusEl.addEventListener("change", updateFica);
+        incomeEl.addEventListener("input", updateFica);
+
+        presets.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            if (btn.dataset.inc) incomeEl.value = btn.dataset.inc;
+            updateFica();
+          });
+        });
+      }
+
+      const histSection = document.getElementById("fica-history");
+      const histBody = document.getElementById("cap-history-tbody");
+      const eraBtns = document.querySelectorAll(".cap-era-btn");
+
+      if (histSection && histBody && eraBtns.length) {
+        const historyRows = JSON.parse(histSection.dataset.history || "[]");
+
+        function renderHistory(minYr, maxYr) {
+          histBody.innerHTML = "";
+          historyRows.forEach(function (row) {
+            const y = Number(row.year);
+            if (y < minYr || y > maxYr) return;
+
+            const tr = document.createElement("tr");
+            tr.className = "border-b";
+            tr.style.borderColor = "var(--rule)";
+
+            const nomStr = fmtMoney(row.wage_base, 0);
+            const realStr = row.real_wage_base !== null ? fmtMoney(row.real_wage_base, 0) : "—";
+            const yoyStr = row.yoy_pct !== null ? (row.yoy_pct >= 0 ? "+" : "") + row.yoy_pct.toFixed(2) + "%" : "—";
+            const maxStr = row.max_oasdi_employee !== null ? fmtMoney(row.max_oasdi_employee, 2) : "—";
+
+            tr.appendChild(makeCell(row.year, "pr-4"));
+            tr.appendChild(makeCell(nomStr, "pr-4 font-semibold"));
+            tr.appendChild(makeCell(realStr, "pr-4"));
+            tr.appendChild(makeCell(yoyStr, "pr-4"));
+            tr.appendChild(makeCell(maxStr, "text-right"));
+            histBody.appendChild(tr);
+          });
+        }
+
+        eraBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            eraBtns.forEach(function (b) {
+              b.style.borderColor = "var(--rule)";
+              b.style.color = "inherit";
+            });
+            btn.style.borderColor = "var(--accent)";
+            btn.style.color = "var(--accent)";
+            renderHistory(Number(btn.dataset.min), Number(btn.dataset.max));
+          });
+        });
+      }
+    })();
+  </script>
+</BaseLayout>
