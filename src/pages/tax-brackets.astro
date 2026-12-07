@@ -471,4 +471,85 @@ const initSince2018 = init2018.totalTax - init2026.totalTax;
           const diffCmp = res.totalTax - rCmp.totalTax;
           const diff18 = r18.totalTax - res.totalTax;
           const cmpDir = diffCmp >= 0 ? "less" : "more";
-          const dir18 = diff18 >=
+          const dir18 = diff18 >= 0 ? "less" : "more";
+          outYoy.textContent =
+            `Bracket indexing: same income pays ${fmtMoney(Math.abs(diffCmp))} ${cmpDir} in ${compareYear}` +
+            (yr !== "2018"
+              ? `, and ${fmtMoney(Math.abs(diff18))} ${dir18} than in 2018 (${fmtMoney(r18.totalTax)}).`
+              : ".");
+        }
+
+        tbody.innerHTML = res.rows
+          .map((r) => {
+            const rangeStr = `${fmtMoney(r.min, 0)} – ${r.max !== null ? fmtMoney(r.max, 0) : "and up"}`;
+            const activeStyle = r.inBracket > 0 ? "" : "opacity: 0.55;";
+            return `
+              <tr class="border-b" style="border-color: var(--rule); ${activeStyle}">
+                <td class="py-2 pr-4 font-mono font-semibold">${r.rate}%</td>
+                <td class="py-2 pr-4 font-mono">${rangeStr}</td>
+                <td class="py-2 pr-4 font-mono">${fmtMoney(r.inBracket)}</td>
+                <td class="py-2 font-mono text-right">${fmtMoney(r.owed)}</td>
+              </tr>
+            `;
+          })
+          .join("");
+      }
+
+      yearEl.addEventListener("change", updateTax);
+      statusEl.addEventListener("change", updateTax);
+      incomeEl.addEventListener("input", updateTax);
+      dedEl.addEventListener("input", updateTax);
+
+      presets.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (btn.dataset.inc) incomeEl.value = btn.dataset.inc;
+          updateTax();
+        });
+      });
+    }
+
+    const histSection = document.getElementById("tax-history");
+    const histBody = document.getElementById("history-tbody");
+    const eraBtns = document.querySelectorAll(".era-btn");
+
+    if (histSection && histBody && eraBtns.length) {
+      const historyRows = JSON.parse(histSection.dataset.history || "[]");
+
+      function renderHistory(minYr, maxYr) {
+        const filtered = historyRows.filter((r) => {
+          const y = Number(r.year);
+          return y >= minYr && y <= maxYr;
+        });
+
+        histBody.innerHTML = filtered
+          .map((row) => {
+            const lowStr = row.low_rate !== null ? `${row.low_rate.toFixed(1)}%` : "—";
+            const nomStr = row.top_threshold !== null ? fmtMoney(row.top_threshold, 0) : "—";
+            const realStr = row.real_top_threshold !== null ? fmtMoney(row.real_top_threshold, 0) : "—";
+            return `
+              <tr class="border-b" style="border-color: var(--rule);">
+                <td class="py-2 pr-4 font-mono">${row.year}</td>
+                <td class="py-2 pr-4 font-mono">${lowStr}</td>
+                <td class="py-2 pr-4 font-mono font-semibold">${row.top_rate.toFixed(1)}%</td>
+                <td class="py-2 pr-4 font-mono">${nomStr}</td>
+                <td class="py-2 font-mono text-right">${realStr}</td>
+              </tr>
+            `;
+          })
+          .join("");
+      }
+
+      eraBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          eraBtns.forEach((b) => {
+            b.style.borderColor = "var(--rule)";
+            b.style.color = "inherit";
+          });
+          btn.style.borderColor = "var(--accent)";
+          btn.style.color = "var(--accent)";
+          renderHistory(Number(btn.dataset.min), Number(btn.dataset.max));
+        });
+      });
+    }
+  </script>
+</BaseLayout>
