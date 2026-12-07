@@ -2,11 +2,58 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Terms of Use — Federal Ledger" description="Terms of use for Federal Ledger.">
-  <article class="space-y-4 max-w-2xl">
-    <h1 class="text-3xl font-semibold">Terms of Use</h1>
-    <p>
-      Figures on this site are provided for informational and reference purposes only based on cited public data vintages. Nothing on this site constitutes financial, legal, or policy advice.
-    </p>
+<BaseLayout
+  title="Terms of Use — Federal Ledger"
+  description="Terms of use, educational disclaimer, and data attribution notice for Federal Ledger."
+>
+  <article class="space-y-8 max-w-3xl">
+    <header class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Effective Date: December 2026
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Terms of Use
+      </h1>
+      <p class="text-base leading-relaxed" style="color: var(--muted);">
+        By accessing or using Federal Ledger, you agree to the terms and disclaimers outlined below.
+      </p>
+    </header>
+
+    <section class="space-y-6 text-sm leading-relaxed" style="color: var(--ink);">
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">1. Educational &amp; Reference Use Only</h2>
+        <p style="color: var(--muted);">
+          All calculators, tables, historical series, and explanations on Federal Ledger are provided strictly for informational, educational, and general reference purposes. Nothing on this site constitutes financial, tax, accounting, legal, investment, or public-policy advice. Always verify critical tax filings or financial decisions against official IRS, SSA, or Treasury publications or consult a qualified professional.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">2. No Government Affiliation</h2>
+        <p style="color: var(--muted);">
+          Federal Ledger is an independent publication. It is not endorsed by, sponsored by, or affiliated with the U.S. Department of the Treasury, the Internal Revenue Service (IRS), the Social Security Administration (SSA), the Bureau of Labor Statistics (BLS), the Bureau of Economic Analysis (BEA), or the Federal Reserve System.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">3. Data Revisions &amp; Accuracy</h2>
+        <p style="color: var(--muted);">
+          We pull data programmatically from primary U.S. government sources and label each tool with its source and pull date. However, federal agencies routinely revise historical GDP, budget, and CPI figures, and statutory tax rules can change through legislation. All content is provided "as is" without warranties of completeness, timeliness, or fitness for a particular purpose.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">4. Limitation of Liability</h2>
+        <p style="color: var(--muted);">
+          To the fullest extent permitted by law, Federal Ledger and its author shall not be liable for any direct, indirect, incidental, or consequential damages arising from your use of, or reliance upon, any calculation, dataset, or analysis presented on this website.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">5. Attribution &amp; Open Public Data</h2>
+        <p style="color: var(--muted);">
+          Underlying U.S. federal statistical datasets remain in the public domain as published by their respective agencies. Original calculator code, presentation, and explanatory prose on Federal Ledger may be quoted for academic, journalistic, or educational use with clear attribution and a link to the relevant page.
+        </p>
+      </div>
+    </section>
   </article>
 </BaseLayout>

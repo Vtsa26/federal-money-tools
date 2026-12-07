@@ -1,18 +1,191 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+type ToolDoc = {
+  num: string;
+  href: string;
+  name: string;
+  sources: string;
+  cadence: string;
+  formula: string;
+};
+
+const tools: ToolDoc[] = [
+  {
+    num: "01",
+    href: "/debt-to-gdp",
+    name: "U.S. Debt-to-GDP Ratio",
+    sources: "FRED / BEA & U.S. Treasury (GFDEGDQ188S, FYGFGDQ188S, GFDEBTN, GDP)",
+    cadence: "Quarterly releases; checked every weekday",
+    formula: "Debt Ratio = Total Public Debt / Nominal GDP; 10-year trajectory uses b(t+1) = b(t) / (1 + g) + d",
+  },
+  {
+    num: "02",
+    href: "/",
+    name: "National Debt per Household",
+    sources: "U.S. Treasury Fiscal Data (Debt to the Penny) & Census / FRED (TTLHH)",
+    cadence: "Daily Treasury statements; pulled every weekday",
+    formula: "Debt per Household = Gross Federal Debt / Total U.S. Households (editable benchmark)",
+  },
+  {
+    num: "03",
+    href: "/spending",
+    name: "Federal Spending & Taxpayer Receipt",
+    sources: "U.S. Treasury Monthly Treasury Statement (MTS) & OMB Budget Functions",
+    cadence: "Fiscal-year & monthly Treasury updates",
+    formula: "Category Allocation = User Tax Input × (Category Outlays / Total Net Outlays)",
+  },
+  {
+    num: "04",
+    href: "/interest",
+    name: "Interest on the National Debt",
+    sources: "U.S. Bureau of Economic Analysis (NIPA) via FRED (A091RC1Q027SBEA)",
+    cadence: "Quarterly seasonally adjusted annual rate (SAAR)",
+    formula: "Annualized gross federal government interest payments across Treasury securities",
+  },
+  {
+    num: "05",
+    href: "/inflation",
+    name: "U.S. Inflation Calculator (CPI-U)",
+    sources: "U.S. Bureau of Labor Statistics via FRED (CPIAUCNS, 1913–present)",
+    cadence: "Monthly BLS release; pulled every weekday",
+    formula: "Adjusted Value = Amount × (CPI_target_year / CPI_start_year), using annual averages",
+  },
+  {
+    num: "06",
+    href: "/defense",
+    name: "Defense Spending Share",
+    sources: "OMB Historical Tables & BEA via FRED",
+    cadence: "Annual fiscal-year and quarterly macro updates",
+    formula: "Defense Share = National Defense Outlays / Nominal GDP (and / Total Federal Outlays)",
+  },
+  {
+    num: "07",
+    href: "/deficit",
+    name: "Federal Deficit & Surplus History",
+    sources: "OMB / Treasury via FRED (FYFSD, FYFR, FYONET, FYFSGDA188S) & BLS (CPIAUCNS)",
+    cadence: "Annual fiscal-year records (FY 1901–present)",
+    formula: "Balance = Receipts − Outlays; Real Balance = Nominal Balance × (CPI_base / CPI_year)",
+  },
+  {
+    num: "08",
+    href: "/minimum-wage",
+    name: "Inflation-Adjusted Minimum Wage",
+    sources: "U.S. Department of Labor (FLSA statutory rates, 1938–present) & BLS (CPIAUCNS)",
+    cadence: "Statutory changes; CPI purchasing power refreshed monthly",
+    formula: "Real Minimum Wage = Statutory Hourly Rate × (CPI_latest / CPI_year)",
+  },
+  {
+    num: "09",
+    href: "/tax-brackets",
+    name: "Federal Income Tax Brackets & Historical Rates",
+    sources: "IRS Rev. Proc. 2018-18 through 2026-35; IRS SOI via FRED (IITTRHB, IITTRLB, IITTIHB, 1913–2018)",
+    cadence: "Updated annually upon IRS Revenue Procedure release",
+    formula: "Taxable Income = max(0, Gross − Deduction); Tax = Σ(Bracket Slice × Statutory Rate)",
+  },
+  {
+    num: "10",
+    href: "/payroll-tax",
+    name: "Social Security & FICA Payroll Tax Calculator",
+    sources: "SSA OASDI Contribution & Benefit Base (1937–2027); IRC §§ 3101, 3111, 1401; BLS (CPIAUCNS)",
+    cadence: "Updated annually upon October SSA wage-base announcement",
+    formula: "W-2: 6.2% OASDI (up to cap) + 1.45% HI + 0.9% surtax; SECA applies 15.3% to 92.35% of net earnings",
+  },
+];
 ---
 
 <BaseLayout
-  title="Methodology — Federal Ledger"
-  description="Data sources, formulas, vintage tracking, and definition notes."
+  title="Methodology & Data Sources — Federal Ledger"
+  description="Primary federal data sources, formulas, accounting definitions, and automated refresh schedules behind all 10 Federal Ledger calculators."
 >
-  <article class="space-y-4 max-w-2xl">
-    <h1 class="text-3xl font-semibold">Methodology</h1>
-    <p>
-      Scripts in <code>pipeline/</code> fetch official datasets and write versioned JSON files into <code>src/data/</code> at build time so static pages render with zero runtime API calls.
-    </p>
-    <p>
-      <strong>Gross Debt vs. Debt Held by the Public:</strong> Gross federal debt includes both debt held by the public and intragovernmental holdings. Both figures are shown with their record date and pull date so definitions remain transparent.
-    </p>
-  </article>
+  <div class="space-y-10">
+    <section class="space-y-3 max-w-3xl">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Documentation &middot; Provenance &amp; Accounting Standards
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Methodology &amp; Data Sources
+      </h1>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--muted);">
+        Every figure on Federal Ledger is computed programmatically from primary U.S. government releases—never hand-typed from secondary summaries. Each tool stamps the underlying source series, observation period, and pull date directly onto the page.
+      </p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-semibold tracking-tight">Tool-by-Tool Source Registry</h2>
+      <div class="overflow-x-auto rounded-lg border" style="background: var(--card); border-color: var(--rule);">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b text-xs uppercase font-mono" style="border-color: var(--rule); color: var(--muted); background: var(--paper);">
+              <th class="py-3 px-4">Tool</th>
+              <th class="py-3 px-4">Primary Sources</th>
+              <th class="py-3 px-4">Core Formula / Method</th>
+              <th class="py-3 px-4">Cadence</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tools.map((t) => (
+              <tr class="border-b last:border-b-0 align-top" style="border-color: var(--rule);">
+                <td class="py-3 px-4 whitespace-nowrap">
+                  <a href={t.href} class="font-semibold hover:underline" style="color: var(--accent);">
+                    #{t.num} {t.name}
+                  </a>
+                </td>
+                <td class="py-3 px-4 text-xs leading-relaxed" style="color: var(--ink);">{t.sources}</td>
+                <td class="py-3 px-4 text-xs font-mono leading-relaxed" style="color: var(--muted);">{t.formula}</td>
+                <td class="py-3 px-4 text-xs leading-relaxed whitespace-nowrap" style="color: var(--muted);">{t.cadence}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-2xl font-semibold tracking-tight">Key Accounting Distinctions</h2>
+      <p class="text-sm max-w-3xl leading-relaxed" style="color: var(--muted);">
+        Federal fiscal figures often appear to disagree across news outlets because agencies measure different accounting concepts. Federal Ledger explicitly labels which concept each tool uses:
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+          <h3 class="font-semibold text-base">Gross Federal Debt vs. Debt Held by the Public</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--muted);">
+            <strong>Gross Federal Debt</strong> combines market-held Treasury securities with <em>intragovernmental holdings</em> (such as Social Security and Medicare trust fund reserves). <strong>Debt Held by the Public</strong> excludes intragovernmental accounts and is the standard measure economists use to evaluate federal borrowing in credit markets. Both are reported where available on <a href="/" class="underline" style="color: var(--accent);">Tool #02</a> and <a href="/debt-to-gdp" class="underline" style="color: var(--accent);">Tool #01</a>.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+          <h3 class="font-semibold text-base">BEA Gross Interest vs. Treasury Net Interest</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--muted);">
+            <a href="/interest" class="underline" style="color: var(--accent);">Tool #04</a> tracks <strong>BEA NIPA gross federal interest payments</strong> (seasonally adjusted annual rate), which includes interest credited to government trust funds. By contrast, budget outlays on <a href="/spending" class="underline" style="color: var(--accent);">Tool #03</a> reflect <strong>Treasury net interest</strong>, which nets out interest paid to intragovernmental accounts and interest received by the government.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+          <h3 class="font-semibold text-base">Nominal vs. Constant (CPI-U) Dollars</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--muted);">
+            Multi-decade historical series—deficits (<a href="/deficit" class="underline" style="color: var(--accent);">Tool #07</a>), minimum wages (<a href="/minimum-wage" class="underline" style="color: var(--accent);">Tool #08</a>), top tax thresholds (<a href="/tax-brackets" class="underline" style="color: var(--accent);">Tool #09</a>), and Social Security wage caps (<a href="/payroll-tax" class="underline" style="color: var(--accent);">Tool #10</a>)—are converted into constant dollars using the annual average of BLS <strong>CPI-U Not Seasonally Adjusted</strong> (<code>CPIAUCNS</code>). For the latest calendar year, the average reflects all published monthly releases to date.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+          <h3 class="font-semibold text-base">Statutory vs. Effective Tax Rates</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--muted);">
+            <a href="/tax-brackets" class="underline" style="color: var(--accent);">Tool #09</a> models ordinary federal income tax under the statutory progressive bracket schedule and standard/custom deductions. It excludes refundable/non-refundable credits, preferential capital gains rates, and state/local taxes. <a href="/payroll-tax" class="underline" style="color: var(--accent);">Tool #10</a> models FICA and Schedule SE payroll taxes separately so users can inspect income and payroll burdens independently.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-3" style="background: var(--card); border-color: var(--rule);">
+      <h2 class="text-xl font-semibold tracking-tight">Automated Pipeline &amp; Data Vintages</h2>
+      <p class="text-sm leading-relaxed" style="color: var(--muted);">
+        Dynamic macro and Treasury datasets are fetched automatically on weekdays via Python extraction scripts running in GitHub Actions, verified against schema checks, committed as static JSON snapshots, and rebuilt on Cloudflare's edge network. Statutory tax schedules (IRS Revenue Procedures and SSA Contribution &amp; Benefit Base releases) are encoded directly from primary agency notices and updated annually when new inflation adjustments are published.
+      </p>
+      <p class="text-sm leading-relaxed" style="color: var(--muted);">
+        Because federal agencies periodically revise historical GDP, outlay, and CPI estimates, figures shown reflect the latest published vintage as of the pull date displayed on each tool. Spot a discrepancy? Reach out via the <a href="/contact" class="underline" style="color: var(--accent);">contact page</a>.
+      </p>
+    </section>
+  </div>
 </BaseLayout>

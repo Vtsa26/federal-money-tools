@@ -2,11 +2,71 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Contact — Federal Ledger" description="How to reach Federal Ledger regarding data or methodology.">
-  <article class="space-y-4 max-w-2xl">
-    <h1 class="text-3xl font-semibold">Contact</h1>
-    <p>
-      To report a data vintage discrepancy or methodology question, add your preferred contact channel or email here before public launch.
-    </p>
+<BaseLayout
+  title="Contact — Federal Ledger"
+  description="Report a data vintage discrepancy, methodology question, or correction request to Federal Ledger."
+>
+  <article class="space-y-8 max-w-3xl">
+    <header class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Corrections &amp; Inquiries
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Contact Federal Ledger
+      </h1>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--muted);">
+        Questions about a formula, an agency data revision, or a bug in one of the calculators? Use either channel below and include the page URL and observation date you are referencing.
+      </p>
+    </header>
+
+    <section class="grid sm:grid-cols-2 gap-5">
+      <div class="p-6 rounded-lg border space-y-3" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Editorial &amp; General Inquiries
+        </p>
+        <h2 class="text-xl font-semibold tracking-tight">Email</h2>
+        <p class="text-sm leading-relaxed" style="color: var(--muted);">
+          For methodology questions, press or academic citations, or data correction notices:
+        </p>
+        <p class="font-mono text-sm font-semibold">
+          <a href="mailto:contact@federalledger.org" class="underline" style="color: var(--accent);">
+            contact@federalledger.org
+          </a>
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-3" style="background: var(--card); border-color: var(--rule);">
+        <p class="text-xs uppercase tracking-wider font-mono" style="color: var(--accent);">
+          Data Pipeline &amp; Bug Reports
+        </p>
+        <h2 class="text-xl font-semibold tracking-tight">GitHub Issue Tracker</h2>
+        <p class="text-sm leading-relaxed" style="color: var(--muted);">
+          Spotted a broken calculation, rounding edge case, or stale data pull? Open a public issue with reproducible inputs:
+        </p>
+        <p class="font-mono text-sm font-semibold">
+          <a
+            href="https://github.com/Vtsa26/federal-money-tools/issues"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline"
+            style="color: var(--accent);"
+          >
+            github.com/Vtsa26/federal-money-tools/issues
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="p-6 rounded-lg border space-y-3" style="background: var(--card); border-color: var(--rule);">
+      <h2 class="text-lg font-semibold tracking-tight">What Helps Us Respond Faster</h2>
+      <ul class="text-sm space-y-1.5 list-disc pl-5" style="color: var(--muted);">
+        <li>The specific calculator URL (for example, <code>/tax-brackets</code> or <code>/deficit</code>).</li>
+        <li>The exact inputs selected (tax year, filing status, dollar amount, or fiscal year).</li>
+        <li>A link to the primary Treasury, FRED, BLS, IRS, or SSA release if flagging a vintage update.</li>
+      </ul>
+      <p class="text-xs pt-2 border-t" style="border-color: var(--rule); color: var(--muted);">
+        Please do not email sensitive personal tax documents, Social Security numbers, or account credentials. Federal Ledger cannot provide individualized tax, legal, or financial advice.
+      </p>
+    </section>
   </article>
 </BaseLayout>

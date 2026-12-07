@@ -4,15 +4,51 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="About — Federal Ledger"
-  description="Author credentials, editorial neutrality, and reference standards for Federal Ledger."
+  description="Mission, editorial neutrality, data provenance standards, and author credentials for Federal Ledger."
 >
-  <article class="space-y-4 max-w-2xl">
-    <h1 class="text-3xl font-semibold">About Federal Ledger</h1>
-    <p>
-      Federal Ledger is built by <strong>Shitanshu Srivtsa</strong> (M.A. in Economics). Every calculator and dataset view is generated from primary public sources with explicit dates and formulas.
-    </p>
-    <p style="color: var(--muted);">
-      This site presents arithmetic and documented assumptions neutrally—it does not offer financial, legal, or policy advice.
-    </p>
+  <article class="space-y-8 max-w-3xl">
+    <header class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        About the Project
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        About Federal Ledger
+      </h1>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--muted);">
+        Federal Ledger is an independent U.S. fiscal and economic reference site designed to make official Treasury, Federal Reserve, Bureau of Labor Statistics, IRS, and Social Security datasets clear, inspectable, and fast to calculate.
+      </p>
+    </header>
+
+    <section class="p-6 rounded-lg border space-y-4" style="background: var(--card); border-color: var(--rule);">
+      <h2 class="text-xl font-semibold tracking-tight">Why This Site Exists</h2>
+      <p class="text-sm leading-relaxed" style="color: var(--ink);">
+        Public conversations about the national debt, federal deficits, inflation, and tax rates frequently rely on outdated headlines, unlabeled denominators, or partisan framing. Federal Ledger strips away commentary and exposes the underlying arithmetic directly: exact primary-source series IDs, explicit observation dates, and transparent formulas you can verify yourself.
+      </p>
+      <p class="text-sm leading-relaxed" style="color: var(--muted);">
+        Every interactive calculator runs locally in your browser against version-controlled snapshots pulled from primary government sources—including the U.S. Treasury Fiscal Data API, FRED (BEA, BLS, OMB, and IRS SOI), IRS Revenue Procedures, and Social Security Administration schedules.
+      </p>
+    </section>
+
+    <section class="grid sm:grid-cols-2 gap-5">
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">Author &amp; Maintainer</h2>
+        <p class="text-sm leading-relaxed" style="color: var(--muted);">
+          Federal Ledger is created and maintained by <strong style="color: var(--ink);">Shitanshu Srivtsa</strong> (M.A. in Economics), combining empirical economics training with automated data pipelines to keep every series current and auditable.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">Editorial Standards</h2>
+        <ul class="text-sm space-y-1.5 list-disc pl-5" style="color: var(--muted);">
+          <li>Primary government sources only, with explicit vintage dates.</li>
+          <li>Clear separation between accounting definitions (gross vs. public debt, nominal vs. real dollars).</li>
+          <li>Neutral, non-partisan arithmetic—no policy advocacy or financial advice.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="p-5 rounded-lg border text-sm leading-relaxed" style="background: var(--accent-soft); border-color: var(--rule); color: var(--ink);">
+      <strong>Scope Notice:</strong> Federal Ledger provides educational and analytical arithmetic only. It is not affiliated with the U.S. Treasury, IRS, Federal Reserve, or any government agency, and nothing on this site constitutes financial, tax, legal, or investment advice. For full technical details, see <a href="/methodology" class="underline" style="color: var(--accent);">Methodology &amp; Data Sources</a>.
+    </section>
   </article>
 </BaseLayout>

@@ -2,11 +2,80 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Privacy Policy — Federal Ledger" description="Privacy notice for Federal Ledger.">
-  <article class="space-y-4 max-w-2xl">
-    <h1 class="text-3xl font-semibold">Privacy Policy</h1>
-    <p>
-      You do not need an account to use the reference tools on this site. Theme preference is stored locally in your browser via <code>localStorage</code>.
-    </p>
+<BaseLayout
+  title="Privacy Policy — Federal Ledger"
+  description="How Federal Ledger handles calculator inputs, server logs, cookies, and third-party advertising."
+>
+  <article class="space-y-8 max-w-3xl">
+    <header class="space-y-3">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Effective Date: December 2026
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Privacy Policy
+      </h1>
+      <p class="text-base leading-relaxed" style="color: var(--muted);">
+        Federal Ledger is designed as a lightweight, client-side reference site. We do not require user accounts, logins, or personal profiles to use any calculator on this website.
+      </p>
+    </header>
+
+    <section class="space-y-6 text-sm leading-relaxed" style="color: var(--ink);">
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">1. Calculator Inputs Stay in Your Browser</h2>
+        <p style="color: var(--muted);">
+          All income figures, tax deductions, filing statuses, household counts, and simulation parameters entered into Federal Ledger calculators are processed entirely in your web browser using client-side JavaScript. Those numbers are not transmitted to, logged by, or stored on Federal Ledger servers.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">2. Hosting &amp; Standard Server Logs</h2>
+        <p style="color: var(--muted);">
+          This site is served via Cloudflare's global network. Like most websites, Cloudflare may process standard technical request metadata—such as IP address, browser user agent, referring page, and timestamp—to deliver pages reliably, mitigate abuse, and maintain security.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">3. Cookies &amp; Third-Party Advertising</h2>
+        <p style="color: var(--muted);">
+          Federal Ledger may display third-party advertisements (such as Google AdSense) to support hosting and data maintenance costs. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.
+        </p>
+        <p style="color: var(--muted);">
+          Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to Federal Ledger and/or other sites on the Internet. You may opt out of personalized advertising at any time by visiting{" "}
+          <a
+            href="https://adssettings.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline"
+            style="color: var(--accent);"
+          >
+            Google Ads Settings
+          </a>
+          {" "}or{" "}
+          <a
+            href="https://www.aboutads.info/choices/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline"
+            style="color: var(--accent);"
+          >
+            aboutads.info
+          </a>.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">4. Fonts &amp; External Links</h2>
+        <p style="color: var(--muted);">
+          Typography is loaded via Google Fonts, and pages link to official external resources (such as Treasury, FRED, IRS, SSA, and GitHub). When you follow an external link, that destination's privacy policy governs your visit.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-lg border space-y-2" style="background: var(--card); border-color: var(--rule);">
+        <h2 class="text-lg font-semibold tracking-tight">5. Email Correspondence &amp; Policy Updates</h2>
+        <p style="color: var(--muted);">
+          If you email us directly via the <a href="/contact" class="underline" style="color: var(--accent);">Contact page</a>, we use your email address solely to reply to your inquiry and do not sell or share it with third-party marketers. We may update this Privacy Policy as site features evolve; the effective date at the top of this page reflects the latest revision.
+        </p>
+      </div>
+    </section>
   </article>
 </BaseLayout>
