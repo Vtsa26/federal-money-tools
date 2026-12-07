@@ -9,23 +9,33 @@ interface Props {
 const { title, description } = Astro.props;
 const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
 
+const navTools = [
+  { href: "/", label: "Household Debt" },
+  { href: "/debt-to-gdp", label: "Debt / GDP" },
+  { href: "/deficit", label: "Deficit" },
+  { href: "/interest", label: "Interest" },
+  { href: "/spending", label: "Tax Receipt" },
+  { href: "/defense", label: "Defense" },
+  { href: "/inflation", label: "Inflation" },
+  { href: "/minimum-wage", label: "Min. Wage" },
+  { href: "/tax-brackets", label: "Tax Brackets" },
+  { href: "/payroll-tax", label: "Payroll Tax" },
+];
+
 const debtBudgetTools = [
-  { href: "/", label: "National Debt per Household", num: "02" },
-  { href: "/debt-to-gdp", label: "U.S. Debt-to-GDP Ratio", num: "01" },
-  { href: "/deficit", label: "Federal Deficit & Surplus History", num: "07" },
-  { href: "/interest", label: "Interest on the National Debt", num: "04" },
-  { href: "/spending", label: "Federal Spending / Tax Receipt", num: "03" },
-  { href: "/defense", label: "Defense Spending Share", num: "06" },
+  { href: "/", label: "National Debt per Household" },
+  { href: "/debt-to-gdp", label: "U.S. Debt-to-GDP Ratio" },
+  { href: "/deficit", label: "Federal Deficit & Surplus History" },
+  { href: "/interest", label: "Interest on the National Debt" },
+  { href: "/spending", label: "Federal Spending / Tax Receipt" },
+  { href: "/defense", label: "Defense Spending Share" },
 ];
 
-const economyTools = [
-  { href: "/inflation", label: "U.S. Inflation Calculator (CPI-U)", num: "05" },
-  { href: "/minimum-wage", label: "Inflation-Adjusted Minimum Wage", num: "08" },
-];
-
-const taxTools = [
-  { href: "/tax-brackets", label: "Federal Income Tax Brackets", num: "09" },
-  { href: "/payroll-tax", label: "Social Security & FICA Payroll Tax", num: "10" },
+const economyTaxTools = [
+  { href: "/inflation", label: "U.S. Inflation Calculator (CPI-U)" },
+  { href: "/minimum-wage", label: "Inflation-Adjusted Minimum Wage" },
+  { href: "/tax-brackets", label: "Federal Income Tax Brackets" },
+  { href: "/payroll-tax", label: "Social Security & FICA Payroll Tax" },
 ];
 
 const isActive = (href: string) => {
@@ -52,7 +62,7 @@ const currentYear = new Date().getFullYear();
   </head>
   <body class="min-h-screen flex flex-col">
     <header class="border-b sticky top-0 z-40" style="background: var(--card); border-color: var(--rule);">
-      <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <div class="max-w-4xl mx-auto px-5 h-14 flex items-center justify-between gap-4">
         <a
           href="/"
           class="font-serif-display font-bold text-xl tracking-tight flex items-center gap-2 shrink-0"
@@ -66,116 +76,7 @@ const currentYear = new Date().getFullYear();
           <span>Federal Ledger</span>
         </a>
 
-        <nav class="flex items-center gap-5 sm:gap-6 text-sm font-medium" aria-label="Primary">
-          <div class="relative" id="tools-menu-wrap">
-            <button
-              id="tools-menu-btn"
-              type="button"
-              aria-expanded="false"
-              aria-controls="tools-menu-panel"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-sm cursor-pointer transition-colors"
-              style="background: var(--paper); border-color: var(--rule); color: var(--ink);"
-            >
-              <span>Tools</span>
-              <span class="text-xs font-mono" style="color: var(--muted);">(10)</span>
-              <svg
-                class="w-3.5 h-3.5"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-                aria-hidden="true"
-                style="color: var(--muted);"
-              >
-                <path
-                  fill-rule="evenodd"
-                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
-                  clip-rule="evenodd"
-                />
-              </svg>
-            </button>
-
-            <div
-              id="tools-menu-panel"
-              class="hidden absolute right-0 mt-2 w-80 sm:w-140 rounded-lg border shadow-lg p-5 z-50"
-              style="background: var(--card); border-color: var(--rule);"
-            >
-              <div class="grid sm:grid-cols-2 gap-6">
-                <div class="space-y-2">
-                  <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
-                    Debt &amp; Federal Budget
-                  </p>
-                  <ul class="space-y-1">
-                    {debtBudgetTools.map((tool) => (
-                      <li>
-                        <a
-                          href={tool.href}
-                          class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
-                          style={
-                            isActive(tool.href)
-                              ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
-                              : "color: var(--ink);"
-                          }
-                        >
-                          <span>{tool.label}</span>
-                          <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div class="space-y-5">
-                  <div class="space-y-2">
-                    <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
-                      Prices &amp; Wages
-                    </p>
-                    <ul class="space-y-1">
-                      {economyTools.map((tool) => (
-                        <li>
-                          <a
-                            href={tool.href}
-                            class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
-                            style={
-                              isActive(tool.href)
-                                ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
-                                : "color: var(--ink);"
-                            }
-                          >
-                            <span>{tool.label}</span>
-                            <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div class="space-y-2">
-                    <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
-                      Federal Taxes
-                    </p>
-                    <ul class="space-y-1">
-                      {taxTools.map((tool) => (
-                        <li>
-                          <a
-                            href={tool.href}
-                            class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
-                            style={
-                              isActive(tool.href)
-                                ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
-                                : "color: var(--ink);"
-                            }
-                          >
-                            <span>{tool.label}</span>
-                            <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
+        <nav class="flex items-center gap-5 text-sm font-medium" aria-label="Site">
           <a
             href="/methodology"
             class="hover:underline"
@@ -183,16 +84,48 @@ const currentYear = new Date().getFullYear();
           >
             Methodology
           </a>
-
           <a
             href="/about"
-            class="hidden sm:inline hover:underline"
+            class="hover:underline"
             style={isActive("/about") ? "color: var(--accent); font-weight: 600;" : "color: var(--muted);"}
           >
             About
           </a>
+          <a
+            href="/contact"
+            class="hidden sm:inline hover:underline"
+            style={isActive("/contact") ? "color: var(--accent); font-weight: 600;" : "color: var(--muted);"}
+          >
+            Contact
+          </a>
         </nav>
       </div>
+
+      <nav
+        aria-label="Calculators"
+        class="border-t"
+        style="background: var(--paper); border-color: var(--rule);"
+      >
+        <div class="max-w-4xl mx-auto px-5 flex items-center gap-4 overflow-x-auto whitespace-nowrap text-xs font-medium">
+          {navTools.map((tool) => {
+            const active = isActive(tool.href);
+            return (
+              <a
+                href={tool.href}
+                aria-current={active ? "page" : undefined}
+                class="py-2.5 border-b-2 shrink-0 transition-colors hover:underline"
+                style={
+                  active
+                    ? "border-color: var(--accent); color: var(--accent); font-weight: 600;"
+                    : "border-color: transparent; color: var(--muted);"
+                }
+              >
+                {tool.label}
+              </a>
+            );
+          })}
+        </div>
+      </nav>
     </header>
 
     <main class="flex-1 max-w-4xl w-full mx-auto px-5 py-10">
@@ -229,7 +162,7 @@ const currentYear = new Date().getFullYear();
               Economy &amp; Taxes
             </p>
             <ul class="space-y-1.5">
-              {[...economyTools, ...taxTools].map((tool) => (
+              {economyTaxTools.map((tool) => (
                 <li>
                   <a href={tool.href} class="hover:underline">{tool.label}</a>
                 </li>
@@ -257,36 +190,5 @@ const currentYear = new Date().getFullYear();
         </div>
       </div>
     </footer>
-
-    <script is:inline>
-      (function () {
-        const wrap = document.getElementById("tools-menu-wrap");
-        const btn = document.getElementById("tools-menu-btn");
-        const panel = document.getElementById("tools-menu-panel");
-        if (!wrap || !btn || !panel) return;
-
-        function setOpen(open) {
-          panel.classList.toggle("hidden", !open);
-          btn.setAttribute("aria-expanded", open ? "true" : "false");
-        }
-
-        btn.addEventListener("click", function () {
-          const isOpen = !panel.classList.contains("hidden");
-          setOpen(!isOpen);
-        });
-
-        document.addEventListener("click", function (e) {
-          if (!wrap.contains(e.target)) {
-            setOpen(false);
-          }
-        });
-
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") {
-            setOpen(false);
-          }
-        });
-      })();
-    </script>
   </body>
 </html>
