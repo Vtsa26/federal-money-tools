@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import deficitData from "../data/deficit.json";
 
 type DeficitRow = {
@@ -253,6 +254,7 @@ const rowB = rowMap[defaultYearB] ?? latest;
         </table>
       </div>
     </section>
+    <ToolExplainer slug="deficit"/>
   </div>
 
   <script is:inline>

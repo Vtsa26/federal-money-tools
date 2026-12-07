@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import minwageData from "../data/minwage.json";
 
 const latest = minwageData.latest;
@@ -122,5 +123,6 @@ const recentYears = minwageData.series.slice(-10).reverse();
         </table>
       </div>
     </section>
+    <ToolExplainer slug="minimum-wage"/>
   </div>
 </BaseLayout>

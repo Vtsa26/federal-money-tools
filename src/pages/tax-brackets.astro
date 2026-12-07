@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import taxData from "../data/tax_brackets.json";
 
 type Bracket = {
@@ -374,6 +375,7 @@ const initSince2018 = init2018.totalTax - init2026.totalTax;
         Sources: {meta.source_history}. Inflation adjustment: {meta.source_cpi}.
       </p>
     </section>
+    <ToolExplainer slug="tax-brackets"/>
   </div>
 
   <script is:inline>

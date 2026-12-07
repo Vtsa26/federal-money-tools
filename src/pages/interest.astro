@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import interestData from "../data/interest.json";
 
 const latest = interestData.latest;
@@ -136,6 +137,7 @@ const defaultInterestShare = Math.round(defaultTaxPaid * (latest.pct_of_tax_rece
         </table>
       </div>
     </section>
+    <ToolExplainer slug="interest"/>
   </div>
 
   <script is:inline>

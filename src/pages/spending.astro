@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import spendingData from "../data/spending.json";
 
 const meta = spendingData.meta;
@@ -138,6 +139,7 @@ const defaultTax = 12000;
         {meta.note} Gross positive functional outlays totaled ${summary.gross_functional_outlays_billions.toLocaleString("en-US")}B, offset by ${summary.offsetting_receipts_billions.toLocaleString("en-US")}B in Undistributed Offsetting Receipts. Source: {meta.source}.
       </p>
     </section>
+    <ToolExplainer slug="spending"/>
   </div>
 
   <script is:inline>

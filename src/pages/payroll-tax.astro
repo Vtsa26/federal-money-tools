@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import payrollData from "../data/payroll_tax.json";
 
 type PayrollHistoryRow = {
@@ -350,6 +351,7 @@ const initCapRoom = Math.max(0, defaultCap - defaultWages);
         Sources: {meta.source_ssa}. Inflation adjustment: {meta.source_cpi}. Employee OASDI rate has been 6.2% since 1990 (temporarily 4.2% in 2011&ndash;2012).
       </p>
     </section>
+    <ToolExplainer slug="payroll-tax" />
   </div>
 
   <script is:inline>

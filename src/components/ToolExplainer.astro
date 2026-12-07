@@ -1,0 +1,67 @@
+---
+import { fiscalExplainers } from "../data/explainersFiscal";
+import { econTaxExplainers } from "../data/explainersEconTax";
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const allExplainers = { ...fiscalExplainers, ...econTaxExplainers };
+const entry = allExplainers[slug];
+
+if (!entry) {
+  throw new Error(`ToolExplainer: unknown slug "${slug}"`);
+}
+---
+
+<article
+  class="pt-8 border-t space-y-6"
+  style="border-color: var(--rule);"
+  aria-labelledby={`explainer-${slug}`}
+>
+  <header class="space-y-2 max-w-3xl">
+    <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+      {entry.eyebrow}
+    </p>
+    <h2 id={`explainer-${slug}`} class="text-2xl font-semibold tracking-tight">
+      {entry.title}
+    </h2>
+    <p class="text-sm sm:text-base leading-relaxed" style="color: var(--muted);">
+      {entry.lead}
+    </p>
+  </header>
+
+  <div class="grid md:grid-cols-3 gap-5">
+    {entry.sections.map((sec) => (
+      <section
+        class="p-5 rounded-lg border space-y-2"
+        style="background: var(--card); border-color: var(--rule);"
+      >
+        <h3 class="font-semibold text-base leading-snug" style="color: var(--ink);">
+          {sec.heading}
+        </h3>
+        <p class="text-sm leading-relaxed" style="color: var(--muted);">
+          {sec.body}
+        </p>
+      </section>
+    ))}
+  </div>
+
+  <div
+    class="p-4 rounded-lg border flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs leading-relaxed"
+    style="background: var(--accent-soft); border-color: var(--rule);"
+  >
+    <p style="color: var(--ink);">
+      <strong class="font-mono uppercase tracking-wider mr-1.5" style="color: var(--accent);">Key Takeaway:</strong>
+      {entry.takeaway}
+    </p>
+    <div class="flex flex-wrap items-center gap-3 shrink-0 font-mono">
+      {entry.related.map((link) => (
+        <a href={link.href} class="underline whitespace-nowrap" style="color: var(--accent);">
+          {link.label} &rarr;
+        </a>
+      ))}
+    </div>
+  </div>
+</article>

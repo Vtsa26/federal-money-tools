@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import defenseData from "../data/defense.json";
 
 const latest = defenseData.latest;
@@ -97,5 +98,6 @@ const recentRows = defenseData.series.slice(-10).reverse();
         </table>
       </div>
     </section>
+    <ToolExplainer slug="defense"/>
   </div>
 </BaseLayout>

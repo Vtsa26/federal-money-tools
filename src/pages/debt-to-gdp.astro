@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import debtGdpData from "../data/debt_to_gdp.json";
 
 type DebtGdpRow = {
@@ -98,6 +99,7 @@ const defaultSteadyState = defaultDeficitPct * ((1 + gDec) / gDec);
         </table>
       </div>
     </section>
+    <ToolExplainer slug="debt-to-gdp"/>
   </div>
 
   <script is:inline>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import inflationData from "../data/inflation.json";
 
 type CpiRow = {
@@ -227,6 +228,7 @@ const defaultCagr =
         </table>
       </div>
     </section>
+    <ToolExplainer slug="inflation"/>
   </div>
 
   <script is:inline>

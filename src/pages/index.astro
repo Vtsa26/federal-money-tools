@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ToolDirectory from "../components/ToolDirectory.astro";
+import ToolExplainer from "../components/ToolExplainer.astro";
 import debtData from "../data/debt.json";
 
 const latest = debtData.latest;
@@ -70,6 +71,7 @@ const initialPerHousehold = Math.round(latest.gross / defaultHouseholds);
         </p>
       </div>
     </section>
+    <ToolExplainer slug="household-debt" />
     <ToolDirectory />
   </div>
 
