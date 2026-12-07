@@ -1,0 +1,161 @@
+---
+type ToolItem = {
+  num: string;
+  href: string;
+  title: string;
+  summary: string;
+  source: string;
+};
+
+type ToolGroup = {
+  category: string;
+  items: ToolItem[];
+};
+
+const groups: ToolGroup[] = [
+  {
+    category: "Debt & Federal Budget",
+    items: [
+      {
+        num: "01",
+        href: "/debt-to-gdp",
+        title: "U.S. Debt-to-GDP Ratio",
+        summary: "Quarterly federal debt as a share of nominal GDP plus a 10-year macro trajectory simulator.",
+        source: "FRED / BEA",
+      },
+      {
+        num: "02",
+        href: "/",
+        title: "National Debt per Household",
+        summary: "Live gross U.S. public debt divided across American households from Treasury daily statements.",
+        source: "U.S. Treasury",
+      },
+      {
+        num: "03",
+        href: "/spending",
+        title: "Federal Spending & Taxpayer Receipt",
+        summary: "Itemized breakdown of how every $100 of federal spending is allocated across major budget functions.",
+        source: "Treasury / OMB",
+      },
+      {
+        num: "04",
+        href: "/interest",
+        title: "Interest on the National Debt",
+        summary: "Annualized federal debt servicing costs, historical trends, and share of federal outlays.",
+        source: "BEA / FRED",
+      },
+      {
+        num: "06",
+        href: "/defense",
+        title: "Defense Spending Share",
+        summary: "Historical U.S. defense outlays measured as a percentage of GDP and total federal spending.",
+        source: "OMB / FRED",
+      },
+      {
+        num: "07",
+        href: "/deficit",
+        title: "Federal Deficit & Surplus History",
+        summary: "Over a century of receipts, outlays, and balances in nominal dollars, real dollars, and % of GDP.",
+        source: "OMB / BLS",
+      },
+    ],
+  },
+  {
+    category: "Prices & Wages",
+    items: [
+      {
+        num: "05",
+        href: "/inflation",
+        title: "U.S. Inflation Calculator (CPI-U)",
+        summary: "Compare dollar purchasing power and cumulative inflation between any two years since 1913.",
+        source: "BLS / FRED",
+      },
+      {
+        num: "08",
+        href: "/minimum-wage",
+        title: "Inflation-Adjusted Minimum Wage",
+        summary: "Statutory federal minimum wage converted into constant real purchasing power since 1938.",
+        source: "DOL / BLS",
+      },
+    ],
+  },
+  {
+    category: "Federal Taxes",
+    items: [
+      {
+        num: "09",
+        href: "/tax-brackets",
+        title: "Federal Income Tax Brackets",
+        summary: "2018–2027 marginal vs. effective income tax calculator paired with 1913–2027 statutory rate history.",
+        source: "IRS / FRED",
+      },
+      {
+        num: "10",
+        href: "/payroll-tax",
+        title: "Social Security & FICA Payroll Tax",
+        summary: "W-2 and self-employed OASDI, Medicare, and surtax calculator plus 1937–2027 SSA wage caps.",
+        source: "SSA / IRS",
+      },
+    ],
+  },
+];
+
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+---
+
+<section class="pt-8 border-t space-y-6" style="border-color: var(--rule);" aria-labelledby="directory-heading">
+  <div class="flex flex-wrap items-baseline justify-between gap-2">
+    <div class="space-y-1">
+      <p class="text-xs uppercase tracking-widest font-mono" style="color: var(--accent);">
+        Reference Directory &middot; 10 Calculators
+      </p>
+      <h2 id="directory-heading" class="text-2xl font-semibold tracking-tight">
+        Explore All Federal Ledger Tools
+      </h2>
+    </div>
+    <a href="/methodology" class="text-xs font-mono underline" style="color: var(--accent);">
+      Data sources &amp; methodology &rarr;
+    </a>
+  </div>
+
+  <div class="space-y-6">
+    {groups.map((group) => (
+      <div class="space-y-3">
+        <h3 class="text-xs uppercase tracking-wider font-mono" style="color: var(--muted);">
+          {group.category}
+        </h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          {group.items.map((tool) => {
+            const isCurrent = (tool.href.replace(/\/$/, "") || "/") === currentPath;
+            return (
+              <a
+                href={tool.href}
+                class="group block p-5 rounded-lg border transition-colors hover:border-[var(--accent)]"
+                style={
+                  isCurrent
+                    ? "background: var(--accent-soft); border-color: var(--accent);"
+                    : "background: var(--card); border-color: var(--rule);"
+                }
+              >
+                <div class="flex items-baseline justify-between gap-2 mb-1.5">
+                  <span class="text-xs font-mono uppercase tracking-wider" style="color: var(--accent);">
+                    Tool #{tool.num} &middot; {tool.source}
+                  </span>
+                  <span class="text-xs font-mono" style="color: var(--muted);">
+                    {isCurrent ? "Viewing" : "Open →"}
+                  </span>
+                </div>
+                <p class="font-semibold text-base group-hover:underline" style="color: var(--ink);">
+                  {tool.title}
+                </p>
+                <p class="text-xs leading-relaxed mt-1" style="color: var(--muted);">
+                  {tool.summary}
+                </p>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

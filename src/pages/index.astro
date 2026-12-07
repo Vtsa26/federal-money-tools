@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ToolDirectory from "../components/ToolDirectory.astro";
 import debtData from "../data/debt.json";
 
 const latest = debtData.latest;
@@ -69,6 +70,7 @@ const initialPerHousehold = Math.round(latest.gross / defaultHouseholds);
         </p>
       </div>
     </section>
+    <ToolDirectory />
   </div>
 
   <script is:inline define:vars={{ grossDebt: latest.gross }}>
