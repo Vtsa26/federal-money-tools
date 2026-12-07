@@ -7,6 +7,33 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+const debtBudgetTools = [
+  { href: "/", label: "National Debt per Household", num: "02" },
+  { href: "/debt-to-gdp", label: "U.S. Debt-to-GDP Ratio", num: "01" },
+  { href: "/deficit", label: "Federal Deficit & Surplus History", num: "07" },
+  { href: "/interest", label: "Interest on the National Debt", num: "04" },
+  { href: "/spending", label: "Federal Spending / Tax Receipt", num: "03" },
+  { href: "/defense", label: "Defense Spending Share", num: "06" },
+];
+
+const economyTools = [
+  { href: "/inflation", label: "U.S. Inflation Calculator (CPI-U)", num: "05" },
+  { href: "/minimum-wage", label: "Inflation-Adjusted Minimum Wage", num: "08" },
+];
+
+const taxTools = [
+  { href: "/tax-brackets", label: "Federal Income Tax Brackets", num: "09" },
+  { href: "/payroll-tax", label: "Social Security & FICA Payroll Tax", num: "10" },
+];
+
+const isActive = (href: string) => {
+  const normalized = href.replace(/\/$/, "") || "/";
+  return currentPath === normalized;
+};
+
+const currentYear = new Date().getFullYear();
 ---
 
 <!doctype html>
@@ -16,42 +43,154 @@ const { title, description } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <script is:inline>
-      (function () {
-        const saved = localStorage.getItem("theme");
-        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (saved === "dark" || (!saved && prefersDark)) {
-          document.documentElement.classList.add("dark");
-        }
-      })();
-    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body class="min-h-screen flex flex-col">
-    <header class="border-b" style="border-color: var(--rule);">
-      <div class="max-w-4xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-4">
-        <a href="/" class="font-semibold text-lg tracking-tight">Federal Ledger</a>
-        <nav class="flex flex-wrap items-center gap-5 text-sm" style="color: var(--muted);">
-          <a href="/deficit" class="hover:underline">Deficit</a>
-          <a href="/payroll-tax" class="hover:underline">Payroll Tax</a>
-          <a href="/tax-brackets" class="hover:underline">Tax Brackets</a>
-          <a href="/" class="hover:underline">Debt / Household</a>
-          <a href="/debt-to-gdp" class="hover:underline">Debt / GDP</a>
-          <a href="/defense" class="hover:underline">Defense Share</a>
-          <a href="/minimum-wage" class="hover:underline">Min. Wage</a>
-          <a href="/interest" class="hover:underline">Debt Interest</a>
-          <a href="/spending" class="hover:underline">Tax Receipt</a>
-          <a href="/inflation" class="hover:underline">Inflation</a>
-          <a href="/methodology" class="hover:underline">Methodology</a>
-          <a href="/about" class="hover:underline">About</a>
-          <a href="/contact" class="hover:underline">Contact</a>
-          <button
-            id="theme-toggle"
-            type="button"
-            class="px-2.5 py-1 rounded text-xs border cursor-pointer"
-            style="border-color: var(--rule); color: var(--ink);"
+    <header class="border-b sticky top-0 z-40" style="background: var(--card); border-color: var(--rule);">
+      <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+        <a
+          href="/"
+          class="font-serif-display font-bold text-xl tracking-tight flex items-center gap-2 shrink-0"
+          style="color: var(--ink);"
+        >
+          <span
+            class="inline-block w-2.5 h-2.5 rounded-xs"
+            style="background: var(--accent);"
+            aria-hidden="true"
+          ></span>
+          <span>Federal Ledger</span>
+        </a>
+
+        <nav class="flex items-center gap-5 sm:gap-6 text-sm font-medium" aria-label="Primary">
+          <div class="relative" id="tools-menu-wrap">
+            <button
+              id="tools-menu-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="tools-menu-panel"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border text-sm cursor-pointer transition-colors"
+              style="background: var(--paper); border-color: var(--rule); color: var(--ink);"
+            >
+              <span>Tools</span>
+              <span class="text-xs font-mono" style="color: var(--muted);">(10)</span>
+              <svg
+                class="w-3.5 h-3.5"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+                style="color: var(--muted);"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </button>
+
+            <div
+              id="tools-menu-panel"
+              class="hidden absolute right-0 mt-2 w-80 sm:w-140 rounded-lg border shadow-lg p-5 z-50"
+              style="background: var(--card); border-color: var(--rule);"
+            >
+              <div class="grid sm:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
+                    Debt &amp; Federal Budget
+                  </p>
+                  <ul class="space-y-1">
+                    {debtBudgetTools.map((tool) => (
+                      <li>
+                        <a
+                          href={tool.href}
+                          class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
+                          style={
+                            isActive(tool.href)
+                              ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
+                              : "color: var(--ink);"
+                          }
+                        >
+                          <span>{tool.label}</span>
+                          <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div class="space-y-5">
+                  <div class="space-y-2">
+                    <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
+                      Prices &amp; Wages
+                    </p>
+                    <ul class="space-y-1">
+                      {economyTools.map((tool) => (
+                        <li>
+                          <a
+                            href={tool.href}
+                            class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
+                            style={
+                              isActive(tool.href)
+                                ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
+                                : "color: var(--ink);"
+                            }
+                          >
+                            <span>{tool.label}</span>
+                            <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div class="space-y-2">
+                    <p class="text-xs uppercase tracking-wider font-mono pb-1 border-b" style="color: var(--accent); border-color: var(--rule);">
+                      Federal Taxes
+                    </p>
+                    <ul class="space-y-1">
+                      {taxTools.map((tool) => (
+                        <li>
+                          <a
+                            href={tool.href}
+                            class="flex items-baseline justify-between gap-2 px-2 py-1.5 rounded text-sm hover:underline"
+                            style={
+                              isActive(tool.href)
+                                ? "background: var(--accent-soft); color: var(--accent); font-weight: 600;"
+                                : "color: var(--ink);"
+                            }
+                          >
+                            <span>{tool.label}</span>
+                            <span class="text-xs font-mono shrink-0" style="color: var(--muted);">#{tool.num}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/methodology"
+            class="hover:underline"
+            style={isActive("/methodology") ? "color: var(--accent); font-weight: 600;" : "color: var(--muted);"}
           >
-            Toggle theme
-          </button>
+            Methodology
+          </a>
+
+          <a
+            href="/about"
+            class="hidden sm:inline hover:underline"
+            style={isActive("/about") ? "color: var(--accent); font-weight: 600;" : "color: var(--muted);"}
+          >
+            About
+          </a>
         </nav>
       </div>
     </header>
@@ -60,24 +199,94 @@ const { title, description } = Astro.props;
       <slot />
     </main>
 
-    <footer class="border-t text-xs" style="border-color: var(--rule); color: var(--muted);">
-      <div class="max-w-4xl mx-auto px-5 py-6 space-y-2">
-        <div class="flex flex-wrap gap-4">
-          <a href="/about" class="underline">About</a>
-          <a href="/methodology" class="underline">Methodology</a>
-          <a href="/privacy" class="underline">Privacy</a>
-          <a href="/terms" class="underline">Terms</a>
-          <a href="/contact" class="underline">Contact</a>
+    <footer class="border-t text-xs mt-8" style="background: var(--card); border-color: var(--rule); color: var(--muted);">
+      <div class="max-w-4xl mx-auto px-5 py-10 space-y-8">
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="space-y-2">
+            <a href="/" class="font-serif-display font-bold text-base tracking-tight block" style="color: var(--ink);">
+              Federal Ledger
+            </a>
+            <p class="leading-relaxed">
+              Independent U.S. fiscal and economic reference calculators built from official Treasury, FRED, BEA, BLS, IRS, and SSA data.
+            </p>
+          </div>
+
+          <div class="space-y-2">
+            <p class="font-mono uppercase tracking-wider text-xs" style="color: var(--ink);">
+              Debt &amp; Budget
+            </p>
+            <ul class="space-y-1.5">
+              {debtBudgetTools.map((tool) => (
+                <li>
+                  <a href={tool.href} class="hover:underline">{tool.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <p class="font-mono uppercase tracking-wider text-xs" style="color: var(--ink);">
+              Economy &amp; Taxes
+            </p>
+            <ul class="space-y-1.5">
+              {[...economyTools, ...taxTools].map((tool) => (
+                <li>
+                  <a href={tool.href} class="hover:underline">{tool.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <p class="font-mono uppercase tracking-wider text-xs" style="color: var(--ink);">
+              Reference
+            </p>
+            <ul class="space-y-1.5">
+              <li><a href="/methodology" class="hover:underline">Methodology &amp; Sources</a></li>
+              <li><a href="/about" class="hover:underline">About</a></li>
+              <li><a href="/contact" class="hover:underline">Contact</a></li>
+              <li><a href="/privacy" class="hover:underline">Privacy Policy</a></li>
+              <li><a href="/terms" class="hover:underline">Terms of Use</a></li>
+            </ul>
+          </div>
         </div>
-        <p>This is arithmetic, not financial, legal, or policy advice. All figures carry explicit source and vintage labels.</p>
+
+        <div class="pt-5 border-t flex flex-wrap items-center justify-between gap-2" style="border-color: var(--rule);">
+          <p>&copy; {currentYear} Federal Ledger. All figures carry explicit source and vintage labels.</p>
+          <p>Arithmetic reference only &mdash; not financial, tax, legal, or policy advice.</p>
+        </div>
       </div>
     </footer>
 
     <script is:inline>
-      document.getElementById("theme-toggle")?.addEventListener("click", () => {
-        const isDark = document.documentElement.classList.toggle("dark");
-        localStorage.setItem("theme", isDark ? "dark" : "light");
-      });
+      (function () {
+        const wrap = document.getElementById("tools-menu-wrap");
+        const btn = document.getElementById("tools-menu-btn");
+        const panel = document.getElementById("tools-menu-panel");
+        if (!wrap || !btn || !panel) return;
+
+        function setOpen(open) {
+          panel.classList.toggle("hidden", !open);
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+
+        btn.addEventListener("click", function () {
+          const isOpen = !panel.classList.contains("hidden");
+          setOpen(!isOpen);
+        });
+
+        document.addEventListener("click", function (e) {
+          if (!wrap.contains(e.target)) {
+            setOpen(false);
+          }
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            setOpen(false);
+          }
+        });
+      })();
     </script>
   </body>
 </html>
