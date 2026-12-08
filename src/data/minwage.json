@@ -3,7 +3,7 @@
     "source_wage": "U.S. DOL / FRED (FEDMINNFRWG)",
     "source_cpi": "U.S. BLS CPI-U via FRED (CPIAUCSL)",
     "source_states": "U.S. DOL Wage and Hour Division (2026 state schedules)",
-    "pulled": "2026-12-05",
+    "pulled": "2026-12-08",
     "vintage": "CPI-U constant 2026 dollars",
     "latest_year": "2026"
   },
