@@ -3,7 +3,7 @@
     "source_ssa": "Social Security Administration (OASDI Contribution and Benefit Base, 1937\u20132027)",
     "source_rates": "Internal Revenue Code \u00a7\u00a7 3101, 3111, 1401 (FICA & SECA)",
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
-    "pulled": "2026-12-07",
+    "pulled": "2026-12-08",
     "start_year": "1937",
     "latest_year": "2027",
     "calculator_years": [
