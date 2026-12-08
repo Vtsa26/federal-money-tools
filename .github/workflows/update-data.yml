@@ -31,6 +31,8 @@ jobs:
           python pipeline/inflation_cpi.py
           python pipeline/debt_to_gdp.py
           python pipeline/deficit_history.py
+          python pipeline/tax_brackets.py
+          python pipeline/payroll_tax.py
 
       - name: Commit and push updated JSON
         run: |
