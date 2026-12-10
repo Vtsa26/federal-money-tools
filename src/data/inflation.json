@@ -2,7 +2,7 @@
   "meta": {
     "source": "U.S. BLS via FRED (CPIAUCNS, Not Seasonally Adjusted)",
     "base_period": "1982-1984 = 100",
-    "pulled": "2026-12-08",
+    "pulled": "2026-12-10",
     "start_year": "1913",
     "latest_year": "2026",
     "latest_month": "2026-10"

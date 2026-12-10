@@ -2,7 +2,7 @@
   "meta": {
     "source_interest": "U.S. BEA via FRED (A091RC1Q027SBEA)",
     "source_receipts": "U.S. BEA via FRED (W006RC1Q027SBEA)",
-    "pulled": "2026-12-08",
+    "pulled": "2026-12-10",
     "vintage": "quarterly SAAR (Billions of Dollars)",
     "latest_quarter": "2026 Q3"
   },

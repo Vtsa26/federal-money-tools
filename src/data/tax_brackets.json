@@ -5,7 +5,7 @@
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
     "boundary_basis": "Married Filing Jointly (post-1948)",
     "real_base_year": "2026",
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "calculator_years": [
       "2018",
       "2019",

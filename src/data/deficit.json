@@ -3,7 +3,7 @@
     "source_fiscal": "U.S. OMB / Treasury via FRED (FYFSD, FYFR, FYONET)",
     "source_gdp_share": "OMB / St. Louis Fed via FRED (FYFSGDA188S)",
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
-    "pulled": "2026-12-08",
+    "pulled": "2026-12-10",
     "start_year": "1901",
     "latest_year": "2026",
     "real_base_year": "2026"
