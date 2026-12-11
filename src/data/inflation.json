@@ -2,19 +2,19 @@
   "meta": {
     "source": "U.S. BLS via FRED (CPIAUCNS, Not Seasonally Adjusted)",
     "base_period": "1982-1984 = 100",
-    "pulled": "2026-12-10",
+    "pulled": "2026-12-11",
     "start_year": "1913",
     "latest_year": "2026",
-    "latest_month": "2026-10"
+    "latest_month": "2026-11"
   },
   "latest": {
-    "month": "2026-09",
-    "monthly_cpi": 336.94,
-    "trailing_12m_pct": 3.74,
-    "latest_year_avg_cpi": 332.769,
-    "latest_year_months": 10,
-    "dollar_1913_today": 33.67,
-    "cumulative_since_1913_pct": 3267.1
+    "month": "2026-11",
+    "monthly_cpi": 336.04,
+    "trailing_12m_pct": 3.68,
+    "latest_year_avg_cpi": 333.067,
+    "latest_year_months": 11,
+    "dollar_1913_today": 33.7,
+    "cumulative_since_1913_pct": 3270.1
   },
   "series": [
     {
@@ -697,9 +697,9 @@
     },
     {
       "year": "2026",
-      "cpi_u": 332.769,
-      "yoy_pct": 3.36,
-      "months_count": 10
+      "cpi_u": 333.067,
+      "yoy_pct": 3.46,
+      "months_count": 11
     }
   ]
 }

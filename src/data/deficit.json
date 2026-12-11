@@ -3,7 +3,7 @@
     "source_fiscal": "U.S. OMB / Treasury via FRED (FYFSD, FYFR, FYONET)",
     "source_gdp_share": "OMB / St. Louis Fed via FRED (FYFSGDA188S)",
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
-    "pulled": "2026-12-10",
+    "pulled": "2026-12-11",
     "start_year": "1901",
     "latest_year": "2026",
     "real_base_year": "2026"
@@ -27,7 +27,7 @@
     "worst_nominal_year": "2020",
     "worst_nominal_billions": -3131.92,
     "worst_real_year": "2020",
-    "worst_real_billions": -4026.9,
+    "worst_real_billions": -4030.5,
     "worst_gdp_year": "1943",
     "worst_gdp_pct": -26.86
   },
@@ -165,7 +165,7 @@
       "receipts_billions": 1.1,
       "outlays_billions": 1.95,
       "balance_billions": -0.85,
-      "real_balance_billions": -22.05,
+      "real_balance_billions": -22.07,
       "pct_of_gdp": null
     },
     {
@@ -173,7 +173,7 @@
       "receipts_billions": 3.65,
       "outlays_billions": 12.68,
       "balance_billions": -9.03,
-      "real_balance_billions": -199.77,
+      "real_balance_billions": -199.95,
       "pct_of_gdp": null
     },
     {
@@ -181,7 +181,7 @@
       "receipts_billions": 5.13,
       "outlays_billions": 18.49,
       "balance_billions": -13.36,
-      "real_balance_billions": -256.49,
+      "real_balance_billions": -256.72,
       "pct_of_gdp": null
     },
     {
@@ -197,7 +197,7 @@
       "receipts_billions": 5.57,
       "outlays_billions": 5.06,
       "balance_billions": 0.51,
-      "real_balance_billions": 9.51,
+      "real_balance_billions": 9.52,
       "pct_of_gdp": null
     },
     {
@@ -205,7 +205,7 @@
       "receipts_billions": 4.03,
       "outlays_billions": 3.29,
       "balance_billions": 0.74,
-      "real_balance_billions": 14.7,
+      "real_balance_billions": 14.71,
       "pct_of_gdp": null
     },
     {
@@ -213,7 +213,7 @@
       "receipts_billions": 3.85,
       "outlays_billions": 3.14,
       "balance_billions": 0.71,
-      "real_balance_billions": 13.86,
+      "real_balance_billions": 13.87,
       "pct_of_gdp": null
     },
     {
@@ -221,7 +221,7 @@
       "receipts_billions": 3.87,
       "outlays_billions": 2.91,
       "balance_billions": 0.96,
-      "real_balance_billions": 18.65,
+      "real_balance_billions": 18.67,
       "pct_of_gdp": null
     },
     {
@@ -229,7 +229,7 @@
       "receipts_billions": 3.64,
       "outlays_billions": 2.92,
       "balance_billions": 0.72,
-      "real_balance_billions": 13.66,
+      "real_balance_billions": 13.67,
       "pct_of_gdp": null
     },
     {
@@ -237,7 +237,7 @@
       "receipts_billions": 3.79,
       "outlays_billions": 2.93,
       "balance_billions": 0.86,
-      "real_balance_billions": 16.17,
+      "real_balance_billions": 16.18,
       "pct_of_gdp": null
     },
     {
@@ -245,7 +245,7 @@
       "receipts_billions": 4.01,
       "outlays_billions": 2.86,
       "balance_billions": 1.16,
-      "real_balance_billions": 22.24,
+      "real_balance_billions": 22.26,
       "pct_of_gdp": null
     },
     {
@@ -253,7 +253,7 @@
       "receipts_billions": 3.9,
       "outlays_billions": 2.96,
       "balance_billions": 0.94,
-      "real_balance_billions": 18.23,
+      "real_balance_billions": 18.25,
       "pct_of_gdp": null
     },
     {
@@ -261,7 +261,7 @@
       "receipts_billions": 3.86,
       "outlays_billions": 3.13,
       "balance_billions": 0.73,
-      "real_balance_billions": 14.16,
+      "real_balance_billions": 14.17,
       "pct_of_gdp": 0.7
     },
     {
@@ -269,7 +269,7 @@
       "receipts_billions": 4.06,
       "outlays_billions": 3.32,
       "balance_billions": 0.74,
-      "real_balance_billions": 14.75,
+      "real_balance_billions": 14.76,
       "pct_of_gdp": 0.8
     },
     {
@@ -285,7 +285,7 @@
       "receipts_billions": 1.92,
       "outlays_billions": 4.66,
       "balance_billions": -2.73,
-      "real_balance_billions": -66.59,
+      "real_balance_billions": -66.65,
       "pct_of_gdp": -4.59
     },
     {
@@ -293,7 +293,7 @@
       "receipts_billions": 2.0,
       "outlays_billions": 4.6,
       "balance_billions": -2.6,
-      "real_balance_billions": -66.9,
+      "real_balance_billions": -66.96,
       "pct_of_gdp": -4.55
     },
     {
@@ -301,7 +301,7 @@
       "receipts_billions": 2.96,
       "outlays_billions": 6.54,
       "balance_billions": -3.59,
-      "real_balance_billions": -89.26,
+      "real_balance_billions": -89.34,
       "pct_of_gdp": -5.37
     },
     {
@@ -309,7 +309,7 @@
       "receipts_billions": 3.61,
       "outlays_billions": 6.41,
       "balance_billions": -2.8,
-      "real_balance_billions": -67.89,
+      "real_balance_billions": -67.95,
       "pct_of_gdp": -3.78
     },
     {
@@ -317,7 +317,7 @@
       "receipts_billions": 3.92,
       "outlays_billions": 8.23,
       "balance_billions": -4.3,
-      "real_balance_billions": -103.19,
+      "real_balance_billions": -103.28,
       "pct_of_gdp": -5.07
     },
     {
@@ -325,7 +325,7 @@
       "receipts_billions": 5.39,
       "outlays_billions": 7.58,
       "balance_billions": -2.19,
-      "real_balance_billions": -50.67,
+      "real_balance_billions": -50.71,
       "pct_of_gdp": -2.36
     },
     {
@@ -341,7 +341,7 @@
       "receipts_billions": 6.29,
       "outlays_billions": 9.14,
       "balance_billions": -2.85,
-      "real_balance_billions": -68.19,
+      "real_balance_billions": -68.25,
       "pct_of_gdp": -3.05
     },
     {
@@ -349,7 +349,7 @@
       "receipts_billions": 6.55,
       "outlays_billions": 9.47,
       "balance_billions": -2.92,
-      "real_balance_billions": -69.36,
+      "real_balance_billions": -69.43,
       "pct_of_gdp": -2.84
     },
     {
@@ -357,7 +357,7 @@
       "receipts_billions": 8.71,
       "outlays_billions": 13.65,
       "balance_billions": -4.94,
-      "real_balance_billions": -111.64,
+      "real_balance_billions": -111.74,
       "pct_of_gdp": -3.82
     },
     {
@@ -365,7 +365,7 @@
       "receipts_billions": 14.63,
       "outlays_billions": 35.14,
       "balance_billions": -20.5,
-      "real_balance_billions": -417.66,
+      "real_balance_billions": -418.03,
       "pct_of_gdp": -12.35
     },
     {
@@ -373,7 +373,7 @@
       "receipts_billions": 24.0,
       "outlays_billions": 78.56,
       "balance_billions": -54.55,
-      "real_balance_billions": -1048.78,
+      "real_balance_billions": -1049.71,
       "pct_of_gdp": -26.86
     },
     {
@@ -381,7 +381,7 @@
       "receipts_billions": 43.75,
       "outlays_billions": 91.3,
       "balance_billions": -47.56,
-      "real_balance_billions": -899.66,
+      "real_balance_billions": -900.46,
       "pct_of_gdp": -21.19
     },
     {
@@ -389,7 +389,7 @@
       "receipts_billions": 45.16,
       "outlays_billions": 92.71,
       "balance_billions": -47.55,
-      "real_balance_billions": -879.47,
+      "real_balance_billions": -880.26,
       "pct_of_gdp": -20.86
     },
     {
@@ -397,7 +397,7 @@
       "receipts_billions": 39.3,
       "outlays_billions": 55.23,
       "balance_billions": -15.94,
-      "real_balance_billions": -271.79,
+      "real_balance_billions": -272.03,
       "pct_of_gdp": -7.0
     },
     {
@@ -405,7 +405,7 @@
       "receipts_billions": 38.51,
       "outlays_billions": 34.5,
       "balance_billions": 4.02,
-      "real_balance_billions": 59.92,
+      "real_balance_billions": 59.97,
       "pct_of_gdp": 1.61
     },
     {
@@ -413,7 +413,7 @@
       "receipts_billions": 41.56,
       "outlays_billions": 29.76,
       "balance_billions": 11.8,
-      "real_balance_billions": 163.33,
+      "real_balance_billions": 163.47,
       "pct_of_gdp": 4.3
     },
     {
@@ -429,7 +429,7 @@
       "receipts_billions": 39.44,
       "outlays_billions": 42.56,
       "balance_billions": -3.12,
-      "real_balance_billions": -43.14,
+      "real_balance_billions": -43.18,
       "pct_of_gdp": -1.04
     },
     {
@@ -437,7 +437,7 @@
       "receipts_billions": 51.62,
       "outlays_billions": 45.51,
       "balance_billions": 6.1,
-      "real_balance_billions": 78.2,
+      "real_balance_billions": 78.27,
       "pct_of_gdp": 1.76
     },
     {
@@ -445,7 +445,7 @@
       "receipts_billions": 66.17,
       "outlays_billions": 67.69,
       "balance_billions": -1.52,
-      "real_balance_billions": -19.05,
+      "real_balance_billions": -19.07,
       "pct_of_gdp": -0.41
     },
     {
@@ -453,7 +453,7 @@
       "receipts_billions": 69.61,
       "outlays_billions": 76.1,
       "balance_billions": -6.49,
-      "real_balance_billions": -80.69,
+      "real_balance_billions": -80.76,
       "pct_of_gdp": -1.67
     },
     {
@@ -461,7 +461,7 @@
       "receipts_billions": 69.7,
       "outlays_billions": 70.86,
       "balance_billions": -1.15,
-      "real_balance_billions": -14.25,
+      "real_balance_billions": -14.27,
       "pct_of_gdp": -0.3
     },
     {
@@ -469,7 +469,7 @@
       "receipts_billions": 65.45,
       "outlays_billions": 68.44,
       "balance_billions": -2.99,
-      "real_balance_billions": -37.16,
+      "real_balance_billions": -37.19,
       "pct_of_gdp": -0.7
     },
     {
@@ -477,7 +477,7 @@
       "receipts_billions": 74.59,
       "outlays_billions": 70.64,
       "balance_billions": 3.95,
-      "real_balance_billions": 48.35,
+      "real_balance_billions": 48.4,
       "pct_of_gdp": 0.88
     },
     {
@@ -485,7 +485,7 @@
       "receipts_billions": 79.99,
       "outlays_billions": 76.58,
       "balance_billions": 3.41,
-      "real_balance_billions": 40.39,
+      "real_balance_billions": 40.43,
       "pct_of_gdp": 0.72
     },
     {
@@ -493,7 +493,7 @@
       "receipts_billions": 79.64,
       "outlays_billions": 82.41,
       "balance_billions": -2.77,
-      "real_balance_billions": -31.94,
+      "real_balance_billions": -31.97,
       "pct_of_gdp": -0.58
     },
     {
@@ -501,7 +501,7 @@
       "receipts_billions": 79.25,
       "outlays_billions": 92.1,
       "balance_billions": -12.85,
-      "real_balance_billions": -146.69,
+      "real_balance_billions": -146.82,
       "pct_of_gdp": -2.46
     },
     {
@@ -517,7 +517,7 @@
       "receipts_billions": 94.39,
       "outlays_billions": 97.72,
       "balance_billions": -3.33,
-      "real_balance_billions": -37.07,
+      "real_balance_billions": -37.1,
       "pct_of_gdp": -0.59
     },
     {
@@ -525,7 +525,7 @@
       "receipts_billions": 99.68,
       "outlays_billions": 106.82,
       "balance_billions": -7.15,
-      "real_balance_billions": -78.65,
+      "real_balance_billions": -78.72,
       "pct_of_gdp": -1.18
     },
     {
@@ -533,7 +533,7 @@
       "receipts_billions": 106.56,
       "outlays_billions": 111.32,
       "balance_billions": -4.76,
-      "real_balance_billions": -51.72,
+      "real_balance_billions": -51.77,
       "pct_of_gdp": -0.75
     },
     {
@@ -541,7 +541,7 @@
       "receipts_billions": 112.61,
       "outlays_billions": 118.53,
       "balance_billions": -5.92,
-      "real_balance_billions": -63.51,
+      "real_balance_billions": -63.57,
       "pct_of_gdp": -0.86
     },
     {
@@ -549,7 +549,7 @@
       "receipts_billions": 116.82,
       "outlays_billions": 118.23,
       "balance_billions": -1.41,
-      "real_balance_billions": -14.89,
+      "real_balance_billions": -14.9,
       "pct_of_gdp": -0.19
     },
     {
@@ -557,7 +557,7 @@
       "receipts_billions": 130.84,
       "outlays_billions": 134.53,
       "balance_billions": -3.7,
-      "real_balance_billions": -37.93,
+      "real_balance_billions": -37.97,
       "pct_of_gdp": -0.45
     },
     {
@@ -565,7 +565,7 @@
       "receipts_billions": 148.82,
       "outlays_billions": 157.46,
       "balance_billions": -8.64,
-      "real_balance_billions": -86.19,
+      "real_balance_billions": -86.27,
       "pct_of_gdp": -1.01
     },
     {
@@ -573,7 +573,7 @@
       "receipts_billions": 152.97,
       "outlays_billions": 178.13,
       "balance_billions": -25.16,
-      "real_balance_billions": -240.7,
+      "real_balance_billions": -240.92,
       "pct_of_gdp": -2.67
     },
     {
@@ -581,7 +581,7 @@
       "receipts_billions": 186.88,
       "outlays_billions": 183.64,
       "balance_billions": 3.24,
-      "real_balance_billions": 29.39,
+      "real_balance_billions": 29.42,
       "pct_of_gdp": 0.32
     },
     {
@@ -589,7 +589,7 @@
       "receipts_billions": 192.81,
       "outlays_billions": 195.65,
       "balance_billions": -2.84,
-      "real_balance_billions": -24.34,
+      "real_balance_billions": -24.36,
       "pct_of_gdp": -0.26
     },
     {
@@ -597,7 +597,7 @@
       "receipts_billions": 187.14,
       "outlays_billions": 210.17,
       "balance_billions": -23.03,
-      "real_balance_billions": -189.27,
+      "real_balance_billions": -189.43,
       "pct_of_gdp": -1.98
     },
     {
@@ -605,7 +605,7 @@
       "receipts_billions": 207.31,
       "outlays_billions": 230.68,
       "balance_billions": -23.37,
-      "real_balance_billions": -185.97,
+      "real_balance_billions": -186.14,
       "pct_of_gdp": -1.83
     },
     {
@@ -613,7 +613,7 @@
       "receipts_billions": 230.8,
       "outlays_billions": 245.71,
       "balance_billions": -14.91,
-      "real_balance_billions": -111.75,
+      "real_balance_billions": -111.85,
       "pct_of_gdp": -1.05
     },
     {
@@ -621,7 +621,7 @@
       "receipts_billions": 263.22,
       "outlays_billions": 269.36,
       "balance_billions": -6.13,
-      "real_balance_billions": -41.37,
+      "real_balance_billions": -41.41,
       "pct_of_gdp": -0.4
     },
     {
@@ -629,7 +629,7 @@
       "receipts_billions": 279.09,
       "outlays_billions": 332.33,
       "balance_billions": -53.24,
-      "real_balance_billions": -329.2,
+      "real_balance_billions": -329.5,
       "pct_of_gdp": -3.16
     },
     {
@@ -637,7 +637,7 @@
       "receipts_billions": 298.06,
       "outlays_billions": 371.79,
       "balance_billions": -73.73,
-      "real_balance_billions": -431.13,
+      "real_balance_billions": -431.52,
       "pct_of_gdp": -3.94
     },
     {
@@ -645,7 +645,7 @@
       "receipts_billions": 355.56,
       "outlays_billions": 409.22,
       "balance_billions": -53.66,
-      "real_balance_billions": -294.62,
+      "real_balance_billions": -294.88,
       "pct_of_gdp": -2.58
     },
     {
@@ -653,7 +653,7 @@
       "receipts_billions": 399.56,
       "outlays_billions": 458.75,
       "balance_billions": -59.19,
-      "real_balance_billions": -301.94,
+      "real_balance_billions": -302.21,
       "pct_of_gdp": -2.52
     },
     {
@@ -661,7 +661,7 @@
       "receipts_billions": 463.3,
       "outlays_billions": 504.03,
       "balance_billions": -40.73,
-      "real_balance_billions": -186.75,
+      "real_balance_billions": -186.92,
       "pct_of_gdp": -1.55
     },
     {
@@ -669,7 +669,7 @@
       "receipts_billions": 517.11,
       "outlays_billions": 590.94,
       "balance_billions": -73.83,
-      "real_balance_billions": -298.13,
+      "real_balance_billions": -298.4,
       "pct_of_gdp": -2.58
     },
     {
@@ -677,7 +677,7 @@
       "receipts_billions": 599.27,
       "outlays_billions": 678.24,
       "balance_billions": -78.97,
-      "real_balance_billions": -289.02,
+      "real_balance_billions": -289.27,
       "pct_of_gdp": -2.46
     },
     {
@@ -685,7 +685,7 @@
       "receipts_billions": 617.77,
       "outlays_billions": 745.74,
       "balance_billions": -127.98,
-      "real_balance_billions": -441.32,
+      "real_balance_billions": -441.72,
       "pct_of_gdp": -3.83
     },
     {
@@ -693,7 +693,7 @@
       "receipts_billions": 600.56,
       "outlays_billions": 808.36,
       "balance_billions": -207.8,
-      "real_balance_billions": -694.27,
+      "real_balance_billions": -694.89,
       "pct_of_gdp": -5.72
     },
     {
@@ -701,7 +701,7 @@
       "receipts_billions": 666.44,
       "outlays_billions": 851.8,
       "balance_billions": -185.37,
-      "real_balance_billions": -593.8,
+      "real_balance_billions": -594.33,
       "pct_of_gdp": -4.59
     },
     {
@@ -709,7 +709,7 @@
       "receipts_billions": 734.04,
       "outlays_billions": 946.34,
       "balance_billions": -212.31,
-      "real_balance_billions": -656.8,
+      "real_balance_billions": -657.39,
       "pct_of_gdp": -4.89
     },
     {
@@ -717,7 +717,7 @@
       "receipts_billions": 769.15,
       "outlays_billions": 990.38,
       "balance_billions": -221.23,
-      "real_balance_billions": -671.65,
+      "real_balance_billions": -672.25,
       "pct_of_gdp": -4.83
     },
     {
@@ -725,7 +725,7 @@
       "receipts_billions": 854.29,
       "outlays_billions": 1004.02,
       "balance_billions": -149.73,
-      "real_balance_billions": -438.51,
+      "real_balance_billions": -438.9,
       "pct_of_gdp": -3.08
     },
     {
@@ -733,7 +733,7 @@
       "receipts_billions": 909.24,
       "outlays_billions": 1064.42,
       "balance_billions": -155.18,
-      "real_balance_billions": -436.66,
+      "real_balance_billions": -437.05,
       "pct_of_gdp": -2.96
     },
     {
@@ -741,7 +741,7 @@
       "receipts_billions": 991.1,
       "outlays_billions": 1143.74,
       "balance_billions": -152.64,
-      "real_balance_billions": -409.74,
+      "real_balance_billions": -410.1,
       "pct_of_gdp": -2.71
     },
     {
@@ -749,7 +749,7 @@
       "receipts_billions": 1031.96,
       "outlays_billions": 1252.99,
       "balance_billions": -221.04,
-      "real_balance_billions": -562.96,
+      "real_balance_billions": -563.46,
       "pct_of_gdp": -3.71
     },
     {
@@ -757,7 +757,7 @@
       "receipts_billions": 1054.99,
       "outlays_billions": 1324.23,
       "balance_billions": -269.24,
-      "real_balance_billions": -657.86,
+      "real_balance_billions": -658.45,
       "pct_of_gdp": -4.37
     },
     {
@@ -765,7 +765,7 @@
       "receipts_billions": 1091.21,
       "outlays_billions": 1381.53,
       "balance_billions": -290.32,
-      "real_balance_billions": -688.51,
+      "real_balance_billions": -689.13,
       "pct_of_gdp": -4.45
     },
     {
@@ -773,7 +773,7 @@
       "receipts_billions": 1154.33,
       "outlays_billions": 1409.39,
       "balance_billions": -255.05,
-      "real_balance_billions": -587.52,
+      "real_balance_billions": -588.05,
       "pct_of_gdp": -3.72
     },
     {
@@ -781,7 +781,7 @@
       "receipts_billions": 1258.57,
       "outlays_billions": 1461.75,
       "balance_billions": -203.19,
-      "real_balance_billions": -456.17,
+      "real_balance_billions": -456.57,
       "pct_of_gdp": -2.79
     },
     {
@@ -789,7 +789,7 @@
       "receipts_billions": 1351.79,
       "outlays_billions": 1515.74,
       "balance_billions": -163.95,
-      "real_balance_billions": -358.03,
+      "real_balance_billions": -358.35,
       "pct_of_gdp": -2.15
     },
     {
@@ -797,7 +797,7 @@
       "receipts_billions": 1453.05,
       "outlays_billions": 1560.48,
       "balance_billions": -107.43,
-      "real_balance_billions": -227.92,
+      "real_balance_billions": -228.12,
       "pct_of_gdp": -1.33
     },
     {
@@ -805,7 +805,7 @@
       "receipts_billions": 1579.23,
       "outlays_billions": 1601.12,
       "balance_billions": -21.88,
-      "real_balance_billions": -45.36,
+      "real_balance_billions": -45.4,
       "pct_of_gdp": -0.26
     },
     {
@@ -813,7 +813,7 @@
       "receipts_billions": 1721.73,
       "outlays_billions": 1652.46,
       "balance_billions": 69.27,
-      "real_balance_billions": 141.41,
+      "real_balance_billions": 141.54,
       "pct_of_gdp": 0.76
     },
     {
@@ -821,7 +821,7 @@
       "receipts_billions": 1827.45,
       "outlays_billions": 1701.84,
       "balance_billions": 125.61,
-      "real_balance_billions": 250.93,
+      "real_balance_billions": 251.16,
       "pct_of_gdp": 1.3
     },
     {
@@ -829,7 +829,7 @@
       "receipts_billions": 2025.19,
       "outlays_billions": 1788.95,
       "balance_billions": 236.24,
-      "real_balance_billions": 456.52,
+      "real_balance_billions": 456.93,
       "pct_of_gdp": 2.3
     },
     {
@@ -837,7 +837,7 @@
       "receipts_billions": 1991.08,
       "outlays_billions": 1862.85,
       "balance_billions": 128.24,
-      "real_balance_billions": 241.01,
+      "real_balance_billions": 241.22,
       "pct_of_gdp": 1.21
     },
     {
@@ -845,7 +845,7 @@
       "receipts_billions": 1853.14,
       "outlays_billions": 2010.89,
       "balance_billions": -157.76,
-      "real_balance_billions": -291.86,
+      "real_balance_billions": -292.12,
       "pct_of_gdp": -1.44
     },
     {
@@ -853,7 +853,7 @@
       "receipts_billions": 1782.31,
       "outlays_billions": 2159.9,
       "balance_billions": -377.58,
-      "real_balance_billions": -683.02,
+      "real_balance_billions": -683.63,
       "pct_of_gdp": -3.3
     },
     {
@@ -861,7 +861,7 @@
       "receipts_billions": 1880.11,
       "outlays_billions": 2292.84,
       "balance_billions": -412.73,
-      "real_balance_billions": -727.14,
+      "real_balance_billions": -727.79,
       "pct_of_gdp": -3.38
     },
     {
@@ -869,7 +869,7 @@
       "receipts_billions": 2153.61,
       "outlays_billions": 2471.96,
       "balance_billions": -318.35,
-      "real_balance_billions": -542.46,
+      "real_balance_billions": -542.94,
       "pct_of_gdp": -2.44
     },
     {
@@ -877,7 +877,7 @@
       "receipts_billions": 2406.87,
       "outlays_billions": 2655.05,
       "balance_billions": -248.18,
-      "real_balance_billions": -409.67,
+      "real_balance_billions": -410.04,
       "pct_of_gdp": -1.8
     },
     {
@@ -885,7 +885,7 @@
       "receipts_billions": 2567.99,
       "outlays_billions": 2728.69,
       "balance_billions": -160.7,
-      "real_balance_billions": -257.91,
+      "real_balance_billions": -258.14,
       "pct_of_gdp": -1.11
     },
     {
@@ -893,7 +893,7 @@
       "receipts_billions": 2523.99,
       "outlays_billions": 2982.54,
       "balance_billions": -458.55,
-      "real_balance_billions": -708.73,
+      "real_balance_billions": -709.36,
       "pct_of_gdp": -3.1
     },
     {
@@ -901,7 +901,7 @@
       "receipts_billions": 2104.99,
       "outlays_billions": 3517.68,
       "balance_billions": -1412.69,
-      "real_balance_billions": -2191.23,
+      "real_balance_billions": -2193.19,
       "pct_of_gdp": -9.76
     },
     {
@@ -909,7 +909,7 @@
       "receipts_billions": 2162.71,
       "outlays_billions": 3457.08,
       "balance_billions": -1294.37,
-      "real_balance_billions": -1975.31,
+      "real_balance_billions": -1977.07,
       "pct_of_gdp": -8.6
     },
     {
@@ -917,7 +917,7 @@
       "receipts_billions": 2303.47,
       "outlays_billions": 3603.07,
       "balance_billions": -1299.6,
-      "real_balance_billions": -1922.6,
+      "real_balance_billions": -1924.31,
       "pct_of_gdp": -8.33
     },
     {
@@ -925,7 +925,7 @@
       "receipts_billions": 2449.99,
       "outlays_billions": 3526.56,
       "balance_billions": -1076.57,
-      "real_balance_billions": -1560.36,
+      "real_balance_billions": -1561.76,
       "pct_of_gdp": -6.62
     },
     {
@@ -933,7 +933,7 @@
       "receipts_billions": 2775.11,
       "outlays_billions": 3454.88,
       "balance_billions": -679.77,
-      "real_balance_billions": -971.02,
+      "real_balance_billions": -971.89,
       "pct_of_gdp": -4.03
     },
     {
@@ -941,7 +941,7 @@
       "receipts_billions": 3021.49,
       "outlays_billions": 3506.28,
       "balance_billions": -484.79,
-      "real_balance_billions": -681.45,
+      "real_balance_billions": -682.06,
       "pct_of_gdp": -2.75
     },
     {
@@ -949,7 +949,7 @@
       "receipts_billions": 3248.72,
       "outlays_billions": 3687.62,
       "balance_billions": -438.9,
-      "real_balance_billions": -616.21,
+      "real_balance_billions": -616.76,
       "pct_of_gdp": -2.4
     },
     {
@@ -957,7 +957,7 @@
       "receipts_billions": 3266.69,
       "outlays_billions": 3854.1,
       "balance_billions": -587.41,
-      "real_balance_billions": -814.44,
+      "real_balance_billions": -815.17,
       "pct_of_gdp": -3.12
     },
     {
@@ -965,7 +965,7 @@
       "receipts_billions": 3314.89,
       "outlays_billions": 3980.61,
       "balance_billions": -665.71,
-      "real_balance_billions": -903.75,
+      "real_balance_billions": -904.56,
       "pct_of_gdp": -3.39
     },
     {
@@ -973,7 +973,7 @@
       "receipts_billions": 3328.75,
       "outlays_billions": 4107.74,
       "balance_billions": -779.0,
-      "real_balance_billions": -1032.34,
+      "real_balance_billions": -1033.26,
       "pct_of_gdp": -3.77
     },
     {
@@ -981,7 +981,7 @@
       "receipts_billions": 3462.2,
       "outlays_billions": 4446.58,
       "balance_billions": -984.39,
-      "real_balance_billions": -1281.3,
+      "real_balance_billions": -1282.45,
       "pct_of_gdp": -4.57
     },
     {
@@ -989,7 +989,7 @@
       "receipts_billions": 3419.96,
       "outlays_billions": 6551.87,
       "balance_billions": -3131.92,
-      "real_balance_billions": -4026.9,
+      "real_balance_billions": -4030.5,
       "pct_of_gdp": -14.65
     },
     {
@@ -997,7 +997,7 @@
       "receipts_billions": 4045.98,
       "outlays_billions": 6818.16,
       "balance_billions": -2772.18,
-      "real_balance_billions": -3404.43,
+      "real_balance_billions": -3407.47,
       "pct_of_gdp": -11.67
     },
     {
@@ -1005,7 +1005,7 @@
       "receipts_billions": 4896.12,
       "outlays_billions": 6271.51,
       "balance_billions": -1375.39,
-      "real_balance_billions": -1563.92,
+      "real_balance_billions": -1565.31,
       "pct_of_gdp": -5.28
     },
     {
@@ -1013,7 +1013,7 @@
       "receipts_billions": 4439.28,
       "outlays_billions": 6134.43,
       "balance_billions": -1695.15,
-      "real_balance_billions": -1851.3,
+      "real_balance_billions": -1852.95,
       "pct_of_gdp": -6.09
     },
     {
@@ -1021,7 +1021,7 @@
       "receipts_billions": 4918.74,
       "outlays_billions": 6751.55,
       "balance_billions": -1832.82,
-      "real_balance_billions": -1944.3,
+      "real_balance_billions": -1946.04,
       "pct_of_gdp": -6.24
     },
     {
@@ -1029,7 +1029,7 @@
       "receipts_billions": 5234.62,
       "outlays_billions": 7009.97,
       "balance_billions": -1775.36,
-      "real_balance_billions": -1835.06,
+      "real_balance_billions": -1836.7,
       "pct_of_gdp": -5.75
     },
     {

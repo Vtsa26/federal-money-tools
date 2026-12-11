@@ -3,7 +3,7 @@
     "source_total": "OMB / St. Louis Fed via FRED (GFDEGDQ188S)",
     "source_public": "OMB / St. Louis Fed via FRED (FYGFGDQ188S)",
     "source_components": "FRED GFDEBTN (Debt) & BEA GDP",
-    "pulled": "2026-12-10",
+    "pulled": "2026-12-11",
     "start_quarter": "1966 Q1",
     "latest_quarter": "2026 Q2"
   },

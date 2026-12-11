@@ -5,7 +5,7 @@
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
     "boundary_basis": "Married Filing Jointly (post-1948)",
     "real_base_year": "2026",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "calculator_years": [
       "2018",
       "2019",
@@ -1736,791 +1736,791 @@
       "top_rate": 7.0,
       "low_rate": 1.0,
       "top_threshold": 500000,
-      "real_top_threshold": 16834877
+      "real_top_threshold": 16849919
     },
     {
       "year": "1914",
       "top_rate": 7.0,
       "low_rate": 1.0,
       "top_threshold": 500000,
-      "real_top_threshold": 16610785
+      "real_top_threshold": 16625627
     },
     {
       "year": "1915",
       "top_rate": 7.0,
       "low_rate": 1.0,
       "top_threshold": 500000,
-      "real_top_threshold": 16460152
+      "real_top_threshold": 16474859
     },
     {
       "year": "1916",
       "top_rate": 15.0,
       "low_rate": 2.0,
       "top_threshold": 2000000,
-      "real_top_threshold": 61152110
+      "real_top_threshold": 61206749
     },
     {
       "year": "1917",
       "top_rate": 67.0,
       "low_rate": 2.0,
       "top_threshold": 2000000,
-      "real_top_threshold": 51893864
+      "real_top_threshold": 51940230
     },
     {
       "year": "1918",
       "top_rate": 77.0,
       "low_rate": 6.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 22123173
+      "real_top_threshold": 22142940
     },
     {
       "year": "1919",
       "top_rate": 73.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 19198235
+      "real_top_threshold": 19215388
     },
     {
       "year": "1920",
       "top_rate": 73.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 16603879
+      "real_top_threshold": 16618714
     },
     {
       "year": "1921",
       "top_rate": 73.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 18642543
+      "real_top_threshold": 18659200
     },
     {
       "year": "1922",
       "top_rate": 58.0,
       "low_rate": 4.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3973366
+      "real_top_threshold": 3976916
     },
     {
       "year": "1923",
       "top_rate": 43.5,
       "low_rate": 3.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3903453
+      "real_top_threshold": 3906941
     },
     {
       "year": "1924",
       "top_rate": 46.0,
       "low_rate": 1.5,
       "top_threshold": 500000,
-      "real_top_threshold": 9715895
+      "real_top_threshold": 9724576
     },
     {
       "year": "1925",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 1897023
+      "real_top_threshold": 1898718
     },
     {
       "year": "1926",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 1880053
+      "real_top_threshold": 1881733
     },
     {
       "year": "1927",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 1917058
+      "real_top_threshold": 1918771
     },
     {
       "year": "1928",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 1939404
+      "real_top_threshold": 1941137
     },
     {
       "year": "1929",
       "top_rate": 24.0,
       "low_rate": 0.38,
       "top_threshold": 100000,
-      "real_top_threshold": 1939404
+      "real_top_threshold": 1941137
     },
     {
       "year": "1930",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 1992631
+      "real_top_threshold": 1994412
     },
     {
       "year": "1931",
       "top_rate": 25.0,
       "low_rate": 1.12,
       "top_threshold": 100000,
-      "real_top_threshold": 2188073
+      "real_top_threshold": 2190028
     },
     {
       "year": "1932",
       "top_rate": 63.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 24393603
+      "real_top_threshold": 24415398
     },
     {
       "year": "1933",
       "top_rate": 63.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 25729593
+      "real_top_threshold": 25752582
     },
     {
       "year": "1934",
       "top_rate": 63.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 24864463
+      "real_top_threshold": 24886679
     },
     {
       "year": "1935",
       "top_rate": 63.0,
       "low_rate": 4.0,
       "top_threshold": 1000000,
-      "real_top_threshold": 24245494
+      "real_top_threshold": 24267157
     },
     {
       "year": "1936",
       "top_rate": 79.0,
       "low_rate": 4.0,
       "top_threshold": 5000000,
-      "real_top_threshold": 119988966
+      "real_top_threshold": 120096176
     },
     {
       "year": "1937",
       "top_rate": 79.0,
       "low_rate": 4.0,
       "top_threshold": 5000000,
-      "real_top_threshold": 115678818
+      "real_top_threshold": 115782176
     },
     {
       "year": "1938",
       "top_rate": 79.0,
       "low_rate": 4.0,
       "top_threshold": 5000000,
-      "real_top_threshold": 118073116
+      "real_top_threshold": 118178614
     },
     {
       "year": "1939",
       "top_rate": 79.0,
       "low_rate": 4.0,
       "top_threshold": 5000000,
-      "real_top_threshold": 119629503
+      "real_top_threshold": 119736391
     },
     {
       "year": "1940",
       "top_rate": 81.1,
       "low_rate": 4.4,
       "top_threshold": 5000000,
-      "real_top_threshold": 118775515
+      "real_top_threshold": 118881640
     },
     {
       "year": "1941",
       "top_rate": 81.0,
       "low_rate": 10.0,
       "top_threshold": 5000000,
-      "real_top_threshold": 112994703
+      "real_top_threshold": 113095663
     },
     {
       "year": "1942",
       "top_rate": 88.0,
       "low_rate": 19.0,
       "top_threshold": 200000,
-      "real_top_threshold": 4074727
+      "real_top_threshold": 4078368
     },
     {
       "year": "1943",
       "top_rate": 88.0,
       "low_rate": 19.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3845193
+      "real_top_threshold": 3848629
     },
     {
       "year": "1944",
       "top_rate": 94.0,
       "low_rate": 23.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3783262
+      "real_top_threshold": 3786642
     },
     {
       "year": "1945",
       "top_rate": 94.0,
       "low_rate": 23.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3699150
+      "real_top_threshold": 3702456
     },
     {
       "year": "1946",
       "top_rate": 86.45,
       "low_rate": 19.0,
       "top_threshold": 200000,
-      "real_top_threshold": 3410105
+      "real_top_threshold": 3413152
     },
     {
       "year": "1947",
       "top_rate": 86.45,
       "low_rate": 19.0,
       "top_threshold": 200000,
-      "real_top_threshold": 2981137
+      "real_top_threshold": 2983800
     },
     {
       "year": "1948",
       "top_rate": 82.13,
       "low_rate": 16.6,
       "top_threshold": 400000,
-      "real_top_threshold": 5536545
+      "real_top_threshold": 5541491
     },
     {
       "year": "1949",
       "top_rate": 82.13,
       "low_rate": 16.6,
       "top_threshold": 400000,
-      "real_top_threshold": 5590805
+      "real_top_threshold": 5595801
     },
     {
       "year": "1950",
       "top_rate": 84.36,
       "low_rate": 17.4,
       "top_threshold": 400000,
-      "real_top_threshold": 5530793
+      "real_top_threshold": 5535735
     },
     {
       "year": "1951",
       "top_rate": 91.0,
       "low_rate": 20.4,
       "top_threshold": 400000,
-      "real_top_threshold": 5127747
+      "real_top_threshold": 5132328
     },
     {
       "year": "1952",
       "top_rate": 92.0,
       "low_rate": 22.2,
       "top_threshold": 400000,
-      "real_top_threshold": 5013475
+      "real_top_threshold": 5017954
     },
     {
       "year": "1953",
       "top_rate": 92.0,
       "low_rate": 22.2,
       "top_threshold": 400000,
-      "real_top_threshold": 4972893
+      "real_top_threshold": 4977336
     },
     {
       "year": "1954",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4957458
+      "real_top_threshold": 4961888
     },
     {
       "year": "1955",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4971345
+      "real_top_threshold": 4975787
     },
     {
       "year": "1956",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4896668
+      "real_top_threshold": 4901043
     },
     {
       "year": "1957",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4738336
+      "real_top_threshold": 4742570
     },
     {
       "year": "1958",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4612455
+      "real_top_threshold": 4616576
     },
     {
       "year": "1959",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4566304
+      "real_top_threshold": 4570384
     },
     {
       "year": "1960",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4500685
+      "real_top_threshold": 4504706
     },
     {
       "year": "1961",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4453006
+      "real_top_threshold": 4456984
     },
     {
       "year": "1962",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4400257
+      "real_top_threshold": 4404188
     },
     {
       "year": "1963",
       "top_rate": 91.0,
       "low_rate": 20.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4346376
+      "real_top_threshold": 4350259
     },
     {
       "year": "1964",
       "top_rate": 77.0,
       "low_rate": 16.0,
       "top_threshold": 400000,
-      "real_top_threshold": 4291491
+      "real_top_threshold": 4295326
     },
     {
       "year": "1965",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 2112263
+      "real_top_threshold": 2114150
     },
     {
       "year": "1966",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 2050440
+      "real_top_threshold": 2052273
     },
     {
       "year": "1967",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1995120
+      "real_top_threshold": 1996903
     },
     {
       "year": "1968",
       "top_rate": 75.25,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1913384
+      "real_top_threshold": 1915094
     },
     {
       "year": "1969",
       "top_rate": 77.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1814281
+      "real_top_threshold": 1815902
     },
     {
       "year": "1970",
       "top_rate": 71.75,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1714202
+      "real_top_threshold": 1715733
     },
     {
       "year": "1971",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1643644
+      "real_top_threshold": 1645112
     },
     {
       "year": "1972",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1591563
+      "real_top_threshold": 1592986
     },
     {
       "year": "1973",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1498961
+      "real_top_threshold": 1500301
     },
     {
       "year": "1974",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1349749
+      "real_top_threshold": 1350955
     },
     {
       "year": "1975",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1236678
+      "real_top_threshold": 1237783
     },
     {
       "year": "1976",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 200000,
-      "real_top_threshold": 1169493
+      "real_top_threshold": 1170538
     },
     {
       "year": "1977",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 203200,
-      "real_top_threshold": 1115667
+      "real_top_threshold": 1116664
     },
     {
       "year": "1978",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 203200,
-      "real_top_threshold": 1036567
+      "real_top_threshold": 1037493
     },
     {
       "year": "1979",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 215400,
-      "real_top_threshold": 987648
+      "real_top_threshold": 988530
     },
     {
       "year": "1980",
       "top_rate": 70.0,
       "low_rate": 14.0,
       "top_threshold": 215400,
-      "real_top_threshold": 869797
+      "real_top_threshold": 870574
     },
     {
       "year": "1981",
       "top_rate": 69.12,
       "low_rate": 14.0,
       "top_threshold": 215400,
-      "real_top_threshold": 788326
+      "real_top_threshold": 789030
     },
     {
       "year": "1982",
       "top_rate": 50.0,
       "low_rate": 12.0,
       "top_threshold": 85600,
-      "real_top_threshold": 295182
+      "real_top_threshold": 295446
     },
     {
       "year": "1983",
       "top_rate": 50.0,
       "low_rate": 11.0,
       "top_threshold": 109400,
-      "real_top_threshold": 365512
+      "real_top_threshold": 365838
     },
     {
       "year": "1984",
       "top_rate": 50.0,
       "low_rate": 11.0,
       "top_threshold": 162400,
-      "real_top_threshold": 520216
+      "real_top_threshold": 520681
     },
     {
       "year": "1985",
       "top_rate": 50.0,
       "low_rate": 11.0,
       "top_threshold": 169020,
-      "real_top_threshold": 522882
+      "real_top_threshold": 523349
     },
     {
       "year": "1986",
       "top_rate": 50.0,
       "low_rate": 11.0,
       "top_threshold": 175250,
-      "real_top_threshold": 532057
+      "real_top_threshold": 532532
     },
     {
       "year": "1987",
       "top_rate": 38.5,
       "low_rate": 11.0,
       "top_threshold": 90000,
-      "real_top_threshold": 263580
+      "real_top_threshold": 263815
     },
     {
       "year": "1988",
       "top_rate": 28.0,
       "low_rate": 15.0,
       "top_threshold": 29750,
-      "real_top_threshold": 83714
+      "real_top_threshold": 83789
     },
     {
       "year": "1989",
       "top_rate": 28.0,
       "low_rate": 15.0,
       "top_threshold": 30950,
-      "real_top_threshold": 83081
+      "real_top_threshold": 83155
     },
     {
       "year": "1990",
       "top_rate": 28.0,
       "low_rate": 15.0,
       "top_threshold": 32450,
-      "real_top_threshold": 82646
+      "real_top_threshold": 82720
     },
     {
       "year": "1991",
       "top_rate": 31.0,
       "low_rate": 15.0,
       "top_threshold": 82150,
-      "real_top_threshold": 200725
+      "real_top_threshold": 200904
     },
     {
       "year": "1992",
       "top_rate": 31.0,
       "low_rate": 15.0,
       "top_threshold": 86500,
-      "real_top_threshold": 205140
+      "real_top_threshold": 205323
     },
     {
       "year": "1993",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 250000,
-      "real_top_threshold": 575892
+      "real_top_threshold": 576406
     },
     {
       "year": "1994",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 250000,
-      "real_top_threshold": 561257
+      "real_top_threshold": 561759
     },
     {
       "year": "1995",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 256500,
-      "real_top_threshold": 560136
+      "real_top_threshold": 560636
     },
     {
       "year": "1996",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 263750,
-      "real_top_threshold": 559566
+      "real_top_threshold": 560066
     },
     {
       "year": "1997",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 271050,
-      "real_top_threshold": 561918
+      "real_top_threshold": 562420
     },
     {
       "year": "1998",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 278450,
-      "real_top_threshold": 568435
+      "real_top_threshold": 568943
     },
     {
       "year": "1999",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 283150,
-      "real_top_threshold": 565653
+      "real_top_threshold": 566158
     },
     {
       "year": "2000",
       "top_rate": 39.6,
       "low_rate": 15.0,
       "top_threshold": 288350,
-      "real_top_threshold": 557224
+      "real_top_threshold": 557722
     },
     {
       "year": "2001",
       "top_rate": 39.1,
       "low_rate": 10.0,
       "top_threshold": 297350,
-      "real_top_threshold": 558823
+      "real_top_threshold": 559323
     },
     {
       "year": "2002",
       "top_rate": 38.6,
       "low_rate": 10.0,
       "top_threshold": 307050,
-      "real_top_threshold": 568044
+      "real_top_threshold": 568551
     },
     {
       "year": "2003",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 311950,
-      "real_top_threshold": 564299
+      "real_top_threshold": 564803
     },
     {
       "year": "2004",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 319100,
-      "real_top_threshold": 562181
+      "real_top_threshold": 562684
     },
     {
       "year": "2005",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 326450,
-      "real_top_threshold": 556258
+      "real_top_threshold": 556755
     },
     {
       "year": "2006",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 336550,
-      "real_top_threshold": 555546
+      "real_top_threshold": 556043
     },
     {
       "year": "2007",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 349700,
-      "real_top_threshold": 561243
+      "real_top_threshold": 561744
     },
     {
       "year": "2008",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 357700,
-      "real_top_threshold": 552858
+      "real_top_threshold": 553352
     },
     {
       "year": "2009",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 372950,
-      "real_top_threshold": 578485
+      "real_top_threshold": 579001
     },
     {
       "year": "2010",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 373650,
-      "real_top_threshold": 570219
+      "real_top_threshold": 570728
     },
     {
       "year": "2011",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 379150,
-      "real_top_threshold": 560905
+      "real_top_threshold": 561406
     },
     {
       "year": "2012",
       "top_rate": 35.0,
       "low_rate": 10.0,
       "top_threshold": 388350,
-      "real_top_threshold": 562868
+      "real_top_threshold": 563371
     },
     {
       "year": "2013",
       "top_rate": 39.6,
       "low_rate": 10.0,
       "top_threshold": 450000,
-      "real_top_threshold": 642806
+      "real_top_threshold": 643380
     },
     {
       "year": "2014",
       "top_rate": 39.6,
       "low_rate": 10.0,
       "top_threshold": 457600,
-      "real_top_threshold": 643228
+      "real_top_threshold": 643802
     },
     {
       "year": "2015",
       "top_rate": 39.6,
       "low_rate": 10.0,
       "top_threshold": 464850,
-      "real_top_threshold": 652645
+      "real_top_threshold": 653228
     },
     {
       "year": "2016",
       "top_rate": 39.6,
       "low_rate": 10.0,
       "top_threshold": 466950,
-      "real_top_threshold": 647425
+      "real_top_threshold": 648004
     },
     {
       "year": "2017",
       "top_rate": 39.6,
       "low_rate": 10.0,
       "top_threshold": 470700,
-      "real_top_threshold": 639013
+      "real_top_threshold": 639584
     },
     {
       "year": "2018",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 600000,
-      "real_top_threshold": 795126
+      "real_top_threshold": 795837
     },
     {
       "year": "2019",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 612350,
-      "real_top_threshold": 797048
+      "real_top_threshold": 797761
     },
     {
       "year": "2020",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 622050,
-      "real_top_threshold": 799808
+      "real_top_threshold": 800522
     },
     {
       "year": "2021",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 628300,
-      "real_top_threshold": 771595
+      "real_top_threshold": 772285
     },
     {
       "year": "2022",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 647850,
-      "real_top_threshold": 736651
+      "real_top_threshold": 737310
     },
     {
       "year": "2023",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 693750,
-      "real_top_threshold": 757655
+      "real_top_threshold": 758332
     },
     {
       "year": "2024",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 731200,
-      "real_top_threshold": 775676
+      "real_top_threshold": 776369
     },
     {
       "year": "2025",
       "top_rate": 37.0,
       "low_rate": 10.0,
       "top_threshold": 751600,
-      "real_top_threshold": 776875
+      "real_top_threshold": 777569
     },
     {
       "year": "2026",

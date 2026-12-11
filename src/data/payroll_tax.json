@@ -3,7 +3,7 @@
     "source_ssa": "Social Security Administration (OASDI Contribution and Benefit Base, 1937\u20132027)",
     "source_rates": "Internal Revenue Code \u00a7\u00a7 3101, 3111, 1401 (FICA & SECA)",
     "source_cpi": "U.S. BLS via FRED (CPIAUCNS, 2026 dollars)",
-    "pulled": "2026-12-10",
+    "pulled": "2026-12-11",
     "start_year": "1937",
     "latest_year": "2027",
     "calculator_years": [
@@ -48,13 +48,13 @@
     "max_oasdi_employee": 11922.6,
     "max_oasdi_self_employed": 23845.2,
     "first_year_1937_nominal": 3000,
-    "first_year_1937_real": 69407
+    "first_year_1937_real": 69469
   },
   "history": [
     {
       "year": "1937",
       "wage_base": 3000,
-      "real_wage_base": 69407,
+      "real_wage_base": 69469,
       "yoy_pct": null,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -62,7 +62,7 @@
     {
       "year": "1938",
       "wage_base": 3000,
-      "real_wage_base": 70844,
+      "real_wage_base": 70907,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -70,7 +70,7 @@
     {
       "year": "1939",
       "wage_base": 3000,
-      "real_wage_base": 71778,
+      "real_wage_base": 71842,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -78,7 +78,7 @@
     {
       "year": "1940",
       "wage_base": 3000,
-      "real_wage_base": 71265,
+      "real_wage_base": 71329,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -86,7 +86,7 @@
     {
       "year": "1941",
       "wage_base": 3000,
-      "real_wage_base": 67797,
+      "real_wage_base": 67857,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -94,7 +94,7 @@
     {
       "year": "1942",
       "wage_base": 3000,
-      "real_wage_base": 61121,
+      "real_wage_base": 61176,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -102,7 +102,7 @@
     {
       "year": "1943",
       "wage_base": 3000,
-      "real_wage_base": 57678,
+      "real_wage_base": 57729,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -110,7 +110,7 @@
     {
       "year": "1944",
       "wage_base": 3000,
-      "real_wage_base": 56749,
+      "real_wage_base": 56800,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -118,7 +118,7 @@
     {
       "year": "1945",
       "wage_base": 3000,
-      "real_wage_base": 55487,
+      "real_wage_base": 55537,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -126,7 +126,7 @@
     {
       "year": "1946",
       "wage_base": 3000,
-      "real_wage_base": 51152,
+      "real_wage_base": 51197,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -134,7 +134,7 @@
     {
       "year": "1947",
       "wage_base": 3000,
-      "real_wage_base": 44717,
+      "real_wage_base": 44757,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -142,7 +142,7 @@
     {
       "year": "1948",
       "wage_base": 3000,
-      "real_wage_base": 41524,
+      "real_wage_base": 41561,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -150,7 +150,7 @@
     {
       "year": "1949",
       "wage_base": 3000,
-      "real_wage_base": 41931,
+      "real_wage_base": 41969,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -158,7 +158,7 @@
     {
       "year": "1950",
       "wage_base": 3000,
-      "real_wage_base": 41481,
+      "real_wage_base": 41518,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -166,7 +166,7 @@
     {
       "year": "1951",
       "wage_base": 3600,
-      "real_wage_base": 46150,
+      "real_wage_base": 46191,
       "yoy_pct": 20.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -174,7 +174,7 @@
     {
       "year": "1952",
       "wage_base": 3600,
-      "real_wage_base": 45121,
+      "real_wage_base": 45162,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -182,7 +182,7 @@
     {
       "year": "1953",
       "wage_base": 3600,
-      "real_wage_base": 44756,
+      "real_wage_base": 44796,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -190,7 +190,7 @@
     {
       "year": "1954",
       "wage_base": 3600,
-      "real_wage_base": 44617,
+      "real_wage_base": 44657,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -198,7 +198,7 @@
     {
       "year": "1955",
       "wage_base": 4200,
-      "real_wage_base": 52199,
+      "real_wage_base": 52246,
       "yoy_pct": 16.67,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -206,7 +206,7 @@
     {
       "year": "1956",
       "wage_base": 4200,
-      "real_wage_base": 51415,
+      "real_wage_base": 51461,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -214,7 +214,7 @@
     {
       "year": "1957",
       "wage_base": 4200,
-      "real_wage_base": 49753,
+      "real_wage_base": 49797,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -222,7 +222,7 @@
     {
       "year": "1958",
       "wage_base": 4200,
-      "real_wage_base": 48431,
+      "real_wage_base": 48474,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -230,7 +230,7 @@
     {
       "year": "1959",
       "wage_base": 4800,
-      "real_wage_base": 54796,
+      "real_wage_base": 54845,
       "yoy_pct": 14.29,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -238,7 +238,7 @@
     {
       "year": "1960",
       "wage_base": 4800,
-      "real_wage_base": 54008,
+      "real_wage_base": 54056,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -246,7 +246,7 @@
     {
       "year": "1961",
       "wage_base": 4800,
-      "real_wage_base": 53436,
+      "real_wage_base": 53484,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -254,7 +254,7 @@
     {
       "year": "1962",
       "wage_base": 4800,
-      "real_wage_base": 52803,
+      "real_wage_base": 52850,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -262,7 +262,7 @@
     {
       "year": "1963",
       "wage_base": 4800,
-      "real_wage_base": 52157,
+      "real_wage_base": 52203,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -270,7 +270,7 @@
     {
       "year": "1964",
       "wage_base": 4800,
-      "real_wage_base": 51498,
+      "real_wage_base": 51544,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -278,7 +278,7 @@
     {
       "year": "1965",
       "wage_base": 4800,
-      "real_wage_base": 50694,
+      "real_wage_base": 50740,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -286,7 +286,7 @@
     {
       "year": "1966",
       "wage_base": 6600,
-      "real_wage_base": 67665,
+      "real_wage_base": 67725,
       "yoy_pct": 37.5,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -294,7 +294,7 @@
     {
       "year": "1967",
       "wage_base": 6600,
-      "real_wage_base": 65839,
+      "real_wage_base": 65898,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -302,7 +302,7 @@
     {
       "year": "1968",
       "wage_base": 7800,
-      "real_wage_base": 74622,
+      "real_wage_base": 74689,
       "yoy_pct": 18.18,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -310,7 +310,7 @@
     {
       "year": "1969",
       "wage_base": 7800,
-      "real_wage_base": 70757,
+      "real_wage_base": 70820,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -318,7 +318,7 @@
     {
       "year": "1970",
       "wage_base": 7800,
-      "real_wage_base": 66854,
+      "real_wage_base": 66914,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -326,7 +326,7 @@
     {
       "year": "1971",
       "wage_base": 7800,
-      "real_wage_base": 64102,
+      "real_wage_base": 64159,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -334,7 +334,7 @@
     {
       "year": "1972",
       "wage_base": 9000,
-      "real_wage_base": 71620,
+      "real_wage_base": 71684,
       "yoy_pct": 15.38,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -342,7 +342,7 @@
     {
       "year": "1973",
       "wage_base": 10800,
-      "real_wage_base": 80944,
+      "real_wage_base": 81016,
       "yoy_pct": 20.0,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -350,7 +350,7 @@
     {
       "year": "1974",
       "wage_base": 13200,
-      "real_wage_base": 89083,
+      "real_wage_base": 89163,
       "yoy_pct": 22.22,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -358,7 +358,7 @@
     {
       "year": "1975",
       "wage_base": 14100,
-      "real_wage_base": 87186,
+      "real_wage_base": 87264,
       "yoy_pct": 6.82,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -366,7 +366,7 @@
     {
       "year": "1976",
       "wage_base": 15300,
-      "real_wage_base": 89466,
+      "real_wage_base": 89546,
       "yoy_pct": 8.51,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -374,7 +374,7 @@
     {
       "year": "1977",
       "wage_base": 16500,
-      "real_wage_base": 90593,
+      "real_wage_base": 90674,
       "yoy_pct": 7.84,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -382,7 +382,7 @@
     {
       "year": "1978",
       "wage_base": 17700,
-      "real_wage_base": 90292,
+      "real_wage_base": 90372,
       "yoy_pct": 7.27,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -390,7 +390,7 @@
     {
       "year": "1979",
       "wage_base": 22900,
-      "real_wage_base": 105001,
+      "real_wage_base": 105094,
       "yoy_pct": 29.38,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -398,7 +398,7 @@
     {
       "year": "1980",
       "wage_base": 25900,
-      "real_wage_base": 104586,
+      "real_wage_base": 104679,
       "yoy_pct": 13.1,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -406,7 +406,7 @@
     {
       "year": "1981",
       "wage_base": 29700,
-      "real_wage_base": 108697,
+      "real_wage_base": 108794,
       "yoy_pct": 14.67,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -414,7 +414,7 @@
     {
       "year": "1982",
       "wage_base": 32400,
-      "real_wage_base": 111728,
+      "real_wage_base": 111828,
       "yoy_pct": 9.09,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -422,7 +422,7 @@
     {
       "year": "1983",
       "wage_base": 35700,
-      "real_wage_base": 119276,
+      "real_wage_base": 119382,
       "yoy_pct": 10.19,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -430,7 +430,7 @@
     {
       "year": "1984",
       "wage_base": 37800,
-      "real_wage_base": 121085,
+      "real_wage_base": 121193,
       "yoy_pct": 5.88,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -438,7 +438,7 @@
     {
       "year": "1985",
       "wage_base": 39600,
-      "real_wage_base": 122507,
+      "real_wage_base": 122616,
       "yoy_pct": 4.76,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -446,7 +446,7 @@
     {
       "year": "1986",
       "wage_base": 42000,
-      "real_wage_base": 127511,
+      "real_wage_base": 127625,
       "yoy_pct": 6.06,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -454,7 +454,7 @@
     {
       "year": "1987",
       "wage_base": 43800,
-      "real_wage_base": 128275,
+      "real_wage_base": 128390,
       "yoy_pct": 4.29,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -462,7 +462,7 @@
     {
       "year": "1988",
       "wage_base": 45000,
-      "real_wage_base": 126626,
+      "real_wage_base": 126740,
       "yoy_pct": 2.74,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -470,7 +470,7 @@
     {
       "year": "1989",
       "wage_base": 48000,
-      "real_wage_base": 128849,
+      "real_wage_base": 128964,
       "yoy_pct": 6.67,
       "employee_oasdi_rate": null,
       "max_oasdi_employee": null
@@ -478,7 +478,7 @@
     {
       "year": "1990",
       "wage_base": 51300,
-      "real_wage_base": 130654,
+      "real_wage_base": 130771,
       "yoy_pct": 6.88,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3180.6
@@ -486,7 +486,7 @@
     {
       "year": "1991",
       "wage_base": 53400,
-      "real_wage_base": 130477,
+      "real_wage_base": 130594,
       "yoy_pct": 4.09,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3310.8
@@ -494,7 +494,7 @@
     {
       "year": "1992",
       "wage_base": 55500,
-      "real_wage_base": 131622,
+      "real_wage_base": 131739,
       "yoy_pct": 3.93,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3441.0
@@ -502,7 +502,7 @@
     {
       "year": "1993",
       "wage_base": 57600,
-      "real_wage_base": 132685,
+      "real_wage_base": 132804,
       "yoy_pct": 3.78,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3571.2
@@ -510,7 +510,7 @@
     {
       "year": "1994",
       "wage_base": 60000,
-      "real_wage_base": 134702,
+      "real_wage_base": 134822,
       "yoy_pct": 4.17,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3720.0
@@ -518,7 +518,7 @@
     {
       "year": "1995",
       "wage_base": 61200,
-      "real_wage_base": 133646,
+      "real_wage_base": 133766,
       "yoy_pct": 2.0,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3794.4
@@ -526,7 +526,7 @@
     {
       "year": "1996",
       "wage_base": 62700,
-      "real_wage_base": 133023,
+      "real_wage_base": 133142,
       "yoy_pct": 2.45,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 3887.4
@@ -534,7 +534,7 @@
     {
       "year": "1997",
       "wage_base": 65400,
-      "real_wage_base": 135582,
+      "real_wage_base": 135703,
       "yoy_pct": 4.31,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 4054.8
@@ -542,7 +542,7 @@
     {
       "year": "1998",
       "wage_base": 68400,
-      "real_wage_base": 139634,
+      "real_wage_base": 139758,
       "yoy_pct": 4.59,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 4240.8
@@ -550,7 +550,7 @@
     {
       "year": "1999",
       "wage_base": 72600,
-      "real_wage_base": 145034,
+      "real_wage_base": 145164,
       "yoy_pct": 6.14,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 4501.2
@@ -558,7 +558,7 @@
     {
       "year": "2000",
       "wage_base": 76200,
-      "real_wage_base": 147253,
+      "real_wage_base": 147385,
       "yoy_pct": 4.96,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 4724.4
@@ -566,7 +566,7 @@
     {
       "year": "2001",
       "wage_base": 80400,
-      "real_wage_base": 151099,
+      "real_wage_base": 151234,
       "yoy_pct": 5.51,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 4984.8
@@ -574,7 +574,7 @@
     {
       "year": "2002",
       "wage_base": 84900,
-      "real_wage_base": 157065,
+      "real_wage_base": 157206,
       "yoy_pct": 5.6,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 5263.8
@@ -582,7 +582,7 @@
     {
       "year": "2003",
       "wage_base": 87000,
-      "real_wage_base": 157378,
+      "real_wage_base": 157518,
       "yoy_pct": 2.47,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 5394.0
@@ -590,7 +590,7 @@
     {
       "year": "2004",
       "wage_base": 87900,
-      "real_wage_base": 154860,
+      "real_wage_base": 154998,
       "yoy_pct": 1.03,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 5449.8
@@ -598,7 +598,7 @@
     {
       "year": "2005",
       "wage_base": 90000,
-      "real_wage_base": 153356,
+      "real_wage_base": 153494,
       "yoy_pct": 2.39,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 5580.0
@@ -606,7 +606,7 @@
     {
       "year": "2006",
       "wage_base": 94200,
-      "real_wage_base": 155497,
+      "real_wage_base": 155636,
       "yoy_pct": 4.67,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 5840.4
@@ -614,7 +614,7 @@
     {
       "year": "2007",
       "wage_base": 97500,
-      "real_wage_base": 156480,
+      "real_wage_base": 156620,
       "yoy_pct": 3.5,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 6045.0
@@ -622,7 +622,7 @@
     {
       "year": "2008",
       "wage_base": 102000,
-      "real_wage_base": 157650,
+      "real_wage_base": 157791,
       "yoy_pct": 4.62,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 6324.0
@@ -630,7 +630,7 @@
     {
       "year": "2009",
       "wage_base": 106800,
-      "real_wage_base": 165658,
+      "real_wage_base": 165806,
       "yoy_pct": 4.71,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 6621.6
@@ -638,7 +638,7 @@
     {
       "year": "2010",
       "wage_base": 106800,
-      "real_wage_base": 162985,
+      "real_wage_base": 163131,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 6621.6
@@ -646,7 +646,7 @@
     {
       "year": "2011",
       "wage_base": 106800,
-      "real_wage_base": 157997,
+      "real_wage_base": 158138,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": 4.2,
       "max_oasdi_employee": 4485.6
@@ -654,7 +654,7 @@
     {
       "year": "2012",
       "wage_base": 110100,
-      "real_wage_base": 159577,
+      "real_wage_base": 159720,
       "yoy_pct": 3.09,
       "employee_oasdi_rate": 4.2,
       "max_oasdi_employee": 4624.2
@@ -662,7 +662,7 @@
     {
       "year": "2013",
       "wage_base": 113700,
-      "real_wage_base": 162416,
+      "real_wage_base": 162561,
       "yoy_pct": 3.27,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7049.4
@@ -670,7 +670,7 @@
     {
       "year": "2014",
       "wage_base": 117000,
-      "real_wage_base": 164462,
+      "real_wage_base": 164609,
       "yoy_pct": 2.9,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7254.0
@@ -678,7 +678,7 @@
     {
       "year": "2015",
       "wage_base": 118500,
-      "real_wage_base": 166373,
+      "real_wage_base": 166521,
       "yoy_pct": 1.28,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7347.0
@@ -686,7 +686,7 @@
     {
       "year": "2016",
       "wage_base": 118500,
-      "real_wage_base": 164300,
+      "real_wage_base": 164447,
       "yoy_pct": 0.0,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7347.0
@@ -694,7 +694,7 @@
     {
       "year": "2017",
       "wage_base": 127200,
-      "real_wage_base": 172684,
+      "real_wage_base": 172838,
       "yoy_pct": 7.34,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7886.4
@@ -702,7 +702,7 @@
     {
       "year": "2018",
       "wage_base": 128400,
-      "real_wage_base": 170157,
+      "real_wage_base": 170309,
       "yoy_pct": 0.94,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 7960.8
@@ -710,7 +710,7 @@
     {
       "year": "2019",
       "wage_base": 132900,
-      "real_wage_base": 172986,
+      "real_wage_base": 173140,
       "yoy_pct": 3.5,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 8239.8
@@ -718,7 +718,7 @@
     {
       "year": "2020",
       "wage_base": 137700,
-      "real_wage_base": 177049,
+      "real_wage_base": 177208,
       "yoy_pct": 3.61,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 8537.4
@@ -726,7 +726,7 @@
     {
       "year": "2021",
       "wage_base": 142800,
-      "real_wage_base": 175368,
+      "real_wage_base": 175525,
       "yoy_pct": 3.7,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 8853.6
@@ -734,7 +734,7 @@
     {
       "year": "2022",
       "wage_base": 147000,
-      "real_wage_base": 167149,
+      "real_wage_base": 167299,
       "yoy_pct": 2.94,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 9114.0
@@ -742,7 +742,7 @@
     {
       "year": "2023",
       "wage_base": 160200,
-      "real_wage_base": 174957,
+      "real_wage_base": 175113,
       "yoy_pct": 8.98,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 9932.4
@@ -750,7 +750,7 @@
     {
       "year": "2024",
       "wage_base": 168600,
-      "real_wage_base": 178855,
+      "real_wage_base": 179015,
       "yoy_pct": 5.24,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 10453.2
@@ -758,7 +758,7 @@
     {
       "year": "2025",
       "wage_base": 176100,
-      "real_wage_base": 182022,
+      "real_wage_base": 182185,
       "yoy_pct": 4.45,
       "employee_oasdi_rate": 6.2,
       "max_oasdi_employee": 10918.2

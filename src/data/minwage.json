@@ -3,21 +3,21 @@
     "source_wage": "U.S. DOL / FRED (FEDMINNFRWG)",
     "source_cpi": "U.S. BLS CPI-U via FRED (CPIAUCSL)",
     "source_states": "U.S. DOL Wage and Hour Division (2026 state schedules)",
-    "pulled": "2026-12-10",
+    "pulled": "2026-12-11",
     "vintage": "CPI-U constant 2026 dollars",
     "latest_year": "2026"
   },
   "latest": {
     "year": "2026",
     "nominal": 7.25,
-    "cpi_u": 332.4,
+    "cpi_u": 332.84,
     "real_in_latest_dollars": 7.25
   },
   "peak": {
     "year": "1968",
     "nominal": 1.6,
     "cpi_u": 34.79,
-    "real_in_latest_dollars": 15.29
+    "real_in_latest_dollars": 15.31
   },
   "state_benchmarks": [
     {
@@ -62,469 +62,469 @@
       "year": "1947",
       "nominal": 0.4,
       "cpi_u": 22.33,
-      "real_in_latest_dollars": 5.95
+      "real_in_latest_dollars": 5.96
     },
     {
       "year": "1948",
       "nominal": 0.4,
       "cpi_u": 24.05,
-      "real_in_latest_dollars": 5.53
+      "real_in_latest_dollars": 5.54
     },
     {
       "year": "1949",
       "nominal": 0.4,
       "cpi_u": 23.81,
-      "real_in_latest_dollars": 5.58
+      "real_in_latest_dollars": 5.59
     },
     {
       "year": "1950",
       "nominal": 0.75,
       "cpi_u": 24.06,
-      "real_in_latest_dollars": 10.36
+      "real_in_latest_dollars": 10.37
     },
     {
       "year": "1951",
       "nominal": 0.75,
       "cpi_u": 25.97,
-      "real_in_latest_dollars": 9.6
+      "real_in_latest_dollars": 9.61
     },
     {
       "year": "1952",
       "nominal": 0.75,
       "cpi_u": 26.57,
-      "real_in_latest_dollars": 9.38
+      "real_in_latest_dollars": 9.4
     },
     {
       "year": "1953",
       "nominal": 0.75,
       "cpi_u": 26.77,
-      "real_in_latest_dollars": 9.31
+      "real_in_latest_dollars": 9.33
     },
     {
       "year": "1954",
       "nominal": 0.75,
       "cpi_u": 26.86,
-      "real_in_latest_dollars": 9.28
+      "real_in_latest_dollars": 9.29
     },
     {
       "year": "1955",
       "nominal": 0.75,
       "cpi_u": 26.8,
-      "real_in_latest_dollars": 9.3
+      "real_in_latest_dollars": 9.32
     },
     {
       "year": "1956",
       "nominal": 1.0,
       "cpi_u": 27.19,
-      "real_in_latest_dollars": 12.22
+      "real_in_latest_dollars": 12.24
     },
     {
       "year": "1957",
       "nominal": 1.0,
       "cpi_u": 28.11,
-      "real_in_latest_dollars": 11.82
+      "real_in_latest_dollars": 11.84
     },
     {
       "year": "1958",
       "nominal": 1.0,
       "cpi_u": 28.88,
-      "real_in_latest_dollars": 11.51
+      "real_in_latest_dollars": 11.52
     },
     {
       "year": "1959",
       "nominal": 1.0,
       "cpi_u": 29.15,
-      "real_in_latest_dollars": 11.4
+      "real_in_latest_dollars": 11.42
     },
     {
       "year": "1960",
       "nominal": 1.0,
       "cpi_u": 29.58,
-      "real_in_latest_dollars": 11.24
+      "real_in_latest_dollars": 11.25
     },
     {
       "year": "1961",
       "nominal": 1.15,
       "cpi_u": 29.9,
-      "real_in_latest_dollars": 12.78
+      "real_in_latest_dollars": 12.8
     },
     {
       "year": "1962",
       "nominal": 1.15,
       "cpi_u": 30.25,
-      "real_in_latest_dollars": 12.64
+      "real_in_latest_dollars": 12.65
     },
     {
       "year": "1963",
       "nominal": 1.25,
       "cpi_u": 30.63,
-      "real_in_latest_dollars": 13.56
+      "real_in_latest_dollars": 13.58
     },
     {
       "year": "1964",
       "nominal": 1.25,
       "cpi_u": 31.04,
-      "real_in_latest_dollars": 13.39
+      "real_in_latest_dollars": 13.4
     },
     {
       "year": "1965",
       "nominal": 1.25,
       "cpi_u": 31.53,
-      "real_in_latest_dollars": 13.18
+      "real_in_latest_dollars": 13.2
     },
     {
       "year": "1966",
       "nominal": 1.25,
       "cpi_u": 32.47,
-      "real_in_latest_dollars": 12.8
+      "real_in_latest_dollars": 12.81
     },
     {
       "year": "1967",
       "nominal": 1.4,
       "cpi_u": 33.38,
-      "real_in_latest_dollars": 13.94
+      "real_in_latest_dollars": 13.96
     },
     {
       "year": "1968",
       "nominal": 1.6,
       "cpi_u": 34.79,
-      "real_in_latest_dollars": 15.29
+      "real_in_latest_dollars": 15.31
     },
     {
       "year": "1969",
       "nominal": 1.6,
       "cpi_u": 36.68,
-      "real_in_latest_dollars": 14.5
+      "real_in_latest_dollars": 14.52
     },
     {
       "year": "1970",
       "nominal": 1.6,
       "cpi_u": 38.84,
-      "real_in_latest_dollars": 13.69
+      "real_in_latest_dollars": 13.71
     },
     {
       "year": "1971",
       "nominal": 1.6,
       "cpi_u": 40.48,
-      "real_in_latest_dollars": 13.14
+      "real_in_latest_dollars": 13.15
     },
     {
       "year": "1972",
       "nominal": 1.6,
       "cpi_u": 41.81,
-      "real_in_latest_dollars": 12.72
+      "real_in_latest_dollars": 12.74
     },
     {
       "year": "1973",
       "nominal": 1.6,
       "cpi_u": 44.43,
-      "real_in_latest_dollars": 11.97
+      "real_in_latest_dollars": 11.99
     },
     {
       "year": "1974",
       "nominal": 2.0,
       "cpi_u": 49.32,
-      "real_in_latest_dollars": 13.48
+      "real_in_latest_dollars": 13.5
     },
     {
       "year": "1975",
       "nominal": 2.1,
       "cpi_u": 53.82,
-      "real_in_latest_dollars": 12.97
+      "real_in_latest_dollars": 12.99
     },
     {
       "year": "1976",
       "nominal": 2.3,
       "cpi_u": 56.93,
-      "real_in_latest_dollars": 13.43
+      "real_in_latest_dollars": 13.45
     },
     {
       "year": "1977",
       "nominal": 2.3,
       "cpi_u": 60.62,
-      "real_in_latest_dollars": 12.61
+      "real_in_latest_dollars": 12.63
     },
     {
       "year": "1978",
       "nominal": 2.65,
       "cpi_u": 65.24,
-      "real_in_latest_dollars": 13.5
+      "real_in_latest_dollars": 13.52
     },
     {
       "year": "1979",
       "nominal": 2.9,
       "cpi_u": 72.58,
-      "real_in_latest_dollars": 13.28
+      "real_in_latest_dollars": 13.3
     },
     {
       "year": "1980",
       "nominal": 3.1,
       "cpi_u": 82.38,
-      "real_in_latest_dollars": 12.51
+      "real_in_latest_dollars": 12.52
     },
     {
       "year": "1981",
       "nominal": 3.35,
       "cpi_u": 90.93,
-      "real_in_latest_dollars": 12.25
+      "real_in_latest_dollars": 12.26
     },
     {
       "year": "1982",
       "nominal": 3.35,
       "cpi_u": 96.53,
-      "real_in_latest_dollars": 11.54
+      "real_in_latest_dollars": 11.55
     },
     {
       "year": "1983",
       "nominal": 3.35,
       "cpi_u": 99.58,
-      "real_in_latest_dollars": 11.18
+      "real_in_latest_dollars": 11.2
     },
     {
       "year": "1984",
       "nominal": 3.35,
       "cpi_u": 103.93,
-      "real_in_latest_dollars": 10.71
+      "real_in_latest_dollars": 10.73
     },
     {
       "year": "1985",
       "nominal": 3.35,
       "cpi_u": 107.6,
-      "real_in_latest_dollars": 10.35
+      "real_in_latest_dollars": 10.36
     },
     {
       "year": "1986",
       "nominal": 3.35,
       "cpi_u": 109.69,
-      "real_in_latest_dollars": 10.15
+      "real_in_latest_dollars": 10.16
     },
     {
       "year": "1987",
       "nominal": 3.35,
       "cpi_u": 113.62,
-      "real_in_latest_dollars": 9.8
+      "real_in_latest_dollars": 9.81
     },
     {
       "year": "1988",
       "nominal": 3.35,
       "cpi_u": 118.27,
-      "real_in_latest_dollars": 9.41
+      "real_in_latest_dollars": 9.43
     },
     {
       "year": "1989",
       "nominal": 3.35,
       "cpi_u": 123.94,
-      "real_in_latest_dollars": 8.98
+      "real_in_latest_dollars": 9.0
     },
     {
       "year": "1990",
       "nominal": 3.8,
       "cpi_u": 130.66,
-      "real_in_latest_dollars": 9.67
+      "real_in_latest_dollars": 9.68
     },
     {
       "year": "1991",
       "nominal": 4.25,
       "cpi_u": 136.17,
-      "real_in_latest_dollars": 10.37
+      "real_in_latest_dollars": 10.39
     },
     {
       "year": "1992",
       "nominal": 4.25,
       "cpi_u": 140.31,
-      "real_in_latest_dollars": 10.07
+      "real_in_latest_dollars": 10.08
     },
     {
       "year": "1993",
       "nominal": 4.25,
       "cpi_u": 144.47,
-      "real_in_latest_dollars": 9.78
+      "real_in_latest_dollars": 9.79
     },
     {
       "year": "1994",
       "nominal": 4.25,
       "cpi_u": 148.22,
-      "real_in_latest_dollars": 9.53
+      "real_in_latest_dollars": 9.54
     },
     {
       "year": "1995",
       "nominal": 4.25,
       "cpi_u": 152.38,
-      "real_in_latest_dollars": 9.27
+      "real_in_latest_dollars": 9.28
     },
     {
       "year": "1996",
       "nominal": 4.75,
       "cpi_u": 156.86,
-      "real_in_latest_dollars": 10.07
+      "real_in_latest_dollars": 10.08
     },
     {
       "year": "1997",
       "nominal": 5.15,
       "cpi_u": 160.53,
-      "real_in_latest_dollars": 10.66
+      "real_in_latest_dollars": 10.68
     },
     {
       "year": "1998",
       "nominal": 5.15,
       "cpi_u": 163.01,
-      "real_in_latest_dollars": 10.5
+      "real_in_latest_dollars": 10.52
     },
     {
       "year": "1999",
       "nominal": 5.15,
       "cpi_u": 166.58,
-      "real_in_latest_dollars": 10.28
+      "real_in_latest_dollars": 10.29
     },
     {
       "year": "2000",
       "nominal": 5.15,
       "cpi_u": 172.19,
-      "real_in_latest_dollars": 9.94
+      "real_in_latest_dollars": 9.95
     },
     {
       "year": "2001",
       "nominal": 5.15,
       "cpi_u": 177.04,
-      "real_in_latest_dollars": 9.67
+      "real_in_latest_dollars": 9.68
     },
     {
       "year": "2002",
       "nominal": 5.15,
       "cpi_u": 179.87,
-      "real_in_latest_dollars": 9.52
+      "real_in_latest_dollars": 9.53
     },
     {
       "year": "2003",
       "nominal": 5.15,
       "cpi_u": 184.0,
-      "real_in_latest_dollars": 9.3
+      "real_in_latest_dollars": 9.32
     },
     {
       "year": "2004",
       "nominal": 5.15,
       "cpi_u": 188.91,
-      "real_in_latest_dollars": 9.06
+      "real_in_latest_dollars": 9.07
     },
     {
       "year": "2005",
       "nominal": 5.15,
       "cpi_u": 195.27,
-      "real_in_latest_dollars": 8.77
+      "real_in_latest_dollars": 8.78
     },
     {
       "year": "2006",
       "nominal": 5.15,
       "cpi_u": 201.56,
-      "real_in_latest_dollars": 8.49
+      "real_in_latest_dollars": 8.5
     },
     {
       "year": "2007",
       "nominal": 5.85,
       "cpi_u": 207.34,
-      "real_in_latest_dollars": 9.38
+      "real_in_latest_dollars": 9.39
     },
     {
       "year": "2008",
       "nominal": 6.55,
       "cpi_u": 215.25,
-      "real_in_latest_dollars": 10.11
+      "real_in_latest_dollars": 10.13
     },
     {
       "year": "2009",
       "nominal": 7.25,
       "cpi_u": 214.56,
-      "real_in_latest_dollars": 11.23
+      "real_in_latest_dollars": 11.25
     },
     {
       "year": "2010",
       "nominal": 7.25,
       "cpi_u": 218.08,
-      "real_in_latest_dollars": 11.05
+      "real_in_latest_dollars": 11.07
     },
     {
       "year": "2011",
       "nominal": 7.25,
       "cpi_u": 224.92,
-      "real_in_latest_dollars": 10.71
+      "real_in_latest_dollars": 10.73
     },
     {
       "year": "2012",
       "nominal": 7.25,
       "cpi_u": 229.59,
-      "real_in_latest_dollars": 10.5
+      "real_in_latest_dollars": 10.51
     },
     {
       "year": "2013",
       "nominal": 7.25,
       "cpi_u": 232.95,
-      "real_in_latest_dollars": 10.35
+      "real_in_latest_dollars": 10.36
     },
     {
       "year": "2014",
       "nominal": 7.25,
       "cpi_u": 236.72,
-      "real_in_latest_dollars": 10.18
+      "real_in_latest_dollars": 10.19
     },
     {
       "year": "2015",
       "nominal": 7.25,
       "cpi_u": 237.0,
-      "real_in_latest_dollars": 10.17
+      "real_in_latest_dollars": 10.18
     },
     {
       "year": "2016",
       "nominal": 7.25,
       "cpi_u": 240.01,
-      "real_in_latest_dollars": 10.04
+      "real_in_latest_dollars": 10.05
     },
     {
       "year": "2017",
       "nominal": 7.25,
       "cpi_u": 245.12,
-      "real_in_latest_dollars": 9.83
+      "real_in_latest_dollars": 9.84
     },
     {
       "year": "2018",
       "nominal": 7.25,
       "cpi_u": 251.1,
-      "real_in_latest_dollars": 9.6
+      "real_in_latest_dollars": 9.61
     },
     {
       "year": "2019",
       "nominal": 7.25,
       "cpi_u": 255.65,
-      "real_in_latest_dollars": 9.43
+      "real_in_latest_dollars": 9.44
     },
     {
       "year": "2020",
       "nominal": 7.25,
       "cpi_u": 258.86,
-      "real_in_latest_dollars": 9.31
+      "real_in_latest_dollars": 9.32
     },
     {
       "year": "2021",
       "nominal": 7.25,
       "cpi_u": 270.97,
-      "real_in_latest_dollars": 8.89
+      "real_in_latest_dollars": 8.91
     },
     {
       "year": "2022",
       "nominal": 7.25,
       "cpi_u": 292.63,
-      "real_in_latest_dollars": 8.24
+      "real_in_latest_dollars": 8.25
     },
     {
       "year": "2023",
       "nominal": 7.25,
       "cpi_u": 304.7,
-      "real_in_latest_dollars": 7.91
+      "real_in_latest_dollars": 7.92
     },
     {
       "year": "2024",
       "nominal": 7.25,
       "cpi_u": 313.7,
-      "real_in_latest_dollars": 7.68
+      "real_in_latest_dollars": 7.69
     },
     {
       "year": "2025",
@@ -535,7 +535,7 @@
     {
       "year": "2026",
       "nominal": 7.25,
-      "cpi_u": 332.4,
+      "cpi_u": 332.84,
       "real_in_latest_dollars": 7.25
     }
   ]
