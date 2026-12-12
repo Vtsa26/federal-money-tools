@@ -8,7 +8,7 @@ interface Props {
 
 const { title, description } = Astro.props;
 const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
-const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://federalledger.org");
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://federalledgerdata.com");
 
 const navTools = [
   { href: "/", label: "Household Debt" },

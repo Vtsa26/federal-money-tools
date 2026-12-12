@@ -3,7 +3,7 @@ import tailwindcss from "@tailwindcss/vite";
 import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
-  site: "https://federalledger.org",
+  site: "https://federalledgerdata.com",
   integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
